@@ -12,6 +12,7 @@
 - 复制前再扫一遍所有文本（含口播稿）：查到持仓代码或「持仓」「研究课题」「由你决定」「建议新增主线」「写给你」等字样就退出码 3，不写任何文件。
 - 口播稿去掉行首 [H][B][N][C][E] 标记后存为 audio.txt / audio-short.txt。
 - 音频用 ffprobe 取时长写进 index 条目（audioSec / audioShortSec）；没有音频就不写这些字段，网站播放器自动隐藏。
+- issue.json 和 index 条目里值为 null 的键一律删掉（网站的校验不接受 null，一个就会让整期退回内置旧数据）。
 - reports/index.json：同日期的旧条目替换，按日期倒序。
 - --push：git add reports → commit → push（最多重试 4 次）。
 """
@@ -34,6 +35,13 @@ def hits(text, terms):
     out = [t for t in terms if re.search(r"(?<![A-Za-z0-9])%s(?![A-Za-z0-9])" % re.escape(t), text)]
     out += [p for p in PHRASES if p in text]
     return out
+
+def prune_nulls(o):
+    """网站用 zod 校验 issue.json：可选字符串字段不接受 null，一个 null 就让整期被判无效、悄悄退回内置旧数据。
+    所以推送前把所有值为 null 的键删掉（缺省和 null 对渲染器、网站含义相同）。"""
+    if isinstance(o, dict): return {k: prune_nulls(v) for k, v in o.items() if v is not None}
+    if isinstance(o, list): return [prune_nulls(v) for v in o]
+    return o
 
 def strip_marks(txt):
     return "\n".join(re.sub(r"^\[[HBNCE]\]\s*", "", l) for l in txt.splitlines()) + "\n"
@@ -68,7 +76,10 @@ def main():
     files = {}
     for f in sorted(pub.iterdir()):
         if not f.is_file() or f.name in ("index-entry.json", "private.json"): continue
-        files[f"reports/{date}/{f.name}"] = f.read_bytes()
+        b = f.read_bytes()
+        if f.name == "issue.json":
+            b = (json.dumps(prune_nulls(json.loads(b)), ensure_ascii=False, indent=1) + "\n").encode("utf-8")
+        files[f"reports/{date}/{f.name}"] = b
     if a.script:
         files[f"reports/{date}/audio.txt"] = strip_marks(Path(a.script).read_text(encoding="utf-8")).encode("utf-8")
     if a.script_short:
@@ -96,7 +107,7 @@ def main():
     # index.json 合并
     idx_path = repo / "reports" / "index.json"
     idx = json.loads(idx_path.read_text(encoding="utf-8")) if idx_path.exists() else []
-    idx = [e for e in idx if e.get("date") != date] + [entry]
+    idx = [e for e in idx if e.get("date") != date] + [prune_nulls(entry)]
     idx.sort(key=lambda e: e["date"], reverse=True)
 
     print("将写入 %d 个文件到 reports/%s/，index 条目：%s" % (len(files), date, json.dumps({k: entry.get(k) for k in ("date", "audioSec", "audioShortSec")}, ensure_ascii=False)))
