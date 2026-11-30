@@ -1,0 +1,25 @@
+[
+ {
+  "date": "2026-11-30",
+  "title": "每日晨报 · 11月30日 周一",
+  "lead": "沪深北交易所把融资保证金比例下限由 100% 降至 80%，今天起实施。",
+  "asOf": "2026-11-30T08:08+08:00",
+  "counts": {
+   "items": 12,
+   "flash": 8,
+   "high": 1,
+   "mid": 15,
+   "low": 4
+  },
+  "files": {
+   "issue": "2026-11-30/issue.json",
+   "page": "2026-11-30/page.html",
+   "full": "2026-11-30/full.md",
+   "glance": "2026-11-30/glance.md",
+   "pdfFull": "2026-11-30/full.pdf",
+   "pdfGlance": "2026-11-30/glance.pdf",
+   "poster": "2026-11-30/glance.png",
+   "script": "2026-11-30/audio.txt"
+  }
+ }
+]
