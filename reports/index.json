@@ -2,14 +2,14 @@
  {
   "date": "2026-11-30",
   "title": "每日晨报 · 11月30日 周一",
-  "lead": "沪深北交易所把融资保证金比例下限由 100% 降至 80%，今天起实施。",
-  "asOf": "2026-11-30T08:08+08:00",
+  "lead": "A 股放量大涨：上证涨 1.89%，创业板指涨 4.02%，两市成交 2.32 万亿元。",
+  "asOf": "2026-11-30T18:15+08:00",
   "counts": {
-   "items": 12,
-   "flash": 8,
-   "high": 1,
-   "mid": 15,
-   "low": 4
+   "items": 18,
+   "flash": 30,
+   "high": 9,
+   "mid": 30,
+   "low": 9
   },
   "files": {
    "issue": "2026-11-30/issue.json",
@@ -24,7 +24,7 @@
    "audioShort": "2026-11-30/audio-short.mp3",
    "scriptShort": "2026-11-30/audio-short.txt"
   },
-  "audioSec": 342,
-  "audioShortSec": 150
+  "audioSec": 354,
+  "audioShortSec": 153
  }
 ]
