@@ -19,7 +19,12 @@
    "pdfFull": "2026-11-30/full.pdf",
    "pdfGlance": "2026-11-30/glance.pdf",
    "poster": "2026-11-30/glance.png",
-   "script": "2026-11-30/audio.txt"
-  }
+   "script": "2026-11-30/audio.txt",
+   "audio": "2026-11-30/audio.mp3",
+   "audioShort": "2026-11-30/audio-short.mp3",
+   "scriptShort": "2026-11-30/audio-short.txt"
+  },
+  "audioSec": 342,
+  "audioShortSec": 150
  }
 ]
