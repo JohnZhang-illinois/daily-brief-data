@@ -1,0 +1,4 @@
+tools/
+private*.json
+__pycache__/
+*.pyc
