@@ -1,0 +1,1234 @@
+{
+ "schema": 1,
+ "date": "2026-12-02",
+ "title": "每日晨报 · 12月2日 周三",
+ "asOf": "2026-12-02T08:05+08:00",
+ "from": "2026-12-01T08:09+08:00",
+ "lead": {
+  "an": true,
+  "open": "隔夜美股收涨，纳指涨 1.31%，AI 基础设施股领涨（#3），迈威尔三季度营收增 52%（#13），对昨日回调的 A 股、港股 AI 硬件是正面参照。逆风在利率和油价：10 年期美债盘中破 5%（#4），WTI 涨 4.87%（#5）。国内看缩量回调后的成交（#1）和两融能否延续（#2）。",
+  "top": [
+   {
+    "ref": 1,
+    "r": "cn",
+    "text": "A 股缩量回调：创业板指跌 2.88%，科创 50 跌 3.54%，两市成交 1.90 万亿元。",
+    "tags": [
+     "A 股"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 3,
+    "r": "gl",
+    "text": "美股收涨：纳指涨 1.31%，标普 500 涨 0.81%，AI 基础设施股领涨。",
+    "tags": [
+     "美股"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 4,
+    "r": "gl",
+    "text": "美国职位空缺 773.9 万高于预期，10 年期美债收益率盘中升至 5.05%。",
+    "tags": [
+     "美债"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 5,
+    "r": "gl",
+    "text": "WTI 原油涨 4.87% 至 86.41 美元，来源称霍尔木兹航运风险重燃。",
+    "tags": [
+     "原油"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 2,
+    "r": "cn",
+    "text": "保证金下调首日两融余额增 577.79 亿元，至 2.20 万亿元。",
+    "tags": [
+     "两融"
+    ],
+    "tagsA": []
+   }
+  ]
+ },
+ "markets": {
+  "note": "A 股、港股为 12月1日收盘；美股、商品为 1日（美东）收盘",
+  "rows": [
+   {
+    "id": "sse",
+    "name": "上证指数",
+    "r": "cn",
+    "last": 3653.22,
+    "unit": "点",
+    "chgPct": -0.58,
+    "time": "2026-12-01T15:00+08:00",
+    "timeText": "1日收盘",
+    "stale": false,
+    "source": {
+     "name": "21经济网",
+     "url": "https://www.21jingji.com/article/20261201/herald/48db44d4238cf6dccd226fa7f07f8660.html"
+    }
+   },
+   {
+    "id": "szse",
+    "name": "深证成指",
+    "r": "cn",
+    "last": 11001.46,
+    "unit": "点",
+    "chgPct": -1.37,
+    "time": "2026-12-01T15:00+08:00",
+    "timeText": "1日收盘",
+    "stale": false,
+    "source": {
+     "name": "21经济网",
+     "url": "https://www.21jingji.com/article/20261201/herald/48db44d4238cf6dccd226fa7f07f8660.html"
+    }
+   },
+   {
+    "id": "chinext",
+    "name": "创业板指",
+    "r": "cn",
+    "last": 2469.09,
+    "unit": "点",
+    "chgPct": -2.88,
+    "time": "2026-12-01T15:00+08:00",
+    "timeText": "1日收盘",
+    "stale": false,
+    "source": {
+     "name": "21经济网",
+     "url": "https://www.21jingji.com/article/20261201/herald/48db44d4238cf6dccd226fa7f07f8660.html"
+    }
+   },
+   {
+    "id": "star50",
+    "name": "科创 50",
+    "r": "cn",
+    "last": 1371.68,
+    "unit": "点",
+    "chgPct": -3.54,
+    "time": "2026-12-01T15:00+08:00",
+    "timeText": "1日收盘",
+    "stale": false,
+    "source": {
+     "name": "21财经",
+     "url": "https://m.21jingji.com/article/20261201/herald/8c316ccfd9d68c7f3cba147d3d4fb923.html"
+    }
+   },
+   {
+    "id": "turnover",
+    "name": "两市成交额",
+    "r": "cn",
+    "unit": "元",
+    "time": "2026-12-01T15:00+08:00",
+    "timeText": "1日 · 沪深口径",
+    "stale": false,
+    "source": {
+     "name": "21经济网",
+     "url": "https://www.21jingji.com/article/20261201/herald/48db44d4238cf6dccd226fa7f07f8660.html"
+    },
+    "dir": -1,
+    "chgText": "较上日 −4241 亿",
+    "lastText": "1.90 万亿"
+   },
+   {
+    "id": "hsi",
+    "name": "恒生指数",
+    "r": "cn",
+    "last": 22800.89,
+    "unit": "点",
+    "chgPct": -0.44,
+    "time": "2026-12-01T16:10+08:00",
+    "timeText": "1日收市",
+    "stale": false,
+    "source": {
+     "name": "中证网（新华社）",
+     "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/01/detail_2026120110055951.html"
+    }
+   },
+   {
+    "id": "hstech",
+    "name": "恒生科技",
+    "r": "cn",
+    "last": 3587.07,
+    "unit": "点",
+    "chgPct": -2.31,
+    "time": "2026-12-01T16:10+08:00",
+    "timeText": "1日收市",
+    "stale": false,
+    "source": {
+     "name": "中证网（新华社）",
+     "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/01/detail_2026120110055951.html"
+    }
+   },
+   {
+    "id": "southbound",
+    "name": "南向资金",
+    "r": "cn",
+    "unit": "港元",
+    "time": "2026-12-01T16:10+08:00",
+    "timeText": "1日 · 净买入",
+    "stale": false,
+    "source": {
+     "name": "21财经",
+     "url": "https://m.21jingji.com/article/20261201/herald/c51e515ef614968c4ef4e3bafff12997.html"
+    },
+    "dir": 1,
+    "chgText": "上日净买入 53 亿",
+    "lastText": "净买入约 13 亿"
+   },
+   {
+    "id": "cnyfix",
+    "name": "人民币中间价",
+    "r": "cn",
+    "last": 6.7069,
+    "unit": "",
+    "time": "2026-12-01T09:15+08:00",
+    "timeText": "1日",
+    "stale": false,
+    "source": {
+     "name": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740398.shtml"
+    },
+    "note": "12月2日中间价 09:15 公布",
+    "dir": 1,
+    "chgText": "上调 11 个基点"
+   },
+   {
+    "id": "spx",
+    "name": "标普 500",
+    "r": "gl",
+    "last": 7404.2,
+    "unit": "点",
+    "chgPct": 0.81,
+    "time": "2026-12-02T05:00+08:00",
+    "timeText": "1日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/us-stocks-rise-as-ai-rebound-lifts-nasdaq/"
+    }
+   },
+   {
+    "id": "ixic",
+    "name": "纳斯达克综合",
+    "r": "gl",
+    "last": 24800.05,
+    "unit": "点",
+    "chgPct": 1.31,
+    "time": "2026-12-02T05:00+08:00",
+    "timeText": "1日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/us-stocks-rise-as-ai-rebound-lifts-nasdaq/"
+    }
+   },
+   {
+    "id": "dji",
+    "name": "道琼斯",
+    "r": "gl",
+    "last": 50940.1,
+    "unit": "点",
+    "chgPct": 0.22,
+    "time": "2026-12-02T05:00+08:00",
+    "timeText": "1日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/us-stocks-rise-as-ai-rebound-lifts-nasdaq/"
+    }
+   },
+   {
+    "id": "us2y",
+    "name": "美债 2 年",
+    "r": "gl",
+    "last": 4.833,
+    "unit": "%",
+    "time": "2026-12-02T01:24+08:00",
+    "timeText": "1日盘中（欧洲收市时）",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/"
+    },
+    "note": "盘中读数，非收盘",
+    "dir": 1,
+    "chgText": "+9.8bp"
+   },
+   {
+    "id": "us10y",
+    "name": "美债 10 年",
+    "r": "gl",
+    "last": 5.05,
+    "unit": "%",
+    "time": "2026-12-02T01:24+08:00",
+    "timeText": "1日盘中（欧洲收市时）",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/"
+    },
+    "note": "盘中读数，非收盘",
+    "dir": 1,
+    "chgText": "+12.4bp"
+   },
+   {
+    "id": "us30y",
+    "name": "美债 30 年",
+    "r": "gl",
+    "last": 5.415,
+    "unit": "%",
+    "time": "2026-12-02T01:24+08:00",
+    "timeText": "1日盘中（欧洲收市时）",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/"
+    },
+    "note": "盘中读数，非收盘",
+    "dir": 1,
+    "chgText": "+11.3bp"
+   },
+   {
+    "id": "sofr",
+    "name": "SOFR",
+    "r": "gl",
+    "last": 4.03,
+    "unit": "%",
+    "time": "2026-11-30",
+    "timeText": "11月30日",
+    "stale": false,
+    "source": {
+     "name": "纽约联储",
+     "url": "https://markets.newyorkfed.org/api/rates/all/latest.json"
+    },
+    "dir": 1,
+    "chgText": "27日 3.98%"
+   },
+   {
+    "id": "dxy",
+    "name": "美元指数",
+    "r": "gl",
+    "last": 104.71,
+    "unit": "",
+    "chgPct": 0.31,
+    "time": "2026-12-02T05:00+08:00",
+    "timeText": "2日早间读数",
+    "stale": false,
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/united-states/stock-market"
+    },
+    "note": "仅一家来源"
+   },
+   {
+    "id": "usdjpy",
+    "name": "美元兑日元",
+    "r": "gl",
+    "last": 160.7,
+    "unit": "",
+    "chgPct": 0.67,
+    "time": "2026-12-02T05:00+08:00",
+    "timeText": "2日早间读数",
+    "stale": false,
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/united-states/stock-market"
+    },
+    "note": "仅一家来源"
+   },
+   {
+    "id": "eurusd",
+    "name": "欧元兑美元",
+    "r": "gl",
+    "last": 1.086,
+    "unit": "",
+    "chgPct": -0.2,
+    "time": "2026-12-02T05:00+08:00",
+    "timeText": "2日早间读数",
+    "stale": false,
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/united-states/stock-market"
+    },
+    "note": "仅一家来源"
+   },
+   {
+    "id": "wti",
+    "name": "WTI 原油",
+    "r": "gl",
+    "last": 86.41,
+    "unit": "美元",
+    "chgPct": 4.87,
+    "time": "2026-12-01",
+    "timeText": "1日结算 · 1 月合约",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/commodities/wti-crude-oil-settles-at-86-41-up-4-87-can-buyers-carry-it-to-89/"
+    }
+   },
+   {
+    "id": "brent",
+    "name": "布伦特原油",
+    "r": "gl",
+    "last": 94.45,
+    "unit": "美元",
+    "chgPct": 4.44,
+    "time": "2026-12-02T05:00+08:00",
+    "timeText": "2日早间读数",
+    "stale": false,
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/united-states/stock-market"
+    },
+    "note": "仅一家来源"
+   },
+   {
+    "id": "gold",
+    "name": "黄金",
+    "r": "gl",
+    "last": 3598.03,
+    "unit": "美元",
+    "chgPct": -0.8,
+    "time": "2026-12-02T05:00+08:00",
+    "timeText": "2日早间读数",
+    "stale": false,
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/united-states/stock-market"
+    },
+    "note": "仅一家来源"
+   },
+   {
+    "id": "copper",
+    "name": "铜",
+    "r": "gl",
+    "last": 5.4909,
+    "unit": "美元/磅",
+    "chgPct": 0.53,
+    "time": "2026-12-02T05:00+08:00",
+    "timeText": "2日早间读数",
+    "stale": false,
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/united-states/stock-market"
+    },
+    "note": "仅一家来源"
+   }
+  ]
+ },
+ "today": [
+  {
+   "when": "09:15",
+   "r": "cn",
+   "text": "人民币中间价（1日 6.7069）"
+  },
+  {
+   "when": "开盘",
+   "r": "cn",
+   "text": "A 股缩量回调后成交能否回到 2 万亿元（#1）；AI 硬件对迈威尔业绩的反应（#13）"
+  },
+  {
+   "when": "盘后",
+   "r": "cn",
+   "text": "1日两融数据（#2）"
+  }
+ ],
+ "sections": [
+  {
+   "id": "cn",
+   "title": "中国市场与政策",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "data",
+     "title": "数据",
+     "r": "cn",
+     "cols": [
+      "北京时间",
+      "指标",
+      "实际",
+      "预期",
+      "前值"
+     ],
+     "note": "预期：英为财情（Investing.com）",
+     "rows": [
+      {
+       "r": "cn",
+       "cells": [
+        "1日 上午",
+        "11 月 RatingDog 中国制造业 PMI",
+        "51.6",
+        "51.5",
+        "52.0"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 1,
+     "r": "cn",
+     "title": "A 股缩量回调：创业板指跌 2.88%，成交 1.90 万亿元",
+     "cred": 85,
+     "credReason": "21经济网（转澎湃新闻）与 21财经两篇收评点位一致；新浪财经汇总的成交额口径略有不同。",
+     "tags": [
+      "A 股"
+     ],
+     "tagsA": [
+      "AI 硬件"
+     ],
+     "body": "12月1日（周二）上证指数跌 0.58%，报 3653.22 点；深证成指跌 1.37%，创业板指跌 2.88%，科创 50 跌 3.54%。沪深两市成交 18996 亿元，较前一交易日减少 4241 亿元。稀土、有色、房地产走强，传媒、通信、电子领跌；71 只个股涨停，18 只跌停。",
+     "why": {
+      "an": false,
+      "text": "据 21经济网转澎湃新闻，AI 硬件全天调整，此前急速拉升积攒的获利盘开始兑现；成交从上日 2.32 万亿元回落到 2 万亿元以下（上期 F3 所看的「2 万亿元以上能否延续」未延续）。"
+     },
+     "diff": "新浪财经汇总稿写全市成交 1.92 万亿元，与沪深两市口径 1.90 万亿元不同，属口径差异。",
+     "sources": [
+      {
+       "name": "21经济网（转澎湃新闻）",
+       "kind": "独立媒体",
+       "time": "12月1日 15:39",
+       "url": "https://www.21jingji.com/article/20261201/herald/48db44d4238cf6dccd226fa7f07f8660.html"
+      },
+      {
+       "name": "21财经",
+       "kind": "独立媒体",
+       "time": "12月1日 收盘后",
+       "url": "https://m.21jingji.com/article/20261201/herald/8c316ccfd9d68c7f3cba147d3d4fb923.html"
+      },
+      {
+       "name": "新浪财经",
+       "kind": "独立媒体",
+       "time": "12月2日 03:00",
+       "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908whar.html"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 2,
+     "r": "cn",
+     "title": "保证金下调首日两融余额增 577.79 亿元，至 2.20 万亿元",
+     "cred": 80,
+     "credReason": "证券时报数据经 21经济网转载，新浪财经汇总数字一致；交易所原始数据未核对。",
+     "tags": [
+      "两融",
+      "A 股"
+     ],
+     "tagsA": [],
+     "body": "截至 11月30日，沪深北三市两融余额 22015.15 亿元，单日增加 577.79 亿元；其中融资余额 21715.17 亿元，单日增加 572.65 亿元。证券时报称单日增幅为历史第二。",
+     "why": {
+      "an": true,
+      "text": "融资保证金比例下调首日杠杆资金明显加仓；但 1日指数回调、成交缩量（#1），杠杆加速流入能否持续要看后续两融数据。"
+     },
+     "sources": [
+      {
+       "name": "21经济网（转证券时报）",
+       "kind": "独立媒体",
+       "time": "12月1日 11:15",
+       "url": "https://www.21jingji.com/article/20261201/herald/e30870d5e551696e0df8138518725562.html"
+      },
+      {
+       "name": "新浪财经（汇总证券时报）",
+       "kind": "独立媒体",
+       "time": "12月2日 03:00",
+       "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908whar.html"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "F1",
+     "r": "cn",
+     "cred": 75,
+     "text": "港股 1日：恒指跌 0.44% 报 22800.89 点，恒生科技指数跌 2.31%；主板成交 2041 亿港元（30日 3199 亿港元）。南向资金净买入约 13 亿港元，加仓康方生物、卖出中芯国际。",
+     "reason": "指数和成交来自新华社稿，南向数据来自 21财经，各一家来源。",
+     "source": {
+      "name": "中证网（新华社）",
+      "time": "1日 19:35",
+      "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/01/detail_2026120110055951.html"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "F2",
+     "r": "cn",
+     "cred": 70,
+     "text": "外交部发言人毛宁 1日宣布，中方将对法国等 49 国单方面免签政策延长至 2028年12月31日。",
+     "reason": "新华社稿经中证网刊发，单一来源。",
+     "source": {
+      "name": "中证网（新华社）",
+      "time": "1日 15:45",
+      "url": "https://www.cs.com.cn/xwzx/01/2026/12/01/detail_2026120110055886.html"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "F3",
+     "r": "cn",
+     "cred": 70,
+     "text": "人民币经常项目完全可兑换满 30 年：新华社稿称经常项目交易规模由约 3000 亿美元增至超 8 万亿美元，外汇储备稳定在 3.2 万亿美元以上；外汇局局长朱鹤新表示坚守经常项目可兑换承诺。",
+     "reason": "新华社「财经深一度」经中证网刊发，单一来源。",
+     "source": {
+      "name": "中证网（新华社）",
+      "time": "1日 17:44",
+      "url": "https://www.cs.com.cn/xwzx/01/2026/12/01/detail_2026120110055913.html"
+     }
+    }
+   ]
+  },
+  {
+   "id": "os",
+   "title": "海外宏观与市场",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "data",
+     "title": "数据",
+     "r": "gl",
+     "cols": [
+      "北京时间",
+      "指标",
+      "实际",
+      "预期",
+      "前值"
+     ],
+     "note": "预期：Trading Economics 列出的一致预期；职位空缺预期据 investingLive",
+     "rows": [
+      {
+       "r": "gl",
+       "cells": [
+        "1日 18:00",
+        "欧元区 11 月 CPI 初值，同比",
+        "3.7%",
+        "3.9%",
+        "4.0%"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "1日 23:00",
+        "美国 11 月 ISM 制造业 PMI",
+        "55.4",
+        "55.0",
+        "55.5"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "1日 23:00",
+        "美国 10 月职位空缺（JOLTS）",
+        "773.9 万",
+        "745 万",
+        ""
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 3,
+     "r": "gl",
+     "title": "美股收涨：纳指涨 1.31%，标普 500 涨 0.81%",
+     "cred": 75,
+     "credReason": "收盘点位只有 investingLive 一家；Trading Economics 同时报美股收高，未给点位。",
+     "tags": [
+      "美股",
+      "AI"
+     ],
+     "tagsA": [
+      "港股科技"
+     ],
+     "body": "12月1日（周二）道指涨 0.22% 报 50940.10 点，标普 500 涨 0.81% 报 7404.20 点，纳指综合涨 1.31% 报 24800.05 点；纳指 100 涨 1.69%。标普 500 成分股下跌家数多于上涨（251 比 233）。",
+     "why": {
+      "an": false,
+      "text": "据 investingLive 和 Trading Economics，芯片和数据中心等 AI 基础设施股再度大涨，带动指数；上涨集中在少数板块。"
+     },
+     "data": "据 investingLive 转引路透，Bloom Energy 因有报道称 SpaceX 计划在得州 AI 数据中心使用其燃料电池而大涨；迈威尔常规时段涨 6.03%（见 #4）。",
+     "sources": [
+      {
+       "name": "investingLive（外汇与宏观快讯网站）",
+       "kind": "独立媒体",
+       "time": "12月2日 05:18（页面未标时区，按 UTC 换算）",
+       "url": "https://investinglive.com/stocks/us-stocks-rise-as-ai-rebound-lifts-nasdaq/"
+      },
+      {
+       "name": "Trading Economics",
+       "kind": "独立媒体",
+       "time": "12月2日 早间读取",
+       "url": "https://tradingeconomics.com/united-states/stock-market"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 4,
+     "r": "gl",
+     "title": "美国职位空缺高于预期，10 年期美债盘中破 5%",
+     "cred": 70,
+     "credReason": "职位空缺和 ISM 数字两家来源一致；美债读数和加息概率只有 investingLive 一家，且是盘中值。",
+     "tags": [
+      "美债",
+      "美联储"
+     ],
+     "tagsA": [
+      "美元",
+      "人民币"
+     ],
+     "body": "美国 10 月职位空缺 773.9 万，预期 745 万，为 2024 年 5 月以来最高；11 月 ISM 制造业 PMI 55.4，预期 55.0，前值 55.5。欧洲收市时（北京时间 2日 01:24）10 年期美债收益率 5.050%，涨 12.4 个基点；2 年期 4.833%，涨 9.8 个基点。",
+     "why": {
+      "an": false,
+      "text": "据 investingLive，市场隐含的下周美联储加息 50 个基点概率升至 11.1%，加息 25 个基点仍是主要情形；美元兑日元同日升 0.67% 至 160.70（Trading Economics）。"
+     },
+     "sources": [
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月1日 23:00",
+       "url": "https://investinglive.com/news/jolts-job-openings-7-739m-vs-7-450m-estimate-higher-than-expectations/"
+      },
+      {
+       "name": "investingLive 欧洲收市综述",
+       "kind": "独立媒体",
+       "time": "12月2日 01:24",
+       "url": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/"
+      },
+      {
+       "name": "Trading Economics（ISM）",
+       "kind": "独立媒体",
+       "time": "12月1日 23:00",
+       "url": "https://tradingeconomics.com/united-states/business-confidence"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 5,
+     "r": "gl",
+     "title": "WTI 原油结算涨 4.87% 至 86.41 美元",
+     "cred": 65,
+     "credReason": "结算价只有 investingLive 一家；布伦特涨幅 Trading Economics 同向。原因是伊朗方面说法的转述。",
+     "flag": "原因为伊方说法",
+     "tags": [
+      "原油"
+     ],
+     "tagsA": [
+      "通胀预期",
+      "航运"
+     ],
+     "body": "12月1日 WTI 1 月期货结算 86.41 美元/桶，涨 4.01 美元、4.87%；布伦特在北京时间 2日早间报 94.45 美元，涨 4.44%（Trading Economics）。",
+     "why": {
+      "an": false,
+      "text": "据 investingLive，涨幅源于霍尔木兹海峡航运风险重燃：该站转引路透称，伊朗革命卫队说有三艘油轮驶离海峡时触雷。触雷说法尚无第三方证实。"
+     },
+     "sources": [
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月2日 03:43",
+       "url": "https://investinglive.com/commodities/wti-crude-oil-settles-at-86-41-up-4-87-can-buyers-carry-it-to-89/"
+      },
+      {
+       "name": "Trading Economics",
+       "kind": "独立媒体",
+       "time": "12月2日 早间读取",
+       "url": "https://tradingeconomics.com/united-states/stock-market"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 6,
+     "r": "gl",
+     "title": "欧元区 11 月 CPI 初值降至 3.7%，低于预期",
+     "cred": 65,
+     "credReason": "实际值只有 investingLive 一家；预期和前值与 Trading Economics 一致。",
+     "tags": [
+      "欧元区",
+      "通胀"
+     ],
+     "tagsA": [
+      "欧央行"
+     ],
+     "body": "欧元区 11 月调和 CPI 初值同比 3.7%，前值 4.0%，预期 3.9%；investingLive 称核心通胀由 2.2% 降至 2.1%。",
+     "why": {
+      "an": true,
+      "text": "继德国 11 月 CPI 低于预期（上期 #7）后，欧元区整体通胀也回落；同日欧元兑美元跌 0.20%，与美债收益率上行同向。"
+     },
+     "diff": "核心通胀前值 2.2% 只见于 investingLive，未与官方原文核对。",
+     "sources": [
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月2日 01:24",
+       "url": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/"
+      },
+      {
+       "name": "Trading Economics",
+       "kind": "独立媒体",
+       "time": "12月1日 18:00",
+       "url": "https://tradingeconomics.com/euro-area/inflation-cpi"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "M1",
+     "r": "gl",
+     "cred": 70,
+     "text": "欧股 1日收高：德国 DAX 涨 0.73% 报 25558.81 点，英国富时 100 涨 0.84% 报 10785.40 点。",
+     "reason": "单一来源。",
+     "source": {
+      "name": "investingLive",
+      "time": "2日 01:24",
+      "url": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "M2",
+     "r": "gl",
+     "cred": 75,
+     "text": "纽约联储：11月30日 SOFR 4.03%，27日为 3.98%。",
+     "reason": "官方数据，单一来源。",
+     "source": {
+      "name": "纽约联储",
+      "time": "1日",
+      "url": "https://markets.newyorkfed.org/api/rates/all/latest.json"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "title": "地缘与冲突",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "hot",
+     "title": "热点",
+     "r": "gl",
+     "cols": [
+      "热点",
+      "最新变化",
+      "来源提到的资产"
+     ],
+     "rows": [
+      {
+       "r": "gl",
+       "cells": [
+        "伊朗与霍尔木兹",
+        "伊朗海军司令称将很快在海上反制美国封锁（#11）；伊朗革命卫队称三艘油轮触雷（#5，伊方说法）",
+        "原油（investingLive）"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "也门与红海",
+        "胡塞武装称用无人机袭击沙特南部燃气设施，联军称火情有限（#11）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "俄乌",
+        "基辅白天遇袭 4 死（#9）；泽连斯基称安全保障文件更具体",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "以色列政局",
+        "艾森科特与贝内特、拉皮德达成组阁协议（#10）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "朝鲜半岛",
+        "金正恩专列 1日下午抵京（#8）",
+        "来源未提及"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 7,
+     "r": "gl",
+     "title": "美参院民主党 38 比 12 选舒默连任领袖",
+     "cred": 75,
+     "credReason": "半岛电视台转引美联社（引知情人士）给出票数；investingLive 快讯报道舒默当选，票数为一家来源。",
+     "tags": [
+      "美国政治"
+     ],
+     "tagsA": [
+      "美国财政"
+     ],
+     "body": "美国参议院民主党 1日投票，舒默以 38 票对 12 票击败范霍伦（Van Hollen），连任党团领袖。特朗普当天称「我们有否决权」。",
+     "why": {
+      "an": true,
+      "text": "12月11日联邦经费到期前的拨款谈判由谁牵头已定；本期未读到拨款谈判的新进展。"
+     },
+     "sources": [
+      {
+       "name": "半岛电视台（转引美联社）",
+       "kind": "独立媒体",
+       "time": "12月1日 23:53",
+       "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 8,
+     "r": "cn",
+     "title": "金正恩专列 1日下午抵达北京，开始国事访问",
+     "cred": 75,
+     "credReason": "韩国中央日报引朝中社和富士新闻网；会谈内容尚未读到。",
+     "tags": [
+      "中朝关系"
+     ],
+     "tagsA": [],
+     "body": "金正恩乘坐的专列 1日下午 2 时前后经过北京站附近，开始对华国事访问；韩国中央日报称这是 44 年来朝鲜领导人首次对华国事访问。",
+     "why": {
+      "an": true,
+      "text": "上期 #8 写的是 30日晚启程；本期为抵京的新进展，会谈和成果文件是下一步要看的。"
+     },
+     "sources": [
+      {
+       "name": "韩国中央日报（Korea JoongAng Daily）",
+       "kind": "独立媒体",
+       "time": "12月1日 14:56",
+       "url": "https://www.koreajoongangdaily.com/korea/kim-jonguns-train-reaches-beijing-for-his-first-state-visit-to-china/13000382"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 9,
+     "r": "gl",
+     "title": "俄军白天空袭基辅，乌方称 4 人死亡",
+     "cred": 65,
+     "credReason": "伤亡和来袭兵力为乌方通报，经半岛电视台报道；俄方说法未读到。",
+     "flag": "乌方通报",
+     "tags": [
+      "俄乌"
+     ],
+     "tagsA": [],
+     "body": "乌方称俄军 1日白天空袭基辅，造成 4 人死亡；乌克兰空军称 5 架图-160 轰炸机发射了巡航导弹。同日泽连斯基在与北约高级官员会谈后称，安全保障「正变得更具体」。",
+     "why": {
+      "an": true,
+      "text": "白天空袭首都与停火、安全保障谈判同时进行；上期 #11 是对能源设施的夜袭。"
+     },
+     "sources": [
+      {
+       "name": "半岛电视台",
+       "kind": "独立媒体（引乌方）",
+       "time": "12月1日 19:15",
+       "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
+      },
+      {
+       "name": "基辅独立报（Kyiv Independent）",
+       "kind": "独立媒体",
+       "time": "12月1日 10:01",
+       "url": "https://kyivindependent.com/"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 10,
+     "r": "gl",
+     "title": "以色列艾森科特与贝内特、拉皮德达成组阁协议",
+     "cred": 70,
+     "credReason": "半岛电视台直播页报道，单一来源。",
+     "tags": [
+      "以色列"
+     ],
+     "tagsA": [
+      "中东"
+     ],
+     "body": "以色列政界人士艾森科特与贝内特、拉皮德的联盟达成组阁协议；艾森科特称打算「尽快」向议会提交政府名单。",
+     "why": {
+      "an": true,
+      "text": "上期 I1 特朗普称以色列组成有明确授权的稳定政府前不应再打击伊朗；组阁进展与对伊行动的时间表相关。"
+     },
+     "sources": [
+      {
+       "name": "半岛电视台直播",
+       "kind": "独立媒体",
+       "time": "12月2日 00:54",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/israel-coalition-talks-live-eisenkot-bennett-unite-to-oust-netanyahu"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 11,
+     "r": "gl",
+     "title": "胡塞武装称无人机袭击沙特燃气设施，联军称火情有限",
+     "cred": 65,
+     "credReason": "胡塞方说法与沙特领导的联军说法都确认设施遇袭；均经半岛电视台转述。",
+     "tags": [
+      "红海",
+      "伊朗"
+     ],
+     "tagsA": [
+      "原油"
+     ],
+     "body": "胡塞武装称用无人机袭击沙特南部的燃气设施；沙特领导的联军称袭击引发「有限火情」，无人员受伤、未影响运营。另据半岛电视台转引法尔斯通讯社，伊朗海军司令沙赫拉姆·伊拉尼称德黑兰将「很快」在海上采取新行动，反制美国海上封锁。",
+     "why": {
+      "an": true,
+      "text": "海湾能源设施和霍尔木兹海峡风险同日升温，与当天油价大涨（#5）时间重合；来源未把油价归因于这次袭击。"
+     },
+     "sources": [
+      {
+       "name": "半岛电视台直播",
+       "kind": "独立媒体（转述双方说法）",
+       "time": "12月1日 13:46",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "I1",
+     "r": "gl",
+     "cred": 45,
+     "text": "特朗普称土耳其同意放弃俄制 S-400 防空系统，美方将向其提供 F-35；土方表态未读到。",
+     "reason": "美方单方说法。",
+     "source": {
+      "name": "半岛电视台",
+      "time": "2日 03:56",
+      "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 12,
+     "r": "gl",
+     "title": "苹果诉讼文件称 OpenAI 获取至少 481 项商业机密",
+     "cred": 45,
+     "credReason": "苹果在诉讼中的单方说法，经 IT之家报道；法院尚未认定。",
+     "flag": "苹果说法",
+     "tags": [
+      "AI",
+      "诉讼"
+     ],
+     "tagsA": [],
+     "body": "据 IT之家，苹果在诉讼文件中称 OpenAI 通过挖角其员工获取了至少 481 项商业机密，并称这个数字只是「冰山一角」；OpenAI 称「不需要，也无意获取苹果的商业秘密」。",
+     "why": {
+      "an": true,
+      "text": "头部 AI 公司之间的人才与商业机密纠纷进入诉讼阶段；结果取决于法院认定。"
+     },
+     "sources": [
+      {
+       "name": "IT之家",
+       "kind": "独立媒体",
+       "time": "12月1日 08:13",
+       "url": "https://www.ithome.com/1/034/783.htm"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "T1",
+     "r": "gl",
+     "cred": 70,
+     "text": "核聚变：英伟达发布聚变等离子体模拟库 cuPlasma，作为其参与美国能源部「创世纪任务」的一部分。",
+     "reason": "公司官方博客，单一来源。",
+     "source": {
+      "name": "英伟达博客",
+      "time": "1日 18:00",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "T2",
+     "r": "gl",
+     "cred": 70,
+     "text": "算力：Cerebras（AI 芯片公司）与英伟达宣布多年期合作，用 GB300 NVL72 与 CS-3 组合做分离式推理。",
+     "reason": "公司新闻稿，单一来源。",
+     "source": {
+      "name": "英伟达新闻中心",
+      "time": "1日",
+      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+     }
+    }
+   ]
+  },
+  {
+   "id": "corp",
+   "title": "重要公司动态",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 13,
+     "r": "gl",
+     "title": "迈威尔三季度营收 31.55 亿美元，同比增 52%",
+     "cred": 85,
+     "credReason": "公司官方新闻稿原文；盘后股价反应只见 investingLive 实时栏转引雅虎财经，未写入结论。",
+     "tags": [
+      "芯片",
+      "美股"
+     ],
+     "tagsA": [
+      "算力",
+      "光通信"
+     ],
+     "body": "迈威尔科技（Marvell）12月1日盘后公布 2027 财年第三季度业绩：营收 31.55 亿美元，同比增长 52%；GAAP 每股收益 0.75 美元，非 GAAP 每股收益 1.11 美元。第四季度指引营收 39 亿美元（±5%），非 GAAP 每股收益 1.47 美元（±0.09）。新闻稿同时更新了与 Lumentum 交易的进展。",
+     "why": {
+      "an": true,
+      "text": "数据中心芯片需求 → 定制芯片与光互联厂商业绩 → A 股、港股算力链情绪；1日 A 股 AI 硬件刚经历回调（#1）。"
+     },
+     "sources": [
+      {
+       "name": "迈威尔投资者关系",
+       "kind": "一手原文",
+       "time": "12月2日 05:00 后",
+       "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ahead": {
+  "rows": [
+   {
+    "when": "2日（三）09:15",
+    "date": "2026-12-02",
+    "r": "cn",
+    "what": "人民币中间价",
+    "watch": "1日 6.7069，上调 11 个基点"
+   },
+   {
+    "when": "2日（三）盘后",
+    "date": "2026-12-02",
+    "r": "cn",
+    "what": "1日两融数据",
+    "watch": "对照 11月30日 2.20 万亿元（#2）"
+   },
+   {
+    "when": "4日（五）21:30",
+    "date": "2026-12-04",
+    "r": "gl",
+    "what": "美国 11 月非农就业、失业率",
+    "watch": "一致预期 9 万人，前值 16.5 万人（Trading Economics）"
+   },
+   {
+    "when": "10日（四）03:00",
+    "date": "2026-12-10",
+    "r": "gl",
+    "what": "FOMC 声明（12月8–9日会议）",
+    "watch": "加息 25 个基点为主要情形，50 个基点隐含概率 11.1%（investingLive，#4）"
+   },
+   {
+    "when": "11日（五）",
+    "date": "2026-12-11",
+    "r": "gl",
+    "what": "美国联邦经费到期",
+    "watch": "是否通过临时拨款（#7）"
+   }
+  ],
+  "more": "上期所列事项：欧元区 11 月 CPI（#6）、ISM 和职位空缺（#4）、参议院民主党领袖选举（#7）已有结果；两融数据见 #2。更远：12月29日腿式机器人相关物项出口管制实施（上期 #1）。"
+ },
+ "threads": [
+  {
+   "no": "①",
+   "name": "美联储政策路径与美债利率",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断更成立",
+   "conf": 60,
+   "text": "职位空缺 773.9 万高于预期、ISM 55.4 高于预期，10 年期美债盘中破 5%，加息 50 个基点隐含概率升至 11.1%（#4）。12 月加息 25 个基点仍是主要情形，数据偏强把分歧推向更大幅度。",
+   "next": "12月4日 21:30 非农（一致预期 9 万人，前值 16.5 万人）；12月10日 03:00 FOMC 声明。",
+   "flip": "若非农明显低于 9 万人、10 年期美债回到 5% 以下，则判断需修正；反之若 50 个基点概率继续上升，则强化。"
+  },
+  {
+   "no": "②",
+   "name": "中东冲突 → 油价 → 通胀",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断更成立",
+   "conf": 50,
+   "text": "WTI 涨 4.87%，来源称霍尔木兹航运风险重燃（#5，触雷为伊方说法）；胡塞袭击沙特燃气设施、伊朗海军称将反制美封锁（#11）。上期写布伦特 11 月跌 13.68%，本期重回 94 美元附近。",
+   "next": "触雷有无第三方证实；布伦特能否守住 90 美元以上。",
+   "flip": "若触雷说法被否认、布伦特回落至 90 美元以下，则主线减弱；反之若布伦特站上 95 美元，则继续强化。"
+  },
+  {
+   "no": "③",
+   "name": "AI 资本开支与信用",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 55,
+   "text": "芯片和数据中心股带动纳指涨 1.31%（#3），迈威尔营收同比增 52%、四季度指引 39 亿美元（#13）。但标普成分股下跌家数多于上涨，上涨集中。高收益债利差本期未取到新观测值。",
+   "next": "迈威尔指引后的股价反应；高收益债利差新观测值（上期 11月27日 3.68 个百分点）。",
+   "flip": "若高收益债利差回到 3.77 个百分点以上、AI 股回吐涨幅，则判断需修正。"
+  },
+  {
+   "no": "④",
+   "name": "中国稳增长与资本市场开放",
+   "r": "cn",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 55,
+   "text": "保证金下调首日两融余额增 577.79 亿元（#2），但 1日成交回落到 1.90 万亿元、创业板指跌 2.88%（#1）；港股成交缩至 2041 亿港元，南向净买入降至约 13 亿港元（F1）。开放方面：49 国免签延至 2028 年底（F2），经常项目可兑换满 30 年（F3）。",
+   "next": "成交能否回到 2 万亿元以上；1日两融数据。",
+   "flip": "若成交持续低于 2 万亿元、两融余额转为下降，则判断减弱。"
+  },
+  {
+   "no": "⑥",
+   "name": "美国中期选举及选后政策",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 55,
+   "text": "舒默以 38 比 12 连任参议院民主党领袖，特朗普称「我们有否决权」（#7）；12月11日经费到期前的拨款谈判本期无新进展。",
+   "next": "12月11日前的临时拨款表决。",
+   "flip": "若 12月11日前未通过临时拨款而出现停摆，则财政不确定性上升、判断需修正。"
+  }
+ ],
+ "impacts": [
+  {
+   "title": "美债收益率破 5%：港股和人民币资产的利率压力",
+   "r": "cn",
+   "conf": 45,
+   "basis": "一是职位空缺和 ISM 高于预期，10 年期美债盘中 5.05%（#4）；二是美元兑日元升至 160.70、美元指数 104.71（#4、行情）；三是 1日恒生科技跌 2.31%、南向净买入降至约 13 亿港元（F1）。",
+   "effect": "美债收益率上行 → 美元偏强 → 港股成长股估值和人民币承压；以下传导是简报的分析，来源未提。",
+   "contra": "隔夜纳指涨 1.31%、迈威尔业绩强（#3、#13），AI 情绪可能抵消利率压力。",
+   "signals": "若 12月4日非农低于 9 万人且 10 年期美债回到 5% 以下，则压力缓解；反之若 50 个基点加息概率继续上升，则压力加大。"
+  },
+  {
+   "title": "AI 硬件：A 股回调与美股反弹的背离",
+   "r": "cn",
+   "conf": 40,
+   "basis": "一是 1日 A 股 AI 硬件调整，来源称获利盘兑现（#1）；二是隔夜芯片和数据中心股带动纳指上涨（#3）；三是迈威尔营收同比增 52%（#13）。",
+   "effect": "海外业绩和股价可能对 A 股算力链开盘情绪形成支撑（分析）。",
+   "contra": "A 股的回调来自获利了结和成交缩量，与海外基本面关系不大；油价和利率上行压制风险偏好（#4、#5）。",
+   "signals": "若今天算力链跑赢大盘且成交回升，则判断成立；反之若继续缩量下跌，则说明国内资金面主导。"
+  }
+ ],
+ "notes": "行情：A 股、港股为 12月1日收盘；美股为 1日收盘，点位只有一家来源；美债 2、10、30 年为 1日欧洲收市时的盘中读数，非收盘；美元、布伦特、黄金、铜为北京时间 2日早间读数；SOFR 为 11月30日。12月2日人民币中间价 09:15 公布。只有单一来源或尚未证实的重要事项：油价上涨的原因（伊方称油轮触雷，#5）、欧元区 CPI 实际值（#6）、以色列组阁协议（#10）、土耳其放弃 S-400（I1，美方说法）。还没有结果的事件：金正恩访华会谈内容；12月11日美国联邦经费。英文引语为简报译文，原文在各条「来源与原文」里。"
+}

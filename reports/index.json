@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-02",
+  "title": "每日晨报 · 12月2日 周三",
+  "lead": "A 股缩量回调：创业板指跌 2.88%，科创 50 跌 3.54%，两市成交 1.90 万亿元。",
+  "asOf": "2026-12-02T08:05+08:00",
+  "counts": {
+   "items": 13,
+   "flash": 8,
+   "high": 3,
+   "mid": 16,
+   "low": 2
+  },
+  "files": {
+   "issue": "2026-12-02/issue.json",
+   "page": "2026-12-02/page.html",
+   "full": "2026-12-02/full.md",
+   "glance": "2026-12-02/glance.md",
+   "pdfFull": "2026-12-02/full.pdf",
+   "pdfGlance": "2026-12-02/glance.pdf",
+   "poster": "2026-12-02/glance.png",
+   "script": "2026-12-02/audio.txt",
+   "audio": "2026-12-02/audio.mp3",
+   "audioShort": "2026-12-02/audio-short.mp3",
+   "scriptShort": "2026-12-02/audio-short.txt"
+  },
+  "audioSec": 325,
+  "audioShortSec": 142
+ },
+ {
   "date": "2026-12-01",
   "title": "每日晨报 · 12月1日 周二",
   "lead": "商务部、海关总署对部分腿式机器人相关物项实施出口管制，12月29日起实施。",
