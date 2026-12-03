@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-03",
+  "title": "每日晨报 · 12月3日 周四",
+  "lead": "李强称将保持宏观政策力度，根据需要加强逆周期调节。",
+  "asOf": "2026-12-03T08:00+08:00",
+  "counts": {
+   "items": 16,
+   "flash": 11,
+   "high": 5,
+   "mid": 22,
+   "low": 0
+  },
+  "files": {
+   "issue": "2026-12-03/issue.json",
+   "page": "2026-12-03/page.html",
+   "full": "2026-12-03/full.md",
+   "glance": "2026-12-03/glance.md",
+   "pdfFull": "2026-12-03/full.pdf",
+   "pdfGlance": "2026-12-03/glance.pdf",
+   "poster": "2026-12-03/glance.png",
+   "script": "2026-12-03/audio.txt",
+   "audio": "2026-12-03/audio.mp3",
+   "audioShort": "2026-12-03/audio-short.mp3",
+   "scriptShort": "2026-12-03/audio-short.txt"
+  },
+  "audioSec": 366,
+  "audioShortSec": 139
+ },
+ {
   "date": "2026-12-02",
   "title": "每日晨报 · 12月2日 周三",
   "lead": "A 股缩量回调：创业板指跌 2.88%，科创 50 跌 3.54%，两市成交 1.90 万亿元。",
