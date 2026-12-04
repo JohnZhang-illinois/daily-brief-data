@@ -1,0 +1,1502 @@
+{
+ "schema": 1,
+ "date": "2026-12-04",
+ "title": "每日晨报 · 12月4日 周五",
+ "asOf": "2026-12-04T08:05+08:00",
+ "from": "2026-12-03T08:00+08:00",
+ "lead": {
+  "an": true,
+  "open": "隔夜美股分化：道指结束 7 连升，纳指涨 0.34%（#6），网络安全股因后量子加密催促大涨、加密资产重挫（#7、M1），可留意 A 股网络安全、量子方向能否延续 3日的强势（#1）。美国 ISM 服务业 PMI 高于预期（#8），今晚 21:30 非农是 12月加息预期的下一个检验。国内 3日成交缩至 1.63 万亿元（#1），央行今日 8000 亿元买断式逆回购加量续作 3000 亿元（#3）；WTI 跌约 3%（#9）而霍尔木兹交火据报升级（#12）。",
+  "top": [
+   {
+    "ref": 3,
+    "r": "cn",
+    "text": "央行今日开展 8000 亿元 3 个月期买断式逆回购，较 5日到期量多 3000 亿元。",
+    "tags": [
+     "流动性"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 1,
+    "r": "cn",
+    "text": "A 股小幅收跌，沪深两市成交 1.63 万亿元，较前日缩量 1899 亿元。",
+    "tags": [
+     "A 股"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 7,
+    "r": "gl",
+    "text": "美方催促加快后量子加密迁移，网络安全股涨逾 13%，加密资产股重挫。",
+    "tags": [
+     "网络安全"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 8,
+    "r": "gl",
+    "text": "美国 11月 ISM 服务业 PMI 55.8，高于预期 54.5，就业分项回落至 48.9。",
+    "tags": [
+     "美国经济"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 12,
+    "r": "gl",
+    "text": "据报美伊霍尔木兹交火升至夏季以来最高，同期 WTI 跌约 3%。",
+    "tags": [
+     "原油"
+    ],
+    "tagsA": []
+   }
+  ]
+ },
+ "markets": {
+  "note": "A 股、港股为 3日收盘；美股、原油为美东 3日收盘",
+  "rows": [
+   {
+    "id": "sse",
+    "name": "上证指数",
+    "r": "cn",
+    "last": 3664.02,
+    "unit": "点",
+    "chgPct": -0.1,
+    "dir": -1,
+    "time": "2026-12-03T15:00+08:00",
+    "timeText": "3日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://www.21jingji.com/article/20261203/herald/22cf71901279c9146bcef23103291bff.html"
+    }
+   },
+   {
+    "id": "szse",
+    "name": "深证成指",
+    "r": "cn",
+    "last": 11035.2,
+    "unit": "点",
+    "chgPct": -0.25,
+    "dir": -1,
+    "time": "2026-12-03T15:00+08:00",
+    "timeText": "3日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://www.21jingji.com/article/20261203/herald/22cf71901279c9146bcef23103291bff.html"
+    }
+   },
+   {
+    "id": "chinext",
+    "name": "创业板指",
+    "r": "cn",
+    "last": 2464.51,
+    "unit": "点",
+    "chgPct": -0.8,
+    "dir": -1,
+    "time": "2026-12-03T15:00+08:00",
+    "timeText": "3日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://www.21jingji.com/article/20261203/herald/22cf71901279c9146bcef23103291bff.html"
+    }
+   },
+   {
+    "id": "star50",
+    "name": "科创 50",
+    "r": "cn",
+    "last": 1383.2,
+    "unit": "点",
+    "chgPct": -1.04,
+    "dir": -1,
+    "time": "2026-12-03T15:00+08:00",
+    "timeText": "3日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://www.21jingji.com/article/20261203/herald/22cf71901279c9146bcef23103291bff.html"
+    },
+    "note": "单一来源"
+   },
+   {
+    "id": "turnover",
+    "name": "沪深两市成交额",
+    "r": "cn",
+    "last": 16283,
+    "unit": "亿元",
+    "chgText": "减 1899 亿元",
+    "dir": -1,
+    "time": "2026-12-03T15:00+08:00",
+    "timeText": "3日",
+    "stale": false,
+    "source": {
+     "name": "澎湃新闻",
+     "url": "http://news.cnnb.com.cn/system/2026/12/03/030840758.shtml"
+    }
+   },
+   {
+    "id": "hsi",
+    "name": "恒生指数",
+    "r": "cn",
+    "last": 22536.62,
+    "unit": "点",
+    "chgPct": -0.56,
+    "dir": -1,
+    "time": "2026-12-03T16:10+08:00",
+    "timeText": "3日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://m.21jingji.com/article/20261203/herald/bac48435fd2a097ba25a4f551d6c5e13.html"
+    }
+   },
+   {
+    "id": "hstech",
+    "name": "恒生科技",
+    "r": "cn",
+    "last": 3517.81,
+    "unit": "点",
+    "chgPct": -0.64,
+    "dir": -1,
+    "time": "2026-12-03T16:10+08:00",
+    "timeText": "3日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://m.21jingji.com/article/20261203/herald/bac48435fd2a097ba25a4f551d6c5e13.html"
+    }
+   },
+   {
+    "id": "southbound",
+    "name": "南向资金",
+    "r": "cn",
+    "last": 12.12,
+    "unit": "亿",
+    "chgText": "净买入",
+    "dir": 1,
+    "time": "2026-12-03T16:10+08:00",
+    "timeText": "3日净买入",
+    "stale": false,
+    "source": {
+     "name": "FX168",
+     "url": "https://www.fx168news.com/express/fastnews/1479353"
+    },
+    "note": "单位原文为「亿元」，未能与第二来源核对"
+   },
+   {
+    "id": "cnyfix",
+    "name": "人民币中间价",
+    "r": "cn",
+    "last": 6.7052,
+    "unit": "",
+    "chgText": "上调 27 个基点",
+    "dir": 1,
+    "time": "2026-12-03T09:15+08:00",
+    "timeText": "3日",
+    "stale": false,
+    "source": {
+     "name": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741774.shtml"
+    }
+   },
+   {
+    "id": "cnyon",
+    "name": "在岸人民币",
+    "r": "cn",
+    "last": 6.6593,
+    "unit": "",
+    "chgText": "跌 3 点子",
+    "dir": -1,
+    "time": "2026-12-03T16:30+08:00",
+    "timeText": "3日 16:30",
+    "stale": false,
+    "source": {
+     "name": "香港电台",
+     "url": "https://news.rthk.hk/rthk/ch/component/k2/1880199-20261203.htm"
+    }
+   },
+   {
+    "id": "dr007",
+    "name": "DR007",
+    "r": "cn",
+    "last": 1.28,
+    "unit": "%",
+    "time": "2026-12-03T17:00+08:00",
+    "timeText": "3日加权",
+    "stale": false,
+    "source": {
+     "name": "经济参考报",
+     "url": "https://finance.eastmoney.com/a/202612043946968041.html"
+    }
+   },
+   {
+    "id": "dji",
+    "name": "道琼斯",
+    "r": "gl",
+    "last": 51156.87,
+    "unit": "点",
+    "chgPct": -0.2,
+    "dir": -1,
+    "time": "2026-12-04T05:00+08:00",
+    "timeText": "3日收盘（美东）",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+    }
+   },
+   {
+    "id": "spx",
+    "name": "标普 500",
+    "r": "gl",
+    "last": 7405.98,
+    "unit": "点",
+    "chgPct": 0.06,
+    "dir": 1,
+    "time": "2026-12-04T05:00+08:00",
+    "timeText": "3日收盘（美东）",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+    }
+   },
+   {
+    "id": "ixic",
+    "name": "纳斯达克综合",
+    "r": "gl",
+    "last": 24773.02,
+    "unit": "点",
+    "chgPct": 0.34,
+    "dir": 1,
+    "time": "2026-12-04T05:00+08:00",
+    "timeText": "3日收盘（美东）",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+    }
+   },
+   {
+    "id": "ust2",
+    "name": "美债 2 年",
+    "r": "gl",
+    "last": 4.881,
+    "unit": "%",
+    "chgText": "+1.5bp",
+    "dir": 1,
+    "time": "2026-12-04T05:00+08:00",
+    "timeText": "3日尾盘（美东）",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+    },
+    "note": "市场报价，不是财政部收盘值"
+   },
+   {
+    "id": "ust10",
+    "name": "美债 10 年",
+    "r": "gl",
+    "last": 5.097,
+    "unit": "%",
+    "chgText": "+2.1bp",
+    "dir": 1,
+    "time": "2026-12-04T05:00+08:00",
+    "timeText": "3日尾盘（美东）",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+    },
+    "note": "市场报价，不是财政部收盘值"
+   },
+   {
+    "id": "ust30",
+    "name": "美债 30 年",
+    "r": "gl",
+    "last": 5.431,
+    "unit": "%",
+    "chgText": "+0.6bp",
+    "dir": 1,
+    "time": "2026-12-04T05:00+08:00",
+    "timeText": "3日尾盘（美东）",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+    },
+    "note": "市场报价，不是财政部收盘值"
+   },
+   {
+    "id": "hyoas",
+    "name": "美国高收益债利差",
+    "r": "gl",
+    "last": 3.48,
+    "unit": "%",
+    "chgText": "较 1日 -3bp",
+    "dir": -1,
+    "time": "2026-12-02T23:00+08:00",
+    "timeText": "2日观测",
+    "stale": true,
+    "source": {
+     "name": "FRED",
+     "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+    }
+   },
+   {
+    "id": "usdjpy",
+    "name": "美元兑日元",
+    "r": "gl",
+    "last": 160.87,
+    "unit": "",
+    "time": "2026-12-04T05:00+08:00",
+    "timeText": "3日尾盘（美东）",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+    }
+   },
+   {
+    "id": "eurusd",
+    "name": "欧元兑美元",
+    "r": "gl",
+    "last": 1.0817,
+    "unit": "",
+    "time": "2026-12-04T05:00+08:00",
+    "timeText": "3日尾盘（美东）",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+    }
+   },
+   {
+    "id": "wti",
+    "name": "WTI 原油",
+    "r": "gl",
+    "last": 84.36,
+    "unit": "美元/桶",
+    "chgPct": -3.02,
+    "dir": -1,
+    "time": "2026-12-04T03:30+08:00",
+    "timeText": "3日结算",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+    },
+    "note": "1月合约；涨跌幅按上期结算价计算"
+   },
+   {
+    "id": "brent",
+    "name": "布伦特原油",
+    "r": "gl",
+    "last": 92.94,
+    "unit": "美元/桶",
+    "chgPct": -2.5,
+    "dir": -1,
+    "time": "2026-12-04T03:30+08:00",
+    "timeText": "3日结算",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+    },
+    "note": "2月合约"
+   },
+   {
+    "id": "gold",
+    "name": "黄金现货",
+    "r": "gl",
+    "last": 3733.08,
+    "unit": "美元/盎司",
+    "chgPct": 1.97,
+    "dir": 1,
+    "time": "2026-12-04T05:00+08:00",
+    "timeText": "3日尾盘（美东）",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+    },
+    "note": "不是结算价"
+   },
+   {
+    "id": "n225",
+    "name": "日经 225",
+    "r": "gl",
+    "last": 61609.9,
+    "unit": "点",
+    "chgPct": 1.61,
+    "dir": 1,
+    "time": "2026-12-03T14:30+08:00",
+    "timeText": "3日收盘",
+    "stale": false,
+    "source": {
+     "name": "株探",
+     "url": "https://s.kabutan.jp/news/n202612031170/"
+    },
+    "note": "涨跌幅为计算值（涨 977.17 点）"
+   }
+  ]
+ },
+ "today": [
+  {
+   "when": "09:15",
+   "r": "cn",
+   "text": "人民币中间价（3日 6.7052，上调 27 个基点）"
+  },
+  {
+   "when": "全天",
+   "r": "cn",
+   "text": "人民银行 8000 亿元 3 个月期买断式逆回购（#3）"
+  },
+  {
+   "when": "开盘",
+   "r": "cn",
+   "text": "成交能否止住缩量（#1）；网络安全、量子方向对隔夜美股的反应（#7）"
+  },
+  {
+   "when": "21:30",
+   "r": "gl",
+   "text": "美国 11月非农就业（一致预期 9 万人）"
+  }
+ ],
+ "sections": [
+  {
+   "id": "cn",
+   "title": "中国市场与政策",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 1,
+     "r": "cn",
+     "title": "A 股小幅收跌，沪深两市成交 1.63 万亿元",
+     "cred": 85,
+     "credReason": "21 财经与澎湃新闻的指数点位、涨跌幅一致；科创 50 只有一家来源。",
+     "tags": [
+      "A 股",
+      "化工",
+      "网络安全"
+     ],
+     "tagsA": [
+      "半导体"
+     ],
+     "body": "12月3日（周四）上证指数跌 0.10%，报 3664.02 点；深证成指跌 0.25%，报 11035.20 点；创业板指跌 0.80%，报 2464.51 点；科创 50 跌 1.04%，报 1383.20 点。沪深两市成交 16283 亿元，较上一交易日减少 1899 亿元；中新经纬称全市场成交 1.64 万亿元。化工、贵金属、计算机软件、网络安全领涨，传媒、煤炭领跌，半导体、电子午后走低，GPU、物理 AI 概念调整。",
+     "why": {
+      "an": false,
+      "text": "成交继续萎缩（上期 #2 为 1.83 万亿元），指数跌幅小但科技成长方向回吐；澎湃称市场整体 β 驱动偏弱，指数表现与题材活跃度形成反差。"
+     },
+     "sources": [
+      {
+       "name": "21 财经",
+       "kind": "独立媒体",
+       "time": "12月3日 15:21",
+       "url": "https://www.21jingji.com/article/20261203/herald/22cf71901279c9146bcef23103291bff.html"
+      },
+      {
+       "name": "澎湃新闻（中国宁波网转载）",
+       "kind": "独立媒体",
+       "time": "12月3日 15:33",
+       "url": "http://news.cnnb.com.cn/system/2026/12/03/030840758.shtml"
+      },
+      {
+       "name": "中新经纬（京报网转载）",
+       "kind": "独立媒体",
+       "time": "12月3日 15:49",
+       "url": "https://news.bjd.com.cn/2026/12/03/12053127.shtml"
+      }
+     ],
+     "diff": "上涨家数说法不一：21 财经为 3368 家，京报网标题称超 3500 只，口径可能不同，正文不写具体家数。沪深两市 16283 亿元与全市场 1.64 万亿元口径不同（后者含北交所）。",
+     "data": "券商观点（转述）：中信建投称前期成长板块估值和杠杆资金压力有所释放，跨年行情以结构性为主；中原证券称 12月大概率震荡上行、磨底仍是主基调。"
+    },
+    {
+     "type": "item",
+     "n": 2,
+     "r": "cn",
+     "title": "恒指跌 0.56% 连跌 3 日，主板成交约 1742 亿港元",
+     "cred": 85,
+     "credReason": "香港电台与 21 财经点位、涨跌幅一致；南向资金只有一家来源。",
+     "tags": [
+      "港股",
+      "AI"
+     ],
+     "tagsA": [],
+     "body": "12月3日恒生指数跌 126 点（0.56%），报 22536.62 点，连跌 3 日；恒生科技指数跌 0.64%，报 3517.81 点，盘中曾跌破 3500 点；国企指数跌 0.97%，报 7532.38 点。主板成交逾 1742 亿港元。中行、建行、国寿跌近 2%，汇丰、友邦升 1% 至逾 2%；MINIMAX 升 19%、智谱升 3%。FX168 称南向资金当日净买入 12.12 亿元。",
+     "why": {
+      "an": false,
+      "text": "港股成交缩至 1742 亿港元（上期 F1 为 1915 亿港元），恒指连跌三日；两家来源都没有给出大市下跌原因，香港电台标题强调人工智能概念股造好。"
+     },
+     "sources": [
+      {
+       "name": "香港电台",
+       "kind": "独立媒体",
+       "time": "12月3日 16:34",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1880196-20261203.htm"
+      },
+      {
+       "name": "21 财经",
+       "kind": "独立媒体",
+       "time": "12月3日 16:36",
+       "url": "https://m.21jingji.com/article/20261203/herald/bac48435fd2a097ba25a4f551d6c5e13.html"
+      },
+      {
+       "name": "FX168",
+       "kind": "独立媒体",
+       "time": "12月3日 17:36",
+       "url": "https://www.fx168news.com/express/fastnews/1479353"
+      }
+     ],
+     "diff": "南向资金单位：FX168 原文写「亿元」，另有转载标题写「亿港元」，未能核实。"
+    },
+    {
+     "type": "item",
+     "n": 3,
+     "r": "cn",
+     "title": "央行今日开展 8000 亿元 3 个月期买断式逆回购",
+     "cred": 85,
+     "credReason": "香港电台与经济参考报内容一致，均转述人民银行公告。",
+     "tags": [
+      "流动性",
+      "人民银行"
+     ],
+     "tagsA": [
+      "债市"
+     ],
+     "body": "人民银行 12月3日晚公告，12月4日以固定数量、利率招标、多重价位中标方式开展 8000 亿元 3 个月期买断式逆回购。12月5日有 5000 亿元 3 个月期买断式逆回购到期，即加量续作 3000 亿元；香港电台引路透统计称，12月共有 1.1 万亿元买断式逆回购到期。3日人民银行开展 4510 亿元隔夜逆回购，DR007 加权 1.28%。",
+     "why": {
+      "an": false,
+      "text": "东方金诚王青称买断式逆回购恢复加量续作且规模较大，央行会综合运用中短期工具保持流动性充裕；招联董希淼称有一定跨年流动性前置安排的成分，直接功能更偏向削峰填谷和对冲到期。"
+     },
+     "sources": [
+      {
+       "name": "香港电台",
+       "kind": "独立媒体",
+       "time": "12月3日 17:51",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1880209-20261203.htm"
+      },
+      {
+       "name": "经济参考报（东方财富转载）",
+       "kind": "独立媒体",
+       "time": "12月4日 04:29",
+       "url": "https://finance.eastmoney.com/a/202612043946968041.html"
+      },
+      {
+       "name": "中新网",
+       "kind": "独立媒体",
+       "time": "12月3日 09:36",
+       "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741777.shtml"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 4,
+     "r": "cn",
+     "title": "港交所就增设早市、晚市交易时段征求意见至明年 1月29日",
+     "cred": 75,
+     "credReason": "只有香港电台一家报道，港交所原文未核对。",
+     "tags": [
+      "港股",
+      "港交所"
+     ],
+     "tagsA": [],
+     "body": "港交所 12月3日发布延长交易时段讨论文件，咨询期两个月，至 2027年1月29日。选项包括新增上午 6 时至 9 时早间时段、下午 6 时至翌日凌晨 1 时晚间时段、两者都设或维持现状；现行开市前时段、持续交易时段和收市竞价预计不变。行政总裁陈翊庭称将以开放态度听取市场意见。",
+     "why": {
+      "an": false,
+      "text": "港交所称要评估对便利、流动性、价格发现和吸引国际投资者的效果，晚市是为了与欧洲、北美市场有更多重叠时间；实施时间未提。"
+     },
+     "sources": [
+      {
+       "name": "香港电台",
+       "kind": "独立媒体",
+       "time": "12月3日 17:06",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1880201-20261203.htm"
+      }
+     ],
+     "flag": "单一来源"
+    },
+    {
+     "type": "item",
+     "n": 5,
+     "r": "cn",
+     "title": "11月 RatingDog 中国服务业 PMI 升至 51.4",
+     "cred": 70,
+     "credReason": "只有一家媒体转述标普全球数据，原新闻稿未核对。",
+     "tags": [
+      "中国经济",
+      "PMI"
+     ],
+     "tagsA": [
+      "消费"
+     ],
+     "body": "标普全球 12月3日公布，11月 RatingDog 中国通用服务业 PMI 为 51.4，10月为 50.8。就业指数自今年 4月以来首次下降，新业务和新出口订单增速放缓。",
+     "why": {
+      "an": true,
+      "text": "服务业景气回升但就业转弱 → 内需修复的持续性存疑；对 A 股消费、服务板块的影响取决于后续官方数据是否同向（分析）。"
+     },
+     "sources": [
+      {
+       "name": "经济日报（联合报系）",
+       "kind": "独立媒体",
+       "time": "12月3日 20:03",
+       "url": "https://money.udn.com/money/story/5603/9918732"
+      }
+     ],
+     "flag": "单一来源"
+    },
+    {
+     "type": "flash",
+     "id": "F1",
+     "r": "cn",
+     "cred": 75,
+     "text": "人民币：12月3日中间价 6.7052，上调 27 个基点；在岸人民币 16:30 收报 6.6593，较上日跌 3 点子，为一周低位。香港电台引分析称，美国数据增强加息预期、美元走高，出口商结汇部分抵消影响。",
+     "reason": "中间价与收盘价各只有一家已打开来源。",
+     "source": {
+      "name": "中新网；香港电台",
+      "time": "3日 09:26；17:11",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741774.shtml"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "F2",
+     "r": "cn",
+     "cred": 75,
+     "text": "两融：截至 12月2日沪深北两融余额 22328.65 亿元，较前一交易日增加 156.86 亿元，连续 4 个交易日增加，累计增加 982.22 亿元；证券时报数据宝称电子行业融资增加居前。",
+     "reason": "单一来源，12月3日数据尚未取到。",
+     "source": {
+      "name": "证券时报·数据宝（东方财富转载）",
+      "time": "3日 09:54",
+      "url": "https://finance.eastmoney.com/a/202612033946338688.html"
+     }
+    }
+   ]
+  },
+  {
+   "id": "os",
+   "title": "海外宏观与市场",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "data",
+     "title": "数据",
+     "r": "gl",
+     "cols": [
+      "北京时间",
+      "指标",
+      "实际",
+      "预期",
+      "前值"
+     ],
+     "rows": [
+      {
+       "r": "gl",
+       "cells": [
+        "3日 18:00",
+        "欧元区 10月 PPI 环比",
+        "+1.7%",
+        "+1.5%（investingLive）",
+        ""
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "3日 21:30",
+        "美国初请失业金人数",
+        "18.1 万",
+        "19.5 万（investingLive）",
+        ""
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "3日 23:00",
+        "美国 11月 ISM 服务业 PMI",
+        "55.8",
+        "54.5（investingLive、Kitco）",
+        "54.5"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "3日 23:00",
+        "美国 10月工厂订单环比",
+        "+1.0%",
+        "+0.4%（investingLive）",
+        "+2.0%（修正）"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 6,
+     "r": "gl",
+     "title": "美股分化：道指跌 0.20% 结束 7 连升，纳指涨 0.34%",
+     "cred": 90,
+     "credReason": "香港电台与 investingLive 点位、涨跌幅一致。",
+     "tags": [
+      "美股"
+     ],
+     "tagsA": [],
+     "body": "美东 12月3日（周四，北京 4日 05:00 收盘）标普 500 涨 0.06%，报 7405.98 点；纳斯达克综合指数涨 0.34%，报 24773.02 点；道琼斯指数跌 0.20%，报 51156.87 点，结束 7 个交易日连升，盘中曾跌逾 520 点。标普 500、纳指盘中低点曾分别跌 0.8%、0.7%，尾盘回升。",
+     "why": {
+      "an": false,
+      "text": "据香港电台，科技巨头呼吁更新加密系统应对 AI 威胁，带动网络安全股（#7）；英伟达因黄仁勋出席国会听证下跌（M3），限制科技股升幅；市场等待周五非农。"
+     },
+     "sources": [
+      {
+       "name": "香港电台",
+       "kind": "独立媒体",
+       "time": "12月4日 06:08",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1880260-20261204.htm"
+      },
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月4日 06:07",
+       "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+      },
+      {
+       "name": "StockTitan",
+       "kind": "独立媒体",
+       "time": "12月4日 07:11",
+       "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 7,
+     "r": "gl",
+     "title": "美方催促加快后量子加密迁移，网络安全股涨逾 13%",
+     "cred": 80,
+     "credReason": "StockTitan、investingLive、香港电台对板块方向一致；个股涨幅来自 StockTitan 一家。",
+     "tags": [
+      "网络安全",
+      "量子",
+      "加密资产"
+     ],
+     "tagsA": [
+      "A 股"
+     ],
+     "body": "美国国家安全局（NSA）12月2日敦促国家安全系统加快迁移到后量子密码，称前沿 AI 模型开发者的最新发现影响部分在用加密系统；CISA、NSA 和国家网络总监办公室联合声明称目前不构成「即时且广泛的威胁」，但要求加快升级。12月3日收盘 Palo Alto 涨 14.17%、CrowdStrike 涨 13.53%、Cloudflare 涨 13.23%，IonQ 涨 20.32%；Strategy 跌 15.49%、Coinbase 跌 9.92%。",
+     "why": {
+      "an": false,
+      "text": "investingLive 称 Palo Alto、Cloudflare 受抗量子安全需求推动；加密资产相关股同日重挫（M2）。对 A 股网络安全、量子板块是同向的海外映射，3日 A 股网络安全已领涨（#1）。"
+     },
+     "sources": [
+      {
+       "name": "StockTitan",
+       "kind": "独立媒体",
+       "time": "12月4日 07:11",
+       "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"
+      },
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月4日 06:07",
+       "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+      },
+      {
+       "name": "香港电台",
+       "kind": "独立媒体",
+       "time": "12月4日 06:08",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1880260-20261204.htm"
+      }
+     ],
+     "quote": "not an immediate and widespread threat",
+     "diff": "StockTitan 引述密码学者称，与 Anthropic 相关的格问题量子攻击远不足以破解 NIST 标准 ML-KEM/ML-DSA。"
+    },
+    {
+     "type": "item",
+     "n": 8,
+     "r": "gl",
+     "title": "美国 11月 ISM 服务业 PMI 55.8，高于预期",
+     "cred": 95,
+     "credReason": "ISM 新闻稿原文，Kitco 与 investingLive 数字一致。",
+     "tags": [
+      "美国经济",
+      "美联储"
+     ],
+     "tagsA": [
+      "美债"
+     ],
+     "body": "ISM 北京时间 12月3日 23:00 公布，11月服务业 PMI 为 55.8，10月为 54.5。分项：商业活动 59.4（前值 53.8），新订单 61.9（前值 55.9），就业 48.9（前值 51.4，重回收缩），价格 68.5（前值 73.0）。预期 54.5 出自 investingLive 和 Kitco。",
+     "why": {
+      "an": false,
+      "text": "investingLive 称服务业需求回升快于招聘；需求强、价格分项回落、就业转弱，三者方向不一，今晚非农（21:30）是检验加息预期的下一个数据。"
+     },
+     "sources": [
+      {
+       "name": "ISM 新闻稿（PR Newswire）",
+       "kind": "一手原文",
+       "time": "12月3日 23:00",
+       "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html"
+      },
+      {
+       "name": "Kitco News",
+       "kind": "独立媒体",
+       "time": "12月3日 23:00",
+       "url": "https://www.kitco.com/news/article/2026-12-03/gold-rises-3765oz-after-ism-services-pmi-improves-558-november"
+      },
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月4日 06:07",
+       "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+      }
+     ],
+     "quote": "Demand is picking up faster than hiring"
+    },
+    {
+     "type": "item",
+     "n": 9,
+     "r": "gl",
+     "title": "WTI 原油结算跌约 3% 至 84.36 美元",
+     "cred": 75,
+     "credReason": "结算价只有 investingLive 一家可用来源。",
+     "tags": [
+      "原油"
+     ],
+     "tagsA": [],
+     "body": "WTI 1月合约 12月3日结算 84.36 美元/桶，较上期 86.99 美元跌 2.63 美元，约 3.0%；布伦特 2月合约结算 92.94 美元，跌 2.5%。",
+     "why": {
+      "an": false,
+      "text": "investingLive 称美国商业原油库存增加带来压力（即上期 M2 已写的 EIA 数据），霍尔木兹海峡油轮事件（#12）让中东供应风险继续受关注；油价与海峡冲突升级的消息方向相反。"
+     },
+     "sources": [
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月4日 06:07",
+       "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+      }
+     ],
+     "flag": "单一来源"
+    },
+    {
+     "type": "item",
+     "n": 10,
+     "r": "gl",
+     "title": "日美财长会谈，同意在外汇市场保持密切协调",
+     "cred": 70,
+     "credReason": "会谈内容只有 FX168 一家已打开来源；日元报价两家一致。",
+     "tags": [
+      "日元",
+      "汇率"
+     ],
+     "tagsA": [],
+     "body": "日本财务大臣片山皋月与美国财长贝森特 12月3日视频通话约 25 分钟，同意在外汇市场保持密切协调和高度警惕；片山称两国领导人一致认为日元估值过低并不可取，并称将毫不犹豫采取果断行动。美元兑日元 2日曾升至 161.47，会谈消息后跌回 161 以下；美东尾盘约 160.87。",
+     "why": {
+      "an": false,
+      "text": "FX168 称市场视之为可能再度联合干预的信号，但声明未明确宣布；日元汇率变化会影响港股、A 股中与日本相关的出口和汇率敏感板块（分析）。"
+     },
+     "sources": [
+      {
+       "name": "FX168（英为财情港版）",
+       "kind": "独立媒体",
+       "time": "12月4日 05:48",
+       "url": "https://hk.investing.com/news/forex-news/article-1789865"
+      },
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月4日 06:07",
+       "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "M1",
+     "r": "gl",
+     "cred": 75,
+     "text": "比特币：Bitstamp 报价盘中最低 50898 美元，跌破 11月低点，尾盘约 53561 美元，跌约 9.0%；investingLive 称美国政府就 AI 相关密码学发现发出警告是背景，香港电台称盘中一度急跌近 14%。",
+     "reason": "两家来源方向一致，盘中跌幅略有出入。",
+     "source": {
+      "name": "investingLive；香港电台",
+      "time": "4日 06:07",
+      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "M2",
+     "r": "gl",
+     "cred": 75,
+     "text": "英伟达：CEO 黄仁勋在参议院就先进芯片如何流入中国被问询，英伟达盘中最多跌 3.7%，收跌 0.8%（investingLive）；香港电台称跌近 1%。",
+     "reason": "两家来源一致，听证原文未读到。",
+     "source": {
+      "name": "investingLive；香港电台",
+      "time": "4日 06:07",
+      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "M3",
+     "r": "gl",
+     "cred": 75,
+     "text": "黄金：现货金美东尾盘约 3733 美元/盎司，涨 1.97%；Kitco 称 ISM 公布后几分钟一度报 3764.79 美元，日内涨 2.90%。白银约 45.95 美元，涨 3.22%。",
+     "reason": "两家来源时点不同，均非结算价。",
+     "source": {
+      "name": "investingLive；Kitco",
+      "time": "4日 06:07；3日 23:00",
+      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "M4",
+     "r": "gl",
+     "cred": 55,
+     "text": "FedWatch：TradingKey 3日（ISM 公布前）引 CME FedWatch 称，12月 FOMC 加息 25 个基点的概率为 91.8%，加息 50 个基点为 8.2%。FOMC 美东 8—9日开会。",
+     "reason": "转引数据，且早于 3日的数据发布。",
+     "source": {
+      "name": "TradingKey",
+      "time": "3日",
+      "url": "https://www.tradingkey.com/analysis/economic/indicators/262332740-us-nonfarm-payrolls-friday-job-fed-hike-bets-unwind-tradingkey"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "M5",
+     "r": "gl",
+     "cred": 65,
+     "text": "欧股 3日涨跌互见：德国 DAX 涨 0.31%，法国 CAC40 涨 0.10%，英国富时 100 涨 0.23%，意大利富时 MIB 跌 0.50%。",
+     "reason": "单一来源。",
+     "source": {
+      "name": "investingLive",
+      "time": "4日 06:07",
+      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "title": "地缘与冲突",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "hot",
+     "title": "热点",
+     "r": "gl",
+     "cols": [
+      "热点",
+      "最新变化",
+      "来源提到的资产"
+     ],
+     "rows": [
+      {
+       "r": "gl",
+       "cells": [
+        "伊朗与霍尔木兹海峡",
+        "伊方称若能源设施遭袭将打击地区石油码头（#11）；据报美伊交火升至夏季以来最高，一艘 LNG 船被击中（#12）",
+        "地区石油码头、LNG 船与商船航运（Times of Israel）"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "俄乌",
+        "基辅商场遭导弹袭击 4 死（#13）",
+        "俄炼油厂（乌方说法，Al Jazeera）"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "中美关税",
+        "美贸易代表称对华关税总体或达约 45%（#14）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "也门与沙特",
+        "沙特联军称拦截射向利雅得的巡航导弹（I2）",
+        "来源未提及"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 11,
+     "r": "gl",
+     "title": "伊朗陆军司令称若能源设施遭袭将打击地区石油码头",
+     "cred": 65,
+     "credReason": "Times of Israel 与 Al Jazeera 均报道该表态；内容是伊方单方面威胁。",
+     "tags": [
+      "原油",
+      "中东"
+     ],
+     "tagsA": [],
+     "body": "伊朗陆军司令阿卜杜拉希 12月3日称，若伊朗能源设施遭袭，将打击地区石油码头，使海峡「无物可过」。伊朗外交部称美国封锁伊朗港口是侵略行为，协助封锁的国家须承担后果。同日特朗普称美国正以「海军史上最好的封锁」重创伊朗，且没有动用主要力量（Al Jazeera）。",
+     "why": {
+      "an": false,
+      "text": "Times of Israel 背景称美以对伊战争今年 2月开打、4月脆弱停火期间曾令全球能源价格飙升；威胁指向地区能源设施 → 原油供应风险溢价（分析）。"
+     },
+     "sources": [
+      {
+       "name": "Times of Israel",
+       "kind": "独立媒体",
+       "time": "12月3日 约17:26",
+       "url": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer/"
+      },
+      {
+       "name": "Al Jazeera",
+       "kind": "独立媒体",
+       "time": "12月3日",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+      }
+     ],
+     "flag": "伊方说法"
+    },
+    {
+     "type": "item",
+     "n": 12,
+     "r": "gl",
+     "title": "据报美伊霍尔木兹交火升至夏季以来最高，一艘 LNG 船被击中",
+     "cred": 45,
+     "credReason": "交火强度来自《纽约时报》援引匿名美国官员（经 Times of Israel 转述）；LNG 船受袭有英国海事机构和印度官员说法。",
+     "tags": [
+      "航运",
+      "LNG",
+      "原油"
+     ],
+     "tagsA": [],
+     "body": "Times of Israel 12月3日引《纽约时报》援引美国官员称，近两周美伊在霍尔木兹海峡附近的交火强度为夏季以来最高；11月中以来，伊朗至少袭击 15 艘在美方护航下驶出海峡的商船。英国海事贸易行动办公室（UKMTO）称一艘 LNG 船出港时被不明飞行物击中，船员安全；印度航运部长称该船为利比里亚籍 MT Glasgow，2日过海峡时被击中。五角大楼和白宫称局势可控。",
+     "why": {
+      "an": true,
+      "text": "航运风险上升与 3日油价下跌（#9）同时出现，说明市场暂未按冲突升级定价；若商船受袭继续增加，原油与航运运价的风险溢价可能回升（分析）。"
+     },
+     "sources": [
+      {
+       "name": "Times of Israel",
+       "kind": "独立媒体",
+       "time": "12月3日 约17:26",
+       "url": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer/"
+      },
+      {
+       "name": "Gulf News",
+       "kind": "独立媒体",
+       "time": "12月3日 约17:28",
+       "url": "https://gulfnews.com/world/mena/middle-east-conflict-houthis-claim-strike-on-saudi-camp-housing-syrian-troops-1.500769566"
+      }
+     ],
+     "flag": "匿名来源",
+     "diff": "伊斯兰革命卫队称一艘油轮在海峡触雷起火（一方说法，Gulf News 转述），未提船名，无法确认是否与 MT Glasgow 为同一艘。"
+    },
+    {
+     "type": "item",
+     "n": 13,
+     "r": "gl",
+     "title": "俄军导弹击中基辅商场，4 人死亡",
+     "cred": 80,
+     "credReason": "Euronews 与 Al Jazeera 报道一致，伤亡为当地官方初步通报。",
+     "tags": [
+      "俄乌"
+     ],
+     "tagsA": [
+      "原油"
+     ],
+     "body": "基辅市长克利奇科称，12月3日俄军袭击击中奥博隆区一座商场，4 人遇难；Al Jazeera 称导弹击中商场屋顶起火，约 20 人送医。Euronews 称此前 2日俄军袭击全乌至少 24 人死亡。俄国防部称一夜在 20 多个地区和克里米亚击落 918 架乌军无人机（俄方说法）；乌方称无人机击中鞑靼斯坦 Taneco 炼油厂（乌方说法）。",
+     "why": {
+      "an": false,
+      "text": "Al Jazeera 称美国主导的和平斡旋仍陷僵局；双方互袭能源设施仍在持续（分析）。"
+     },
+     "sources": [
+      {
+       "name": "Euronews",
+       "kind": "独立媒体",
+       "time": "12月3日 16:30",
+       "url": "https://euronews.com/2026/12/03/at-least-24-killed-in-russian-strikes-across-ukraine-with-four-more-dead-in-kyiv-shopping-"
+      },
+      {
+       "name": "Al Jazeera",
+       "kind": "独立媒体",
+       "time": "12月3日",
+       "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre"
+      },
+      {
+       "name": "Daily Tribune",
+       "kind": "独立媒体",
+       "time": "12月4日 02:59",
+       "url": "https://tribune.net.ph/2026/12/03/ukraine-hits-russia-with-hundreds-of-drones"
+      }
+     ],
+     "flag": "初步通报"
+    },
+    {
+     "type": "item",
+     "n": 14,
+     "r": "cn",
+     "title": "美贸易代表称对华关税或再加约 20 个百分点",
+     "cred": 60,
+     "credReason": "只有一家媒体转述格里尔接受 Fox Business 的采访；无正式文件或时间表。",
+     "tags": [
+      "关税",
+      "中美"
+     ],
+     "tagsA": [
+      "人民币",
+      "A 股"
+     ],
+     "body": "据 Malay Mail 12月3日报道，美国贸易代表格里尔接受 Fox Business 采访称，美国对华平均关税约 25%，提议再加约 20 个百分点，总体「或达 45%」；报道援引《华尔街日报》称美国将很快宣布对包括中国、欧盟在内的数十个国家加征关税。",
+     "why": {
+      "an": true,
+      "text": "若落地，将直接影响中国对美出口链和人民币汇率预期（分析）；目前只是官员表态，没有法律文件和生效时间。"
+     },
+     "sources": [
+      {
+       "name": "Malay Mail",
+       "kind": "独立媒体",
+       "time": "12月3日 16:06",
+       "url": "https://www.malaymail.com/news/money/2026/12/03/us-tariffs-on-china-could-hit-45pc-trade-chief-says-and-beijing-is-not-happy/245779"
+      }
+     ],
+     "flag": "单一来源",
+     "diff": "报道所引中方商务部的反对表态可能是 11月26日的旧表态，本期未取到中方对此次言论的当日回应。"
+    },
+    {
+     "type": "item",
+     "n": 15,
+     "r": "gl",
+     "title": "美参院距 12月11日经费到期仍无方案，考虑一周临时拨款",
+     "cred": 60,
+     "credReason": "只有一家媒体报道。",
+     "tags": [
+      "美国财政"
+     ],
+     "tagsA": [],
+     "body": "Washington Sun 报道，参院多数党领袖图恩称谈判仍在进行，「会确保政府获得拨款」，可考虑一周期临时拨款，多数方倾向延至 3月；文本需在周末前公布才能在 12月11日前表决。民主党参议员提案限制未经国会授权的对伊进攻行动经费，核心分歧在对伊战争经费。",
+     "why": {
+      "an": true,
+      "text": "联邦经费 12月11日到期（上期 ⑥）；若出现停摆，美国数据发布和财政不确定性上升（分析）。"
+     },
+     "sources": [
+      {
+       "name": "Washington Sun",
+       "kind": "独立媒体",
+       "time": "12月4日 约07:47",
+       "url": "https://www.washingtonsun.com/congress/senate-leaders-government-funding-shutdown-weeklong-stopgap-iran-war"
+      }
+     ],
+     "flag": "单一来源"
+    },
+    {
+     "type": "flash",
+     "id": "I1",
+     "r": "gl",
+     "cred": 50,
+     "text": "美国财政部提议把巴基斯坦联合银行（UBL）阿联酋分行切出美国银行体系，称其自 2024年1月以来为可能与伊朗影子银行网络有关的公司处理逾 7.75 亿美元；提议设 30 天征求意见期，UBL 称已启动内部调查。",
+     "reason": "单一媒体转述，财政部原文和发布日期未核对。",
+     "source": {
+      "name": "Times of Israel",
+      "time": "3日 约17:26",
+      "url": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer/"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "I2",
+     "r": "gl",
+     "cred": 50,
+     "text": "沙特领导的联军称 3日上午拦截一枚射向利雅得的巡航导弹，残骸落在办公楼，民防称 4 人受伤；胡塞武装称打击了沙特境内驻有叙利亚部队的营地（一方说法）。",
+     "reason": "单一来源，时间为推定。",
+     "source": {
+      "name": "Gulf News",
+      "time": "3日 09:08 起",
+      "url": "https://gulfnews.com/world/mena/middle-east-conflict-houthis-claim-strike-on-saudi-camp-housing-syrian-troops-1.500769566"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "I3",
+     "r": "gl",
+     "cred": 50,
+     "text": "加沙国际稳定部队美方指挥官、少将杰弗斯称，60 天内可接收至多 500 名部队。",
+     "reason": "单一来源，仅美方说法。",
+     "source": {
+      "name": "Gulf News",
+      "time": "3日 约22:27",
+      "url": "https://gulfnews.com/world/mena/middle-east-conflict-houthis-claim-strike-on-saudi-camp-housing-syrian-troops-1.500769566"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 16,
+     "r": "cn",
+     "title": "DeepSeek 发布风险政策：按能力分三级决定是否开放权重",
+     "cred": 65,
+     "credReason": "IT之家转述 DeepSeek 透明度中心文件，原文未核对。",
+     "tags": [
+      "AI",
+      "开源模型"
+     ],
+     "tagsA": [
+      "A 股"
+     ],
+     "body": "据 IT之家 12月3日报道，DeepSeek 在官方透明度中心发布《AI 系统性风险管理政策摘要》：L1（能力低于当前最强开放权重模型）可开放权重；L2（达到或超过最强开放权重模型、但未达全球前沿）须做红线分析和审批，开放权重前还须做无防护评估、考虑分阶段发布；L3（达到或超过全球前沿）除非证明剩余风险与安全红线之间有充分安全裕度，否则不公开权重。",
+     "why": {
+      "an": false,
+      "text": "IT之家称此举或为未来更强模型设置开源门槛；国产开源大模型的发布节奏是 A 股、港股 AI 应用和算力链的预期变量之一（分析）。"
+     },
+     "sources": [
+      {
+       "name": "IT之家",
+       "kind": "独立媒体",
+       "time": "12月3日 21:47",
+       "url": "https://www.ithome.com/1/036/622.htm"
+      }
+     ],
+     "flag": "单一来源"
+    },
+    {
+     "type": "item",
+     "n": 17,
+     "r": "cn",
+     "title": "MiniMax 发布旗舰模型 M4，称 3T 参数",
+     "cred": 55,
+     "credReason": "公司自报指标，只有一家媒体转述，无第三方评测。",
+     "tags": [
+      "AI",
+      "港股"
+     ],
+     "tagsA": [],
+     "body": "MiniMax 12月3日晚发布旗舰模型 M4，官方称总参数 3T、支持 1M 上下文，经大规模强化学习后长程编码能力提升，可在大型代码库中连续数小时推进复杂工程任务；MiniMax Code 对 M4 原生适配。报道未给出基准分数、开源或定价信息。",
+     "why": {
+      "an": true,
+      "text": "3日港股 MINIMAX 涨 19%（#2）；性能为公司自述，能否转化为收入要看后续第三方评测和商业化数据（分析）。"
+     },
+     "sources": [
+      {
+       "name": "IT之家",
+       "kind": "独立媒体",
+       "time": "12月3日 21:43",
+       "url": "https://www.ithome.com/1/036/619.htm"
+      }
+     ],
+     "flag": "公司自报"
+    },
+    {
+     "type": "flash",
+     "id": "T1",
+     "r": "cn",
+     "cred": 55,
+     "text": "物理AI：华为智能汽车解决方案 BU 12月3日发布 11月报告，称辅助驾驶月活用户占比 94.5%，累计辅助驾驶里程约 185 亿公里（报道中有 184.8 亿和 186 亿两个口径）。",
+     "reason": "公司自报统计。",
+     "source": {
+      "name": "IT之家",
+      "time": "3日 23:38",
+      "url": "https://www.ithome.com/1/036/657.htm"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "T2",
+     "r": "gl",
+     "cred": 60,
+     "text": "AI：Anthropic 12月3日表示计划 2027 年初在印度设立前沿 AI 应用实验室，初期由小规模工程师团队与印度政府部门和非营利组织合作；未披露投资额。",
+     "reason": "单一媒体转述，属计划。",
+     "source": {
+      "name": "IT之家",
+      "time": "3日 20:50",
+      "url": "https://www.ithome.com/1/036/602.htm"
+     }
+    }
+   ]
+  },
+  {
+   "id": "corp",
+   "title": "重要公司动态",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 18,
+     "r": "gl",
+     "title": "据报欧委会指控 Meta 未有效打击诈骗广告、涉嫌违反 DSA",
+     "cred": 50,
+     "credReason": "IT之家转述《卫报》，欧委会原文未核对；程序阶段不明。",
+     "tags": [
+      "Meta",
+      "欧盟监管"
+     ],
+     "tagsA": [],
+     "body": "据《卫报》报道（IT之家 12月3日转述），欧委会称 Meta 未能有效阻止 Facebook、Instagram 上利用深度伪造名人图像推广虚假「投资机会」等诈骗广告，违反《数字服务法》义务；Meta 否认指控，案件仍在审查。若欧委会维持结论，最高可罚其全球年营业额的 6%。",
+     "why": {
+      "an": true,
+      "text": "涉及龙头公司的监管风险 → 罚款上限和合规成本 → 美股广告平台估值（分析）；目前是指控，不是处罚决定。"
+     },
+     "sources": [
+      {
+       "name": "IT之家（援引《卫报》）",
+       "kind": "独立媒体",
+       "time": "12月3日 23:29",
+       "url": "https://www.ithome.com/1/036/648.htm"
+      }
+     ],
+     "flag": "据报"
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "title": "其他要闻",
+   "blocks": [
+    {
+     "type": "flash",
+     "id": "D1",
+     "r": "gl",
+     "cred": 60,
+     "text": "灾害：大气河暴雨致南加州和墨西哥蒂华纳至少 3 人死亡；长滩单日降雨 4.06 英寸创历史纪录，洛杉矶、长滩港主要出港通道 I-710 部分路段 2日仍封闭，圣迭戈附近一个美墨口岸曾短暂关闭。",
+     "reason": "单一来源，伤亡为初步通报。",
+     "source": {
+      "name": "weather.com",
+      "time": "3日 23:26",
+      "url": "https://weather.com/2026/12/03/news/weather/storm-southern-california-tijuana-mexico-deaths"
+     }
+    }
+   ]
+  }
+ ],
+ "ahead": {
+  "rows": [
+   {
+    "when": "4日（五）21:30",
+    "date": "2026-12-04",
+    "r": "gl",
+    "what": "美国 11月非农就业、失业率",
+    "watch": "一致预期新增 9 万人、失业率 4.1%（investingLive 引 FactSet）；10月前值 16.5 万人（TradingKey）"
+   },
+   {
+    "when": "5日（六）",
+    "date": "2026-12-05",
+    "r": "cn",
+    "what": "5000 亿元 3 个月期买断式逆回购到期（#3）",
+    "watch": "已由 4日 8000 亿元加量续作"
+   },
+   {
+    "when": "周末",
+    "date": "2026-12-06",
+    "r": "gl",
+    "what": "美参院临时拨款文本（#15）",
+    "watch": "一周期还是延至 3月；对伊战争经费限制条款"
+   },
+   {
+    "when": "10日（四）凌晨",
+    "date": "2026-12-10",
+    "r": "gl",
+    "what": "FOMC 决议（美东 12月8—9日会议）",
+    "watch": "3日 FedWatch 转引加息 25 个基点约 92%（M4）"
+   },
+   {
+    "when": "11日（五）",
+    "date": "2026-12-11",
+    "r": "gl",
+    "what": "美国联邦经费到期（#15）；沪深 300 等指数调样收市后生效",
+    "watch": "是否通过临时拨款；调入股成交"
+   }
+  ],
+  "more": "日本央行 12月17—18日议息（FX168 称市场普遍预期加息）；港交所交易时段咨询 2027年1月29日截止（#4）。"
+ },
+ "threads": [
+  {
+   "no": "①",
+   "name": "美联储政策路径与美债利率",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断更成立",
+   "conf": 60,
+   "text": "ISM 服务业 55.8 高于预期，新订单 61.9（#8）；初请 18.1 万低于预期（数据表）；10 年期美债尾盘 5.097%，2 年期 4.881%（行情）。3日 FedWatch 转引 12月加息 25 个基点约 92%（M4）。",
+   "next": "12月4日 21:30 非农（一致预期 9 万人）；12月10日凌晨 FOMC 决议。",
+   "flip": "若非农明显低于 9 万人且 ISM 就业分项继续低于 50，则加息幅度预期可能回落；反之若非农高于预期，则加息 50 个基点的讨论升温。"
+  },
+  {
+   "no": "②",
+   "name": "中东冲突 → 油价 → 通胀",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 50,
+   "text": "伊方威胁打击地区石油码头（#11），据报霍尔木兹交火升至夏季以来最高（#12）；但 WTI 跌约 3% 至 84.36 美元，布伦特 92.94 美元（#9）。冲突消息与油价方向相反。",
+   "next": "商船受袭是否继续增加；布伦特能否守住 90 美元。",
+   "flip": "若交火升级而油价继续下跌，则「冲突 → 油价」的传导在减弱；反之若出现针对能源设施的实际打击，则强化。"
+  },
+  {
+   "no": "③",
+   "name": "AI 资本开支与信用",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 55,
+   "text": "纳指涨 0.34%，英伟达收跌 0.8%（#6、M2）；后量子加密催促带动网络安全股、打压加密资产（#7、M1）。高收益债利差 2日 3.48%，较 1日再收窄 3bp（行情）。",
+   "next": "高收益债利差新观测值；AI 硬件股能否企稳。",
+   "flip": "若高收益债利差回到 3.77% 以上、AI 股持续回吐，则判断需修正。"
+  },
+  {
+   "no": "④",
+   "name": "中国稳增长与资本市场开放",
+   "r": "cn",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 50,
+   "text": "央行加量续作买断式逆回购 3000 亿元（#3）；两融余额 2日 22328.65 亿元、连增 4 日（F2）；但 3日沪深成交缩至 1.63 万亿元（#1），恒指连跌 3 日（#2）；港交所研究增设早晚市（#4）。",
+   "next": "成交能否回到 2 万亿元以上；12月中央层面会议和数据。",
+   "flip": "若成交持续低于 2 万亿元、两融余额转为下降，则判断减弱。"
+  },
+  {
+   "no": "⑥",
+   "name": "美国中期选举及选后政策",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 55,
+   "text": "参院距 12月11日经费到期仍无方案，考虑一周期临时拨款；对伊战争经费限制是核心分歧（#15）。美贸易代表称对华关税总体或达约 45%（#14）。",
+   "next": "周末前拨款文本；对数十国加征关税的正式公告。",
+   "flip": "若 12月11日前未通过临时拨款而出现停摆，或关税正式落地，则财政与贸易不确定性上升、判断需修正。"
+  }
+ ],
+ "impacts": [
+  {
+   "title": "后量子加密主题：A 股网络安全、量子方向",
+   "r": "cn",
+   "conf": 40,
+   "basis": "一是美方催促加快后量子加密迁移，Palo Alto、CrowdStrike 等涨逾 13%（#7）；二是 3日 A 股网络安全已在领涨方向（#1）；三是加密资产相关股同日重挫（M1）。",
+   "effect": "海外网络安全股大涨 → A 股、港股同类主题情绪延续；以下传导是简报的分析，来源未提 A 股。",
+   "contra": "联合声明称目前不构成即时且广泛的威胁，有密码学者认为攻击远不足以破解现行标准（#7）；A 股题材已先行上涨，可能提前反映。",
+   "signals": "若今天网络安全板块高开后成交放大，则判断成立；反之若冲高回落，说明已被提前消化。"
+  },
+  {
+   "title": "买断式逆回购加量：跨年资金面",
+   "r": "cn",
+   "conf": 55,
+   "basis": "一是 4日 8000 亿元 3 个月期买断式逆回购，较到期量多 3000 亿元（#3）；二是 12月共有 1.1 万亿元买断式逆回购到期（#3）；三是 DR007 3日加权 1.28%（#3）。",
+   "effect": "中期流动性净投放 → 跨年资金利率平稳 → 对债市和高股息板块偏友好（分析）。",
+   "contra": "董希淼认为直接功能更偏向对冲到期；单次加量不代表货币政策方向变化。",
+   "signals": "若 DR007 在月中缴税和跨年前保持在 1.3% 附近，则判断成立；反之若资金利率明显上行，则需修正。"
+  }
+ ],
+ "notes": "本期较平日晚发布。行情：A 股、港股为 12月3日收盘；美股、原油为美东 3日收盘；美债为 investingLive 尾盘市场报价，不是财政部收盘值；黄金为尾盘读数；高收益债利差为 FRED 2日观测值。只有单一来源或尚未证实的重要事项：霍尔木兹交火强度（#12，匿名美国官员）；格里尔关税表态（#14）；参院拨款进展（#15）；DeepSeek 风险政策（#16，原文未核对）；欧委会对 Meta 的指控（#18）。还没有结果的事件：12月11日美国联邦经费；对数十国加征关税的正式公告。更正上一期：上期日程把 FOMC 决议写为 10日 03:00，本期来源只确认美东 9日公布，北京时间具体时刻待定。英文引语为简报译文，原文在各条「来源与原文」里。"
+}

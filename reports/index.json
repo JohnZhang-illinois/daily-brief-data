@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-04",
+  "title": "每日晨报 · 12月4日 周五",
+  "lead": "央行今日开展 8000 亿元 3 个月期买断式逆回购，较 5日到期量多 3000 亿元。",
+  "asOf": "2026-12-04T08:05+08:00",
+  "counts": {
+   "items": 18,
+   "flash": 13,
+   "high": 7,
+   "mid": 23,
+   "low": 1
+  },
+  "files": {
+   "issue": "2026-12-04/issue.json",
+   "page": "2026-12-04/page.html",
+   "full": "2026-12-04/full.md",
+   "glance": "2026-12-04/glance.md",
+   "pdfFull": "2026-12-04/full.pdf",
+   "pdfGlance": "2026-12-04/glance.pdf",
+   "poster": "2026-12-04/glance.png",
+   "script": "2026-12-04/audio.txt",
+   "audio": "2026-12-04/audio.mp3",
+   "audioShort": "2026-12-04/audio-short.mp3",
+   "scriptShort": "2026-12-04/audio-short.txt"
+  },
+  "audioSec": 382,
+  "audioShortSec": 142
+ },
+ {
   "date": "2026-12-03",
   "title": "每日晨报 · 12月3日 周四",
   "lead": "李强称将保持宏观政策力度，根据需要加强逆周期调节。",
