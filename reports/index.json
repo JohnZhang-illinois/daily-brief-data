@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-05",
+  "title": "每日晨报 · 12月5日 周六",
+  "lead": "A 股放量下跌，创业板指跌 4.48%，两市成交 2.02 万亿元。",
+  "asOf": "2026-12-05T08:15+08:00",
+  "counts": {
+   "items": 10,
+   "flash": 8,
+   "high": 7,
+   "mid": 9,
+   "low": 2
+  },
+  "files": {
+   "issue": "2026-12-05/issue.json",
+   "page": "2026-12-05/page.html",
+   "full": "2026-12-05/full.md",
+   "glance": "2026-12-05/glance.md",
+   "pdfFull": "2026-12-05/full.pdf",
+   "pdfGlance": "2026-12-05/glance.pdf",
+   "poster": "2026-12-05/glance.png",
+   "script": "2026-12-05/audio.txt",
+   "audio": "2026-12-05/audio.mp3",
+   "audioShort": "2026-12-05/audio-short.mp3",
+   "scriptShort": "2026-12-05/audio-short.txt"
+  },
+  "audioSec": 278,
+  "audioShortSec": 113
+ },
+ {
   "date": "2026-12-04",
   "title": "每日晨报 · 12月4日 周五",
   "lead": "央行今日开展 8000 亿元 3 个月期买断式逆回购，较 5日到期量多 3000 亿元。",

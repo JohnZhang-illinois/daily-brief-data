@@ -1,0 +1,1029 @@
+{
+ "schema": 1,
+ "date": "2026-12-05",
+ "title": "每日晨报 · 12月5日 周六",
+ "asOf": "2026-12-05T08:15+08:00",
+ "from": "2026-12-04T08:05+08:00",
+ "lead": {
+  "open": "美国 11月非农意外减少 6000 人（#4），10 年期美债收益率降至 5.01%（M1），但纳指跌 2.37%、英伟达跌 8.2%，抛售集中在芯片股（#5、#6）。4日 A 股创业板指已跌 4.48%、光通信和 CPO 重挫（#1），港股科技硬件同步下跌（#2）。今天周末休市，下周一看芯片链能否企稳，以及 10日凌晨 FOMC 决议。",
+  "an": true,
+  "top": [
+   {
+    "ref": 1,
+    "r": "cn",
+    "text": "A 股放量下跌，创业板指跌 4.48%，两市成交 2.02 万亿元。",
+    "tags": [
+     "A 股"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 4,
+    "r": "gl",
+    "text": "美国 11月非农减少 6000 人，预期新增 9 万；失业率 4.0%。",
+    "tags": [
+     "美国经济"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 6,
+    "r": "gl",
+    "text": "英伟达跌 8.2%，芯片股领跌，纳指跌 2.37%。",
+    "tags": [
+     "芯片"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 3,
+    "r": "cn",
+    "text": "证监会就内幕交易、老鼠仓处罚规则征求意见，内幕交易罚款最高十倍。",
+    "tags": [
+     "监管"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 8,
+    "r": "gl",
+    "text": "伊方称三艘油轮在霍尔木兹触雷，WTI 仍跌 1.43%。",
+    "tags": [
+     "原油"
+    ],
+    "tagsA": []
+   }
+  ]
+ },
+ "markets": {
+  "note": "周末休市 · A 股、港股 4日收盘；美股美东 4日收盘",
+  "rows": [
+   {
+    "id": "sse",
+    "name": "上证指数",
+    "r": "cn",
+    "last": 3618.69,
+    "unit": "点",
+    "chgPct": -1.24,
+    "dir": -1,
+    "time": "2026-12-04T15:00+08:00",
+    "timeText": "4日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://m.21jingji.com/article/20261204/herald/fa2e6c3821af371b7ed52b7d7ed6404c.html"
+    }
+   },
+   {
+    "id": "szse",
+    "name": "深证成指",
+    "r": "cn",
+    "last": 10701.06,
+    "unit": "点",
+    "chgPct": -3.03,
+    "dir": -1,
+    "time": "2026-12-04T15:00+08:00",
+    "timeText": "4日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://m.21jingji.com/article/20261204/herald/fa2e6c3821af371b7ed52b7d7ed6404c.html"
+    }
+   },
+   {
+    "id": "chinext",
+    "name": "创业板指",
+    "r": "cn",
+    "last": 2354.09,
+    "unit": "点",
+    "chgPct": -4.48,
+    "dir": -1,
+    "time": "2026-12-04T15:00+08:00",
+    "timeText": "4日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://m.21jingji.com/article/20261204/herald/fa2e6c3821af371b7ed52b7d7ed6404c.html"
+    }
+   },
+   {
+    "id": "star50",
+    "name": "科创 50",
+    "r": "cn",
+    "last": 1361.08,
+    "unit": "点",
+    "chgPct": -1.6,
+    "dir": -1,
+    "time": "2026-12-04T15:00+08:00",
+    "timeText": "4日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://m.21jingji.com/article/20261204/herald/fa2e6c3821af371b7ed52b7d7ed6404c.html"
+    },
+    "note": "单一来源"
+   },
+   {
+    "id": "turnover",
+    "name": "沪深两市成交额",
+    "r": "cn",
+    "unit": "万亿元",
+    "dir": 1,
+    "time": "2026-12-04T15:00+08:00",
+    "timeText": "4日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://m.21jingji.com/article/20261204/herald/fa2e6c3821af371b7ed52b7d7ed6404c.html"
+    },
+    "note": "沪深京三市 2.04 万亿元，较前日增 3959 亿元（国际金融报）",
+    "lastText": "2.02 万亿元",
+    "chgText": "放量"
+   },
+   {
+    "id": "hsi",
+    "name": "恒生指数",
+    "r": "cn",
+    "last": 22272.52,
+    "unit": "点",
+    "chgPct": -1.17,
+    "dir": -1,
+    "time": "2026-12-04T16:10+08:00",
+    "timeText": "4日收盘",
+    "stale": false,
+    "source": {
+     "name": "中证网",
+     "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/04/detail_2026120410056727.html"
+    }
+   },
+   {
+    "id": "hstech",
+    "name": "恒生科技",
+    "r": "cn",
+    "last": 3469.14,
+    "unit": "点",
+    "chgPct": -1.38,
+    "dir": -1,
+    "time": "2026-12-04T16:10+08:00",
+    "timeText": "4日收盘",
+    "stale": false,
+    "source": {
+     "name": "中证网",
+     "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/04/detail_2026120410056727.html"
+    }
+   },
+   {
+    "id": "dr007",
+    "name": "DR007",
+    "r": "cn",
+    "last": 1.2756,
+    "unit": "%",
+    "dir": -1,
+    "time": "2026-12-04T17:00+08:00",
+    "timeText": "4日",
+    "stale": false,
+    "source": {
+     "name": "新华财经",
+     "url": "https://www.cnfin.com/yw-lb/detail/20261204/4504770_1.html"
+    },
+    "chgText": "-0.7 个基点"
+   },
+   {
+    "id": "dji",
+    "name": "道琼斯",
+    "r": "gl",
+    "last": 50760.79,
+    "unit": "点",
+    "chgPct": -0.77,
+    "dir": -1,
+    "time": "2026-12-05T05:00+08:00",
+    "timeText": "美东 4日收盘",
+    "stale": false,
+    "source": {
+     "name": "新华社（21 财经转）",
+     "url": "https://m.21jingji.com/article/20261205/herald/43a4b485ebfa84ec22a6251f1e67d79f.html"
+    }
+   },
+   {
+    "id": "spx",
+    "name": "标普 500",
+    "r": "gl",
+    "last": 7297.07,
+    "unit": "点",
+    "chgPct": -1.47,
+    "dir": -1,
+    "time": "2026-12-05T05:00+08:00",
+    "timeText": "美东 4日收盘",
+    "stale": false,
+    "source": {
+     "name": "新华社（21 财经转）",
+     "url": "https://m.21jingji.com/article/20261205/herald/43a4b485ebfa84ec22a6251f1e67d79f.html"
+    }
+   },
+   {
+    "id": "ixic",
+    "name": "纳斯达克综合",
+    "r": "gl",
+    "last": 24186.78,
+    "unit": "点",
+    "chgPct": -2.37,
+    "dir": -1,
+    "time": "2026-12-05T05:00+08:00",
+    "timeText": "美东 4日收盘",
+    "stale": false,
+    "source": {
+     "name": "新华社（21 财经转）",
+     "url": "https://m.21jingji.com/article/20261205/herald/43a4b485ebfa84ec22a6251f1e67d79f.html"
+    }
+   },
+   {
+    "id": "ust10",
+    "name": "美债 10 年",
+    "r": "gl",
+    "last": 5.01,
+    "unit": "%",
+    "dir": -1,
+    "time": "2026-12-05T04:56+08:00",
+    "timeText": "美东 4日尾盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/"
+    },
+    "note": "尾盘报价，非财政部收盘值",
+    "chgText": "-6 个基点"
+   },
+   {
+    "id": "dxy",
+    "name": "美元指数",
+    "r": "gl",
+    "last": 104.899,
+    "unit": "",
+    "chgPct": -0.13,
+    "dir": -1,
+    "time": "2026-12-05T05:00+08:00",
+    "timeText": "美东 4日尾盘",
+    "stale": false,
+    "source": {
+     "name": "新华社（21 财经转）",
+     "url": "https://m.21jingji.com/article/20261205/herald/61fd4b1a2e73e9ceeb15b3c79683fc81.html"
+    }
+   },
+   {
+    "id": "usdjpy",
+    "name": "美元兑日元",
+    "r": "gl",
+    "last": 160.68,
+    "unit": "",
+    "dir": -1,
+    "time": "2026-12-05T05:00+08:00",
+    "timeText": "美东 4日尾盘",
+    "stale": false,
+    "source": {
+     "name": "新华社（21 财经转）",
+     "url": "https://m.21jingji.com/article/20261205/herald/61fd4b1a2e73e9ceeb15b3c79683fc81.html"
+    },
+    "chgText": "前一交易日 160.77"
+   },
+   {
+    "id": "eurusd",
+    "name": "欧元兑美元",
+    "r": "gl",
+    "last": 1.0831,
+    "unit": "",
+    "dir": 1,
+    "time": "2026-12-05T05:00+08:00",
+    "timeText": "美东 4日尾盘",
+    "stale": false,
+    "source": {
+     "name": "新华社（21 财经转）",
+     "url": "https://m.21jingji.com/article/20261205/herald/61fd4b1a2e73e9ceeb15b3c79683fc81.html"
+    },
+    "chgText": "前一交易日 1.0816"
+   },
+   {
+    "id": "wti",
+    "name": "WTI 原油（1月）",
+    "r": "gl",
+    "last": 83.15,
+    "unit": "美元/桶",
+    "chgPct": -1.43,
+    "dir": -1,
+    "time": "2026-12-05T05:00+08:00",
+    "timeText": "美东 4日结算",
+    "stale": false,
+    "source": {
+     "name": "新华社（21 财经转）",
+     "url": "https://m.21jingji.com/article/20261205/herald/f97a2b4739f79de0462d9505d4154fc4.html"
+    }
+   },
+   {
+    "id": "brent",
+    "name": "布伦特原油（2月）",
+    "r": "gl",
+    "last": 91.63,
+    "unit": "美元/桶",
+    "chgPct": -1.41,
+    "dir": -1,
+    "time": "2026-12-05T05:00+08:00",
+    "timeText": "4日结算",
+    "stale": false,
+    "source": {
+     "name": "新华社（21 财经转）",
+     "url": "https://m.21jingji.com/article/20261205/herald/f97a2b4739f79de0462d9505d4154fc4.html"
+    }
+   },
+   {
+    "id": "gold",
+    "name": "黄金",
+    "r": "gl",
+    "last": 3787,
+    "unit": "美元/盎司",
+    "dir": 1,
+    "time": "2026-12-05T04:56+08:00",
+    "timeText": "美东 4日尾盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/"
+    },
+    "note": "单一来源",
+    "chgText": "+54 美元"
+   }
+  ]
+ },
+ "today": [
+  {
+   "when": "全天",
+   "r": "cn",
+   "text": "A 股、港股周末休市"
+  }
+ ],
+ "sections": [
+  {
+   "id": "cn",
+   "title": "中国市场与政策",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 1,
+     "r": "cn",
+     "title": "A 股普跌：创业板指跌 4.48%，两市成交 2.02 万亿元",
+     "cred": 90,
+     "credReason": "21 财经、中新经纬、国际金融报三家涨跌幅一致；点位以 21 财经为准。",
+     "tags": [
+      "A 股"
+     ],
+     "tagsA": [
+      "光通信",
+      "半导体"
+     ],
+     "body": "12月4日（周五）上证指数跌 1.24% 报 3618.69 点，深证成指跌 3.03% 报 10701.06 点，创业板指跌 4.48% 报 2354.09 点，科创 50 跌 1.60%。沪深两市成交 2.02 万亿元；国际金融报称沪深京三市 2.04 万亿元，较前一交易日增加 3959 亿元。",
+     "why": {
+      "an": true,
+      "text": "放量下跌、个股普跌：CPO、光通信、半导体材料重挫，白酒、银行、家电逆势上涨；跌幅集中在前期强势的科技硬件方向，资金转向防御板块。"
+     },
+     "sources": [
+      {
+       "name": "21 财经",
+       "kind": "独立媒体",
+       "time": "12月4日 15:19",
+       "url": "https://m.21jingji.com/article/20261204/herald/fa2e6c3821af371b7ed52b7d7ed6404c.html"
+      },
+      {
+       "name": "中新经纬（中国新闻网）",
+       "kind": "独立媒体",
+       "time": "12月4日 15:11",
+       "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742717.shtml"
+      },
+      {
+       "name": "国际金融报（21 经济网转）",
+       "kind": "独立媒体",
+       "time": "12月4日 21:17",
+       "url": "https://www.21jingji.com/article/20261204/herald/b5070647b2435affa7e9c2227994d6cd.html"
+      }
+     ],
+     "diff": "成交额口径不同：21 财经 2.02 万亿元为沪深两市；中新经纬、国际金融报 2.04 万亿元为全市场（含北交所）。来源未给下跌原因。",
+     "data": "上涨 449 家、下跌 4750 家，涨停 39 家、跌停 67 家；成交额前五为中际旭创（约 253 亿元）、新易盛、长鑫科技、东山精密、兆易创新（21 财经）。"
+    },
+    {
+     "type": "item",
+     "n": 2,
+     "r": "cn",
+     "title": "恒指跌 1.17% 报 22272 点，科指跌 1.38%",
+     "cred": 90,
+     "credReason": "中证网与 FX168 点位、涨跌幅一致。",
+     "tags": [
+      "港股"
+     ],
+     "tagsA": [
+      "光通信"
+     ],
+     "body": "12月4日恒生指数跌 264.1 点（1.17%）报 22272.52 点；恒生科技指数跌 1.38% 报 3469.14 点；国企指数跌 0.97%。主板成交 2554.31 亿港元。",
+     "why": {
+      "an": true,
+      "text": "光通信、PCB 概念股领跌，长飞光纤光缆跌超 12%、中际旭创跌超 8%，阿里巴巴、腾讯分别跌 2.84%、2.17%；与 A 股同日的硬件链抛售同向。"
+     },
+     "sources": [
+      {
+       "name": "中证网",
+       "kind": "独立媒体",
+       "time": "12月4日 19:53",
+       "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/04/detail_2026120410056727.html"
+      },
+      {
+       "name": "FX168",
+       "kind": "独立媒体",
+       "time": "12月4日 16:23",
+       "url": "https://www.fx168news.com/article/1122650"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 3,
+     "r": "cn",
+     "title": "证监会就内幕交易、老鼠仓两项处罚规则征求意见",
+     "cred": 85,
+     "credReason": "新华财经与 21 财经报道一致；规则原文未打开，征求意见截止日未见。",
+     "tags": [
+      "监管"
+     ],
+     "tagsA": [],
+     "body": "12月4日证监会就《内幕交易行政处罚实施规则》和《利用未公开信息交易案件行政处罚实施规则》两份征求意见稿公开征求意见，同时发布 28 个反内幕交易典型案例（内幕交易 20 个、利用未公开信息交易 8 个）。",
+     "why": {
+      "an": false,
+      "text": "据 21 财经，内幕交易罚款最高可达违法所得的十倍，较旧《证券法》的五倍上限提高；老鼠仓规则按趋同交易金额分档（5000 万元以下、5000 万至 2 亿元、2 亿元以上），持续 3 年以上或涉及 150 只以上证券可升档。"
+     },
+     "sources": [
+      {
+       "name": "新华财经",
+       "kind": "独立媒体",
+       "time": "12月4日 18:20",
+       "url": "https://www.cnfin.com/yw-lb/detail/20261204/4504747_1.html"
+      },
+      {
+       "name": "21 财经",
+       "kind": "独立媒体",
+       "time": "12月4日 19:21",
+       "url": "https://m.21jingji.com/article/20261204/herald/0032bbf152554bd56c63156f79de8d77.html"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "F1",
+     "r": "cn",
+     "cred": 70,
+     "text": "资金面：4日人民银行隔夜逆回购投放 2230 亿元、到期 4510 亿元，净回笼约 2280 亿元；DR007 报 1.2756%，下行 0.7 个基点，资金面整体宽松。",
+     "reason": "新华财经货币市场日报，单一来源",
+     "source": {
+      "name": "新华财经",
+      "time": "12月4日 19:18",
+      "url": "https://www.cnfin.com/yw-lb/detail/20261204/4504770_1.html"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "F2",
+     "r": "cn",
+     "cred": 65,
+     "text": "港股：MiniMax 4日盘中一度涨超 40%，收涨超 17%，应用软件板块逆势活跃；来源未说明上涨原因。",
+     "reason": "FX168 单一来源",
+     "source": {
+      "name": "FX168",
+      "time": "12月4日 16:23",
+      "url": "https://www.fx168news.com/article/1122650"
+     }
+    }
+   ]
+  },
+  {
+   "id": "os",
+   "title": "海外宏观与市场",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "data",
+     "title": "数据",
+     "r": "gl",
+     "cols": [
+      "北京时间",
+      "指标",
+      "实际",
+      "预期",
+      "前值"
+     ],
+     "rows": [
+      {
+       "r": "gl",
+       "cells": [
+        "4日 21:30",
+        "美国 11月非农就业",
+        "-0.6 万",
+        "+9 万（investingLive）",
+        "+14.4 万（修正）"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "4日 21:30",
+        "美国 11月失业率",
+        "4.0%",
+        "",
+        "4.1%"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "4日 21:30",
+        "美国 11月平均时薪环比",
+        "+0.2%",
+        "",
+        ""
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "4日 21:30",
+        "加拿大 11月就业变化",
+        "+2.39 万",
+        "+2 万（investingLive）",
+        ""
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "4日 23:00",
+        "美国 12月密歇根消费者信心初值",
+        "55.7",
+        "53.0（investingLive）",
+        ""
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 4,
+     "r": "gl",
+     "title": "美国 11月非农减少 6000 人，失业率 4.0%",
+     "cred": 95,
+     "credReason": "美国劳工统计局原文，investingLive 数字一致。",
+     "tags": [
+      "美国经济",
+      "美联储"
+     ],
+     "tagsA": [],
+     "body": "美国劳工统计局 12月4日 21:30（美东 8:30）公布，11月非农就业减少 6000 人，基本持平；失业率 4.0%。平均时薪环比增 0.2% 至 38.10 美元，同比增 3.0%；劳动参与率 61.8%。9月、10月合计下修 7.8 万人，其中 10月由 +16.5 万修正为 +14.4 万。",
+     "why": {
+      "an": false,
+      "text": "据 investingLive，一致预期为新增 9 万人，失业率下降伴随参与率回落；数据公布后市场仍把下周加息视为确定，但明年继续加息的压力减轻。"
+     },
+     "sources": [
+      {
+       "name": "美国劳工统计局",
+       "kind": "一手原文",
+       "time": "12月4日 21:30",
+       "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+      },
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月5日 04:56",
+       "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 5,
+     "r": "gl",
+     "title": "美股下跌：纳指跌 2.37%，标普 500 科技板块跌 3.84%",
+     "cred": 85,
+     "credReason": "新华社收盘数字为准；investingLive 尾盘稿方向一致、幅度略大。",
+     "tags": [
+      "美股"
+     ],
+     "tagsA": [
+      "A 股科技硬件"
+     ],
+     "body": "美东 12月4日（周五，北京 5日 05:00 收盘）道琼斯指数跌 396.08 点（0.77%）报 50760.79 点，标普 500 跌 1.47% 报 7297.07 点，纳斯达克综合指数跌 2.37% 报 24186.78 点。标普 500 十一个行业六跌五涨，科技跌 3.84%、通信服务跌 1.32%领跌，医疗涨 1.57%、房地产涨 0.97%领涨。",
+     "why": {
+      "an": false,
+      "text": "据 investingLive，标普 500 上涨家数多于下跌家数，抛售集中在芯片股；非农疲弱减轻加息压力，利率敏感板块获支撑。"
+     },
+     "sources": [
+      {
+       "name": "新华社（21 财经转）",
+       "kind": "独立媒体",
+       "time": "12月5日 06:23",
+       "url": "https://m.21jingji.com/article/20261205/herald/43a4b485ebfa84ec22a6251f1e67d79f.html"
+      },
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月5日 04:56",
+       "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/"
+      }
+     ],
+     "diff": "investingLive 美东 15:56 的尾盘稿写标普 500 跌 1.5%、纳指跌 2.6%，早于收盘，以新华社收盘数字为准。"
+    },
+    {
+     "type": "item",
+     "n": 6,
+     "r": "gl",
+     "title": "英伟达跌 8.2%，博通、AMD 跌近 8%",
+     "cred": 70,
+     "credReason": "investingLive 单一来源；英伟达推迟 10-Q 的报道本身未经证实。",
+     "tags": [
+      "美股",
+      "芯片"
+     ],
+     "tagsA": [
+      "AI 算力"
+     ],
+     "body": "据 investingLive，美东 12月4日英伟达跌 8.2%，甲骨文跌 9.5%，博通跌 7.9%，AMD 跌 7.8%，英特尔跌 6.8%。",
+     "why": {
+      "an": false,
+      "text": "据 investingLive，一篇称 OpenAI 收入两个月持平的报道重燃对 AI 芯片投资的担忧，Semafor 关于英伟达可能推迟提交 10-Q 季报的未经证实报道加剧芯片股抛售；这是「AI 资本开支 → 收入」链条上收入端的负面信号。"
+     },
+     "sources": [
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月5日 04:56",
+       "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/"
+      }
+     ],
+     "flag": "据报"
+    },
+    {
+     "type": "item",
+     "n": 7,
+     "r": "gl",
+     "title": "WTI 原油跌 1.43% 至 83.15 美元",
+     "cred": 85,
+     "credReason": "新华社结算价与 investingLive（83.17 美元）基本一致。",
+     "tags": [
+      "原油"
+     ],
+     "tagsA": [],
+     "body": "12月4日纽约商品交易所 1月交货的 WTI 原油下跌 1.21 美元至每桶 83.15 美元，跌幅 1.43%；伦敦 2月交货的布伦特原油下跌 1.31 美元至每桶 91.63 美元，跌幅 1.41%。",
+     "why": {
+      "an": false,
+      "text": "同日伊方称多艘油轮在霍尔木兹触雷（#8），油价仍下跌；investingLive 称尾盘有美伊试图重启谈判的消息，但油价几乎没有变化。"
+     },
+     "sources": [
+      {
+       "name": "新华社（21 财经转）",
+       "kind": "独立媒体",
+       "time": "12月5日 06:23",
+       "url": "https://m.21jingji.com/article/20261205/herald/f97a2b4739f79de0462d9505d4154fc4.html"
+      },
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月5日 04:56",
+       "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "M1",
+     "r": "gl",
+     "cred": 65,
+     "text": "美债：10 年期美债收益率降 6 个基点至 5.01%；investingLive 称市场把下周 FOMC 加息视为确定。",
+     "reason": "investingLive 单一来源，尾盘报价",
+     "source": {
+      "name": "investingLive",
+      "time": "5日 04:56",
+      "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "M2",
+     "r": "gl",
+     "cred": 65,
+     "text": "黄金：非农公布后金价由跌约 100 美元转为上涨，尾盘涨 54 美元至 3787 美元/盎司。",
+     "reason": "investingLive 单一来源",
+     "source": {
+      "name": "investingLive",
+      "time": "5日 04:56",
+      "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "M3",
+     "r": "gl",
+     "cred": 80,
+     "text": "比特币：4日午后跌破 5 万美元，为 2024年8月以来首次，一度跌至 48966 美元；新华社称美国国家安全局 2日警告 AI 研究成果可能威胁现行加密技术，引发担忧。investingLive 称比特币单日跌 10.0%。",
+     "reason": "新华社与 investingLive 方向一致，跌幅口径不同",
+     "source": {
+      "name": "新华社（21 财经转）",
+      "time": "5日 06:23",
+      "url": "https://m.21jingji.com/article/20261205/herald/b8d8e723e4075493d97926fad91dc240.html"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "M4",
+     "r": "gl",
+     "cred": 65,
+     "text": "美元：美元指数尾盘报 104.899，跌 0.13%；美元兑日元 160.68，欧元兑美元 1.0831。",
+     "reason": "新华社单一来源",
+     "source": {
+      "name": "新华社（21 财经转）",
+      "time": "5日 06:23",
+      "url": "https://m.21jingji.com/article/20261205/herald/61fd4b1a2e73e9ceeb15b3c79683fc81.html"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "title": "地缘与冲突",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "hot",
+     "title": "热点",
+     "r": "gl",
+     "cols": [
+      "热点",
+      "最新变化",
+      "来源提到的资产"
+     ],
+     "rows": [
+      {
+       "r": "gl",
+       "cells": [
+        "伊朗与霍尔木兹海峡",
+        "伊方称三艘油轮触雷（#8）；伊朗总统称愿与美对话（#9）；美方称摧毁布雷无人艇（I1）",
+        "油轮航运（Gulf News）；油价（investingLive）"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "也门与沙特",
+        "沙特联军称连续第二晚拦截射向利雅得的导弹（I2）",
+        "来源未提及"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 8,
+     "r": "gl",
+     "title": "伊方称三艘油轮在霍尔木兹海峡触雷起火",
+     "cred": 45,
+     "credReason": "伊朗革命卫队单方说法，Gulf News 与 Times of Israel 均为转述，未独立核实。",
+     "tags": [
+      "原油",
+      "航运"
+     ],
+     "tagsA": [],
+     "body": "伊朗革命卫队海军称，自 3日夜间以来三艘油轮在霍尔木兹海峡触碰水雷后发生爆炸起火，两艘在阿曼哈萨布港以北，一艘在海峡以东穆桑代姆半岛外海，同行另两艘油轮折返。英国海上贸易行动办公室（UKMTO）另称阿曼湾一艘油轮机舱起火致数名船员受伤，原因未确认。",
+     "why": {
+      "an": true,
+      "text": "海峡航运风险继续上升，但同日油价下跌（#7），冲突消息与油价方向相反。"
+     },
+     "sources": [
+      {
+       "name": "Gulf News",
+       "kind": "独立媒体",
+       "time": "12月4日（来源未注明时区）",
+       "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828"
+      },
+      {
+       "name": "Times of Israel",
+       "kind": "独立媒体",
+       "time": "12月4日（来源未注明时区）",
+       "url": "https://www.timesofisrael.com/liveblog-december-04-2026/"
+      }
+     ],
+     "flag": "伊方说法"
+    },
+    {
+     "type": "item",
+     "n": 9,
+     "r": "gl",
+     "title": "伊朗总统称愿与美对话，巴基斯坦再提斡旋",
+     "cred": 70,
+     "credReason": "Gulf News 与 Times of Israel 均有报道，后者只见标题。",
+     "tags": [
+      "伊朗"
+     ],
+     "tagsA": [],
+     "body": "伊朗总统佩泽希齐扬称，德黑兰仍愿意对话、和平解决冲突，同时指责美国曾在此前谈判期间攻击伊朗；巴基斯坦总理夏巴兹再次提出在伊斯兰堡主持美伊会谈。Times of Israel 另转述报道称美国副总统万斯会见海湾官员，试图打开与德黑兰的沟通渠道。",
+     "why": {
+      "an": true,
+      "text": "若谈判渠道恢复，霍尔木兹航运和油价风险溢价可能回落；目前只有表态，没有会谈安排。"
+     },
+     "sources": [
+      {
+       "name": "Gulf News",
+       "kind": "独立媒体",
+       "time": "12月4日（来源未注明时区）",
+       "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828"
+      },
+      {
+       "name": "Times of Israel",
+       "kind": "独立媒体",
+       "time": "12月4日 19:30（来源未注明时区）",
+       "url": "https://www.timesofisrael.com/liveblog-december-04-2026/"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "I1",
+     "r": "gl",
+     "cred": 45,
+     "text": "美国中央司令部称 3日摧毁一艘试图在霍尔木兹海峡布雷的伊朗无人艇，为本周第二次；称截至 3日已令 163 艘商船折返（封锁伊朗港口）。",
+     "reason": "美方单方说法",
+     "source": {
+      "name": "Gulf News",
+      "time": "4日",
+      "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "I2",
+     "r": "gl",
+     "cred": 55,
+     "text": "沙特领导的联军经沙特通讯社称，拦截并摧毁一枚胡塞武装射向利雅得地区的巡航导弹，为连续第二晚；阿联酋谴责袭击并称造成多人受伤。",
+     "reason": "Gulf News 转述联军声明",
+     "source": {
+      "name": "Gulf News",
+      "time": "4日",
+      "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 10,
+     "r": "cn",
+     "title": "特斯拉辅助驾驶在中国大陆分批推送，首批 10 款车型",
+     "cred": 70,
+     "credReason": "21 财经援引特斯拉 OTA 公告和中国官网，公告原文未打开。",
+     "tags": [
+      "特斯拉",
+      "智能驾驶"
+     ],
+     "tagsA": [
+      "物理 AI"
+     ],
+     "body": "据 21 财经，特斯拉 12月4日晚发布 OTA 更新公告，「特斯拉辅助驾驶」在中国大陆分批推送，首批涉及 Model 3、Model Y、Model S、Model X 四个车系共 10 款车型；按 GB/T 40429-2021 属 L2 级组合驾驶辅助。符合条件的车辆购买相关套件后预计 2 至 6 周完成开通准备。",
+     "why": {
+      "an": true,
+      "text": "国内高阶辅助驾驶竞争加剧，物理 AI 赛道的落地进展；对国内智驾供应链和车企定价的影响有待观察。"
+     },
+     "sources": [
+      {
+       "name": "21 财经",
+       "kind": "独立媒体",
+       "time": "12月4日 21:58",
+       "url": "https://m.21jingji.com/article/20261204/herald/f812d78ad039a68400a4b714ca131cb9.html"
+      }
+     ],
+     "flag": "单一来源"
+    }
+   ]
+  }
+ ],
+ "ahead": {
+  "rows": [
+   {
+    "when": "7日（一）",
+    "date": "2026-12-07",
+    "r": "cn",
+    "what": "A 股、港股恢复交易",
+    "watch": "CPO、光通信能否企稳（#1、#2）；成交能否维持 2 万亿元以上"
+   },
+   {
+    "when": "10日（四）凌晨",
+    "date": "2026-12-10",
+    "r": "gl",
+    "what": "FOMC 决议（美东 12月8—9日会议）",
+    "watch": "investingLive 称市场把加息视为确定（M1）"
+   },
+   {
+    "when": "10日（四）21:30",
+    "date": "2026-12-10",
+    "r": "gl",
+    "what": "美国 11月 CPI",
+    "watch": "非农疲弱后通胀能否支撑继续加息（#4）"
+   },
+   {
+    "when": "11日（五）",
+    "date": "2026-12-11",
+    "r": "gl",
+    "what": "美国联邦经费到期",
+    "watch": "临时拨款期限与对伊战争经费限制条款"
+   },
+   {
+    "when": "12日（六）03:00",
+    "date": "2026-12-12",
+    "r": "gl",
+    "what": "美联储理事沃勒讲话（支付主题）",
+    "watch": "加息后的政策表态"
+   }
+  ],
+  "more": "日本央行 12月17—18日议息（上期日程）；国内 11月进出口、通胀和金融数据将于下周起陆续发布，具体日期待官方公告。"
+ },
+ "threads": [
+  {
+   "no": "①",
+   "name": "美联储政策路径与美债利率",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 60,
+   "text": "11月非农减少 6000 人、前两月下修 7.8 万（#4）；10 年期美债降 6 个基点至 5.01%，市场仍把下周加息视为确定（M1）。",
+   "next": "10日凌晨 FOMC 决议；10日 21:30 美国 11月 CPI。",
+   "flip": "若 FOMC 不加息或明确暗示暂停，则判断需修正；反之若 CPI 走高且声明偏鹰，则加息周期延续。"
+  },
+  {
+   "no": "②",
+   "name": "中东冲突 → 油价 → 通胀",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断更不成立",
+   "conf": 45,
+   "text": "伊方称三艘油轮触雷（#8），但 WTI 跌 1.43% 至 83.15 美元（#7）；伊朗总统称愿对话（#9）。冲突消息与油价连续两期方向相反。",
+   "next": "美伊是否出现会谈安排；布伦特能否守住 90 美元（4日 91.63 美元）。",
+   "flip": "若出现针对能源设施的实际打击且布伦特回到 95 美元以上，则传导重新增强；反之若谈判启动，油价风险溢价继续回落。"
+  },
+  {
+   "no": "③",
+   "name": "AI 资本开支与信用",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断更不成立",
+   "conf": 45,
+   "text": "英伟达跌 8.2%、芯片股领跌，investingLive 称 OpenAI 收入持平的报道重燃 AI 芯片投资担忧（#6）；标普科技板块跌 3.84%（#5）；A 股、港股光通信同步重挫（#1、#2）。",
+   "next": "英伟达 10-Q 提交情况；高收益债利差新观测值。",
+   "flip": "若芯片股下周收复 4日跌幅、利差保持收窄，则本期只是情绪冲击；反之若利差扩大、AI 公司下调资本开支，则收入端担忧坐实。"
+  },
+  {
+   "no": "④",
+   "name": "中国稳增长与资本市场开放",
+   "r": "cn",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 50,
+   "text": "4日两市成交回升至 2.02 万亿元，但创业板指跌 4.48%、个股普跌（#1）；证监会提高内幕交易处罚上限（#3）；资金面宽松，DR007 1.2756%（F1）。",
+   "next": "下周 11月进出口、通胀和金融数据；成交能否维持 2 万亿元以上。",
+   "flip": "若放量下跌延续、两融余额转降，则判断减弱；反之若成交维持高位且指数企稳，则增强。"
+  },
+  {
+   "no": "⑥",
+   "name": "美国中期选举及选后政策",
+   "r": "gl",
+   "new": false,
+   "verdict": "判断不变",
+   "conf": 55,
+   "text": "本期无新进展，内容为此前的判断：参院距 12月11日经费到期仍无方案，对伊战争经费限制是核心分歧；美贸易代表称对华关税总体或达约 45%。",
+   "next": "12月11日经费到期前的临时拨款文本。",
+   "flip": "若 12月11日前未通过临时拨款而出现停摆，或关税正式落地，则财政与贸易不确定性上升。"
+  }
+ ],
+ "impacts": [
+  {
+   "title": "美股芯片抛售对 A 股、港股科技硬件",
+   "r": "cn",
+   "conf": 40,
+   "basis": "一是英伟达跌 8.2%，博通、AMD 跌近 8%（#6）；二是 4日 A 股 CPO、光通信已重挫，创业板指跌 4.48%（#1）；三是港股长飞光纤光缆跌超 12%、中际旭创跌超 8%（#2）。",
+   "effect": "海外芯片股下跌 → 算力链估值压力延续到下周一开盘；以下传导是简报的分析，来源未提 A 股。",
+   "contra": "A 股硬件链 4日已先跌，部分利空可能已反映；非农疲弱压低美债收益率（M1），对高估值成长股有支撑。",
+   "signals": "若下周一光通信龙头低开后成交缩量企稳，说明抛压减弱；若继续放量下跌、跌停家数增加，则调整延续。"
+  },
+  {
+   "title": "美联储下周加息与美债利率",
+   "r": "gl",
+   "conf": 55,
+   "basis": "一是非农减少 6000 人、前两月下修（#4）；二是 10 年期美债降至 5.01%，市场仍视下周加息为确定（M1）。",
+   "effect": "就业转弱 → 加息后继续加息的预期降温 → 长端利率回落，对高久期资产估值压力减轻（分析）。",
+   "contra": "若 CPI 走高，加息路径可能延续，利率回升。",
+   "signals": "10日 CPI 与 FOMC 点阵图；10 年期美债能否守在 5% 以下。"
+  }
+ ],
+ "notes": "周六期：A 股、港股为 12月4日（周五）收盘，美股、原油、美元为美东 4日收盘；美债和黄金为 investingLive 尾盘报价。只有单一来源或尚未证实的重要事项：英伟达跌幅与原因（#6，Semafor 报道未经证实）；伊方触雷说法（#8）；特斯拉辅助驾驶推送（#10，公告原文未核对）。还没有结果的事件：12月11日美国联邦经费；美伊是否恢复谈判。本周回顾：本周最重要的三件事是央行加量续作买断式逆回购（上期 #3）、美国 11月非农意外转负（#4）、4日 A 股和美股芯片硬件链同步大跌（#1、#6）；周涨跌数据本期未取得。英文引语为简报译文，原文在各条「来源与原文」里。"
+}
