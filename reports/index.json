@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-06",
+  "title": "每日晨报 · 12月6日 周日",
+  "lead": "英伟达延期提交季报，承认财报内控存在重大缺陷，黄仁勋 10日出席闭门听证。",
+  "asOf": "2026-12-06T08:15+08:00",
+  "counts": {
+   "items": 11,
+   "flash": 12,
+   "high": 3,
+   "mid": 18,
+   "low": 2
+  },
+  "files": {
+   "issue": "2026-12-06/issue.json",
+   "page": "2026-12-06/page.html",
+   "full": "2026-12-06/full.md",
+   "glance": "2026-12-06/glance.md",
+   "pdfFull": "2026-12-06/full.pdf",
+   "pdfGlance": "2026-12-06/glance.pdf",
+   "poster": "2026-12-06/glance.png",
+   "script": "2026-12-06/audio.txt",
+   "audio": "2026-12-06/audio.mp3",
+   "audioShort": "2026-12-06/audio-short.mp3",
+   "scriptShort": "2026-12-06/audio-short.txt"
+  },
+  "audioSec": 369,
+  "audioShortSec": 125
+ },
+ {
   "date": "2026-12-05",
   "title": "每日晨报 · 12月5日 周六",
   "lead": "A 股放量下跌，创业板指跌 4.48%，两市成交 2.02 万亿元。",
