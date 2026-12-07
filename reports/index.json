@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-07",
+  "title": "每日晨报 · 12月7日 周一",
+  "lead": "伊朗称 5 艘油轮在霍尔木兹海峡东段爆炸起火，原因未说明。",
+  "asOf": "2026-12-07T08:15+08:00",
+  "counts": {
+   "items": 6,
+   "flash": 13,
+   "high": 1,
+   "mid": 15,
+   "low": 3
+  },
+  "files": {
+   "issue": "2026-12-07/issue.json",
+   "page": "2026-12-07/page.html",
+   "full": "2026-12-07/full.md",
+   "glance": "2026-12-07/glance.md",
+   "pdfFull": "2026-12-07/full.pdf",
+   "pdfGlance": "2026-12-07/glance.pdf",
+   "poster": "2026-12-07/glance.png",
+   "script": "2026-12-07/audio.txt",
+   "audio": "2026-12-07/audio.mp3",
+   "audioShort": "2026-12-07/audio-short.mp3",
+   "scriptShort": "2026-12-07/audio-short.txt"
+  },
+  "audioSec": 276,
+  "audioShortSec": 125
+ },
+ {
   "date": "2026-12-06",
   "title": "每日晨报 · 12月6日 周日",
   "lead": "英伟达延期提交季报，承认财报内控存在重大缺陷，黄仁勋 10日出席闭门听证。",
