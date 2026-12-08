@@ -1,0 +1,1303 @@
+{
+ "schema": 1,
+ "date": "2026-12-08",
+ "title": "每日晨报 · 12月8日 周二",
+ "asOf": "2026-12-08T08:15+08:00",
+ "from": "2026-12-07T08:15+08:00",
+ "lead": {
+  "open": "政治局会议定调「适度宽松」和扩内需（#1），但 7日 A 股缩量下跌、创业板指跌 2.25%（#2），南向资金净卖出 96 亿港元（F2）。隔夜美股芯片股领跌、纳指跌 1.49%（#4），英伟达和 AI 硬件链在亚洲开盘可能继续承压；霍尔木兹又有 LNG 船被击中（#7），但原油未涨（#6）。本周焦点仍是北京 10日 03:00 的 FOMC（#5）。",
+  "an": true,
+  "top": [
+   {
+    "ref": 1,
+    "r": "cn",
+    "text": "政治局会议研究 2027 年经济工作，提出更加积极有效的财政政策和适度宽松的货币政策。",
+    "tags": [
+     "A 股"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 4,
+    "r": "gl",
+    "text": "美股周一收跌，纳指跌 1.49%，特斯拉跌 10.36%、英伟达跌 5.72%。",
+    "tags": [
+     "美股"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 2,
+    "r": "cn",
+    "text": "A 股缩量下跌，创业板指跌 2.25%，两市成交 1.57 万亿元。",
+    "tags": [
+     "A 股"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 7,
+    "r": "gl",
+    "text": "UKMTO 称一艘 LNG 船在霍尔木兹被不明弹药击中起火。",
+    "tags": [
+     "航运"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 8,
+    "r": "gl",
+    "text": "特朗普威胁若政府停摆就撤回海外驻军、停止援乌，经费 11日到期。",
+    "tags": [],
+    "tagsA": []
+   }
+  ]
+ },
+ "markets": {
+  "note": "A 股、港股 7日收盘 · 美股美东 7日收盘",
+  "rows": [
+   {
+    "id": "sse",
+    "name": "上证指数",
+    "r": "cn",
+    "last": 3600.62,
+    "unit": "点",
+    "chgPct": -0.5,
+    "dir": -1,
+    "time": "2026-12-07T15:00+08:00",
+    "timeText": "7日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://www.21jingji.com/article/20261207/herald/8714bd20c6fd62f2357a3757bc40d381.html"
+    }
+   },
+   {
+    "id": "szse",
+    "name": "深证成指",
+    "r": "cn",
+    "last": 10599.24,
+    "unit": "点",
+    "chgPct": -0.95,
+    "dir": -1,
+    "time": "2026-12-07T15:00+08:00",
+    "timeText": "7日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://www.21jingji.com/article/20261207/herald/8714bd20c6fd62f2357a3757bc40d381.html"
+    }
+   },
+   {
+    "id": "chinext",
+    "name": "创业板指",
+    "r": "cn",
+    "last": 2301.07,
+    "unit": "点",
+    "chgPct": -2.25,
+    "dir": -1,
+    "time": "2026-12-07T15:00+08:00",
+    "timeText": "7日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://www.21jingji.com/article/20261207/herald/8714bd20c6fd62f2357a3757bc40d381.html"
+    }
+   },
+   {
+    "id": "star50",
+    "name": "科创 50",
+    "r": "cn",
+    "last": 1328.37,
+    "unit": "点",
+    "chgPct": -2.4,
+    "dir": -1,
+    "time": "2026-12-07T15:00+08:00",
+    "timeText": "7日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://www.21jingji.com/article/20261207/herald/8714bd20c6fd62f2357a3757bc40d381.html"
+    }
+   },
+   {
+    "id": "turnover",
+    "name": "两市成交额",
+    "r": "cn",
+    "unit": "",
+    "dir": -1,
+    "time": "2026-12-07T15:00+08:00",
+    "timeText": "7日",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://www.21jingji.com/article/20261207/herald/8714bd20c6fd62f2357a3757bc40d381.html"
+    },
+    "lastText": "1.57 万亿元",
+    "chgText": "较上日缩量约 4550 亿元",
+    "note": "中国商报口径 15851 亿元"
+   },
+   {
+    "id": "hsi",
+    "name": "恒生指数",
+    "r": "cn",
+    "last": 22351.86,
+    "unit": "点",
+    "chgPct": 0.36,
+    "dir": 1,
+    "time": "2026-12-07T16:10+08:00",
+    "timeText": "7日收盘",
+    "stale": false,
+    "source": {
+     "name": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-07/doc-inkchzfi7047230.shtml"
+    }
+   },
+   {
+    "id": "hstech",
+    "name": "恒生科技",
+    "r": "cn",
+    "last": 3502.17,
+    "unit": "点",
+    "chgPct": 0.95,
+    "dir": 1,
+    "time": "2026-12-07T16:10+08:00",
+    "timeText": "7日收盘",
+    "stale": false,
+    "source": {
+     "name": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612073948904612.html"
+    }
+   },
+   {
+    "id": "southbound",
+    "name": "南向资金",
+    "r": "cn",
+    "last": -96.34,
+    "unit": "亿港元",
+    "dir": -1,
+    "time": "2026-12-07T16:10+08:00",
+    "timeText": "7日",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://www.21jingji.com/article/20261207/herald/71a9b411326334e607030eae00740091.html"
+    },
+    "chgText": "净卖出"
+   },
+   {
+    "id": "cnyfix",
+    "name": "人民币中间价",
+    "r": "cn",
+    "last": 6.7073,
+    "unit": "",
+    "dir": -1,
+    "time": "2026-12-07T09:15+08:00",
+    "timeText": "7日",
+    "stale": false,
+    "source": {
+     "name": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-07/10743998.shtml"
+    },
+    "chgText": "调弱 23 个基点"
+   },
+   {
+    "id": "cnh",
+    "name": "离岸人民币",
+    "r": "cn",
+    "last": 6.6678,
+    "unit": "",
+    "dir": -1,
+    "time": "2026-12-08T05:59+08:00",
+    "timeText": "7日纽约尾盘",
+    "stale": false,
+    "source": {
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15419015.html"
+    },
+    "chgText": "较上周五跌 18 点"
+   },
+   {
+    "id": "spx",
+    "name": "标普 500",
+    "r": "gl",
+    "last": 7222.54,
+    "unit": "点",
+    "chgPct": -1.02,
+    "dir": -1,
+    "time": "2026-12-08T05:00+08:00",
+    "timeText": "美东 7日收盘",
+    "stale": false,
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+    }
+   },
+   {
+    "id": "ixic",
+    "name": "纳斯达克综合",
+    "r": "gl",
+    "last": 23826.04,
+    "unit": "点",
+    "chgPct": -1.49,
+    "dir": -1,
+    "time": "2026-12-08T05:00+08:00",
+    "timeText": "美东 7日收盘",
+    "stale": false,
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+    }
+   },
+   {
+    "id": "dji",
+    "name": "道琼斯",
+    "r": "gl",
+    "last": 50420.61,
+    "unit": "点",
+    "chgPct": -0.67,
+    "dir": -1,
+    "time": "2026-12-08T05:00+08:00",
+    "timeText": "美东 7日收盘",
+    "stale": false,
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+    }
+   },
+   {
+    "id": "vix",
+    "name": "VIX",
+    "r": "gl",
+    "last": 23.26,
+    "unit": "",
+    "chgPct": 7.34,
+    "dir": 1,
+    "time": "2026-12-08T05:00+08:00",
+    "timeText": "美东 7日收盘",
+    "stale": false,
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+    },
+    "note": "Vista Partners 报 23.29"
+   },
+   {
+    "id": "ust2",
+    "name": "美债 2 年",
+    "r": "gl",
+    "last": 4.81,
+    "unit": "%",
+    "dir": 0,
+    "time": "2026-12-07T23:59+08:00",
+    "timeText": "7日",
+    "stale": false,
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    "chgText": "基本持平"
+   },
+   {
+    "id": "ust10",
+    "name": "美债 10 年",
+    "r": "gl",
+    "last": 5.0,
+    "unit": "%",
+    "dir": -1,
+    "time": "2026-12-07T23:59+08:00",
+    "timeText": "7日",
+    "stale": false,
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    "chgText": "-2 个基点"
+   },
+   {
+    "id": "ust30",
+    "name": "美债 30 年",
+    "r": "gl",
+    "last": 5.36,
+    "unit": "%",
+    "dir": -1,
+    "time": "2026-12-07T23:59+08:00",
+    "timeText": "7日",
+    "stale": false,
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    "chgText": "-1 个基点"
+   },
+   {
+    "id": "dxy",
+    "name": "美元指数",
+    "r": "gl",
+    "last": 104.67,
+    "unit": "",
+    "chgPct": -0.21,
+    "dir": -1,
+    "time": "2026-12-07T23:59+08:00",
+    "timeText": "7日",
+    "stale": false,
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/united-states/currency"
+    }
+   },
+   {
+    "id": "usdjpy",
+    "name": "美元兑日元",
+    "r": "gl",
+    "last": 160.35,
+    "unit": "",
+    "chgPct": -0.23,
+    "dir": -1,
+    "time": "2026-12-07T23:59+08:00",
+    "timeText": "7日",
+    "stale": false,
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/united-states/currency"
+    }
+   },
+   {
+    "id": "eurusd",
+    "name": "欧元兑美元",
+    "r": "gl",
+    "last": 1.0869,
+    "unit": "",
+    "chgPct": 0.39,
+    "dir": 1,
+    "time": "2026-12-07T23:59+08:00",
+    "timeText": "7日",
+    "stale": false,
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/united-states/currency"
+    }
+   },
+   {
+    "id": "wti",
+    "name": "WTI 原油（1月）",
+    "r": "gl",
+    "last": 81.23,
+    "unit": "美元/桶",
+    "dir": -1,
+    "time": "2026-12-08T05:00+08:00",
+    "timeText": "美东 7日收盘",
+    "stale": false,
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+    },
+    "chgText": "下跌",
+    "note": "跌幅两家来源不一致：Yahoo -0.44%，Vista -2.24%"
+   },
+   {
+    "id": "brent",
+    "name": "布伦特原油",
+    "r": "gl",
+    "last": 91.13,
+    "unit": "美元/桶",
+    "chgPct": -0.55,
+    "dir": -1,
+    "time": "2026-12-08T00:28+08:00",
+    "timeText": "8日 00:28 盘中",
+    "stale": false,
+    "source": {
+     "name": "MarineLink",
+     "url": "https://www.marinelink.com/news/oil-prices-slip-middle-east-tanker-544851"
+    },
+    "note": "盘中价，非收盘"
+   },
+   {
+    "id": "gold",
+    "name": "黄金（期货）",
+    "r": "gl",
+    "last": 3816.0,
+    "unit": "美元/盎司",
+    "chgPct": 0.82,
+    "dir": 1,
+    "time": "2026-12-08T05:00+08:00",
+    "timeText": "美东 7日收盘",
+    "stale": false,
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+    },
+    "note": "Vista Partners 报 3803.70、涨 0.54%"
+   },
+   {
+    "id": "n225",
+    "name": "日经 225",
+    "r": "gl",
+    "unit": "点",
+    "chgPct": -0.54,
+    "dir": -1,
+    "time": "2026-12-07T14:30+08:00",
+    "timeText": "7日收盘",
+    "stale": false,
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/japan/stock-market"
+    },
+    "lastText": "约 5.9 万",
+    "note": "来源同页点位不一致，只列涨跌幅"
+   }
+  ]
+ },
+ "today": [
+  {
+   "when": "白天",
+   "r": "cn",
+   "text": "海关总署公布 11月进出口（来源未给时点）"
+  },
+  {
+   "when": "白天",
+   "r": "gl",
+   "text": "澳洲联储利率决议，预期维持 4.85%（investingLive）"
+  }
+ ],
+ "sections": [
+  {
+   "id": "cn",
+   "title": "中国市场与政策",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "data",
+     "title": "数据",
+     "r": "cn",
+     "cols": [
+      "北京时间",
+      "指标",
+      "实际",
+      "预期",
+      "前值"
+     ],
+     "rows": [
+      {
+       "r": "cn",
+       "cells": [
+        "7日",
+        "外汇储备（11月末，#3）",
+        "33841 亿美元",
+        "",
+        "34051 亿美元（计算值：33841 + 210）"
+       ]
+      },
+      {
+       "r": "cn",
+       "cells": [
+        "7日 09:46",
+        "央行公开市场净投放（F1）",
+        "1175 亿元",
+        "",
+        ""
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 1,
+     "r": "cn",
+     "title": "政治局会议研究 2027 年经济工作，提「适度宽松」货币政策",
+     "cred": 95,
+     "credReason": "新华社通稿原文，另一家媒体转述一致",
+     "tags": [
+      "A 股",
+      "政策"
+     ],
+     "tagsA": [],
+     "body": "中共中央政治局 7日召开会议，分析研究 2027 年经济工作，习近平主持。会议提出坚持稳中求进工作总基调，实施更加积极有效的财政政策、适度宽松的货币政策，强化就业优先政策；推动消费扩容提质，促进投资止跌回稳；推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。通稿未提中央经济工作会议的召开时间。",
+     "why": {
+      "an": false,
+      "text": "据中国商报，市场把会议定调视为 A 股的「定心丸」；新浪称会议「定调内需」，7日消费板块走强。"
+     },
+     "sources": [
+      {
+       "name": "新华网",
+       "kind": "官方",
+       "time": "12月7日 14:07",
+       "url": "https://www.news.cn/politics/leaders/20261207/23bb94c77d7d4d9ab041722328efad32/c.html"
+      },
+      {
+       "name": "中国商报（同花顺转载）",
+       "kind": "独立媒体",
+       "time": "12月7日 16:18",
+       "url": "https://stock.10jqka.com.cn/20261207/c682607996.shtml"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 2,
+     "r": "cn",
+     "title": "A 股缩量下跌，创业板指跌 2.25%",
+     "cred": 85,
+     "credReason": "两家媒体涨跌幅一致；成交额两处口径略有出入",
+     "tags": [
+      "A 股"
+     ],
+     "tagsA": [],
+     "body": "7日收盘，上证指数跌 0.50% 报 3600.62 点，深证成指跌 0.95%，创业板指跌 2.25%，科创 50 跌 2.40%。两市成交额 1.57 万亿元，较上一交易日缩量约 4550 亿元；1534 只上涨、3555 只下跌。非白酒、饮料乳品、酒店餐饮领涨，光学光电子、电子化学品、通信设备领跌。",
+     "why": {
+      "an": true,
+      "text": "政治局会议定调内需当天，消费板块领涨、电子与通信设备领跌，结构上资金在从 AI 硬件向内需板块切换，属简报分析。"
+     },
+     "sources": [
+      {
+       "name": "21 财经",
+       "kind": "独立媒体",
+       "time": "12月7日 15:16",
+       "url": "https://www.21jingji.com/article/20261207/herald/8714bd20c6fd62f2357a3757bc40d381.html"
+      },
+      {
+       "name": "中国商报（同花顺转载）",
+       "kind": "独立媒体",
+       "time": "12月7日 16:18",
+       "url": "https://stock.10jqka.com.cn/20261207/c682607996.shtml"
+      }
+     ],
+     "diff": "成交额：21 财经写 1.57 万亿元，中国商报写 15851 亿元。"
+    },
+    {
+     "type": "item",
+     "n": 3,
+     "r": "cn",
+     "title": "11月末外储 33841 亿美元，环比降 210 亿",
+     "cred": 85,
+     "credReason": "外汇局数据，两家媒体转述一致，未直接打开外汇局原文",
+     "tags": [
+      "人民币",
+      "黄金"
+     ],
+     "tagsA": [],
+     "body": "外汇局 7日公布：11月末外汇储备 33841 亿美元，较 10月末下降 210 亿美元，降幅 0.62%。11月末黄金储备 7894 万盎司，较 10月末增加 64 万盎司，连续第 25 个月增加。",
+     "why": {
+      "an": false,
+      "text": "外汇局称，美元指数上涨，汇率折算和资产价格变化等因素综合作用，外储规模下降；东方金诚王青称 11月美元指数上行 2.4%。"
+     },
+     "sources": [
+      {
+       "name": "人民网（东方财富转载）",
+       "kind": "独立媒体",
+       "time": "12月7日 20:40",
+       "url": "https://finance.eastmoney.com/a/202612073949213993.html"
+      },
+      {
+       "name": "21 财经",
+       "kind": "独立媒体",
+       "time": "12月7日 20:47",
+       "url": "https://m.21jingji.com/article/20261207/herald/82498d331f65f6fec4a4ca9cb3738ba2.html"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "F1",
+     "r": "cn",
+     "cred": 80,
+     "text": "央行 7日开展 3405 亿元隔夜逆回购，利率 1.25% 持平；据新浪当日净投放 1175 亿元。",
+     "reason": "两家媒体操作量一致；净投放仅一家明确",
+     "source": {
+      "name": "新浪财经",
+      "time": "7日 09:46",
+      "url": "https://k.sina.cn/article_1644983660_620c756c02001yur7.html"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "F2",
+     "r": "cn",
+     "cred": 75,
+     "text": "恒生科技扩至 50 只成份股后首日涨 0.95% 收 3502.17 点；南向资金净卖出 96.34 亿港元，盈富基金遭净卖出 39.22 亿港元居首。",
+     "reason": "指数点位单一来源，南向数据单一媒体",
+     "source": {
+      "name": "21 财经",
+      "time": "7日 21:10",
+      "url": "https://www.21jingji.com/article/20261207/herald/71a9b411326334e607030eae00740091.html"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "F3",
+     "r": "cn",
+     "cred": 75,
+     "text": "牧原股份 11月商品猪销售收入 68.87 亿元，同比降 26.65%，均价 8.93 元/公斤、同比降 22.75%。",
+     "reason": "单一媒体转述公司公告",
+     "source": {
+      "name": "第一财经",
+      "time": "7日 19:00",
+      "url": "https://www.yicai.com/news/103471407.html"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "F4",
+     "r": "cn",
+     "cred": 70,
+     "text": "红板科技披露定增预案，拟募资不超过 47 亿元扩产高端精密电路板；杰普特称与北美 AI 数据通信客户签战略协议，2027 年需求预测目标 5 亿美元（公司说法）。",
+     "reason": "单一媒体转述公告；需求预测属公司一方说法",
+     "source": {
+      "name": "第一财经",
+      "time": "7日 19:00",
+      "url": "https://www.yicai.com/news/103471407.html"
+     }
+    }
+   ]
+  },
+  {
+   "id": "os",
+   "title": "海外宏观与市场",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "data",
+     "title": "数据",
+     "r": "gl",
+     "cols": [
+      "北京时间",
+      "指标",
+      "实际",
+      "预期",
+      "前值"
+     ],
+     "rows": [
+      {
+       "r": "gl",
+       "cells": [
+        "8日 00:03",
+        "纽约联储调查：1 年期通胀预期（11月）",
+        "3.5%",
+        "",
+        "3.9%"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "7日",
+        "日本 10月实际工资（同比）",
+        "+0.9%",
+        "",
+        ""
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 4,
+     "r": "gl",
+     "title": "美股周一收跌：纳指跌 1.49%，标普 500 跌 1.02%",
+     "cred": 85,
+     "credReason": "Yahoo 与 Vista Partners 两家收盘点位一致；个股原因为媒体转述",
+     "tags": [
+      "美股",
+      "芯片"
+     ],
+     "tagsA": [],
+     "body": "美东 7日收盘（北京 8日 05:00），标普 500 报 7222.54 点、跌 1.02%，纳指综合报 23826.04 点、跌 1.49%，道指报 50420.61 点、跌 0.67%，罗素 2000 跌 1.72%；VIX 升 7.34% 至 23.26。个股：特斯拉跌 10.36%，Yahoo 称与 SpaceX 的合并谈判告终；英伟达跌 5.72%，四天累计跌 16%；美光跌约 8%，Bernstein 下调其评级；AMD、英特尔各跌约 5%；Meta 涨约 4%。",
+     "why": {
+      "an": false,
+      "text": "据 Yahoo，芯片股下挫、AI 交易仍然紧张，叠加特斯拉合并谈判告终和英伟达推迟季报；Vista Partners 称小盘股跌幅最大，周三美联储决议前情绪谨慎。"
+     },
+     "sources": [
+      {
+       "name": "Yahoo Finance 直播页",
+       "kind": "独立媒体",
+       "time": "12月8日 05:05",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+      },
+      {
+       "name": "Vista Partners",
+       "kind": "独立媒体",
+       "time": "12月8日 05:33",
+       "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+      },
+      {
+       "name": "Motley Fool",
+       "kind": "独立媒体",
+       "time": "12月8日 01:24",
+       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+      }
+     ],
+     "diff": "VIX：Yahoo 23.26，Vista 23.29。特斯拉谈判告终只见 Yahoo 一家明确写出，Motley Fool 标题称「合并余波」。"
+    },
+    {
+     "type": "item",
+     "n": 5,
+     "r": "gl",
+     "title": "市场预期美联储 10日加息 25 个基点",
+     "cred": 80,
+     "credReason": "investingLive、Trading Economics、Vista 三家一致；95% 概率仅一家",
+     "tags": [
+      "美债",
+      "美元"
+     ],
+     "tagsA": [],
+     "body": "美联储将于美东 9日 14:00（北京 10日 03:00）公布决议，主席沃什 14:30 召开记者会。investingLive 称预期加息 25 个基点至 4.00%—4.25%；Trading Economics 称市场定价加息概率约 95%，将是年内第二次加息；Vista 称市场已完全定价。",
+     "why": {
+      "an": false,
+      "text": "investingLive 称 2027 年的利率路径和点阵图是主要看点；非农疲弱对美联储影响有限，因移民执法和退休使劳动力供给收缩。"
+     },
+     "sources": [
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月7日 21:24",
+       "url": "https://investinglive.com/technical-analysis/morning-kickstart-it-s-a-different-time-trump-wants-a-rate-cut-anthropic-wants-ai-to-slow-down/"
+      },
+      {
+       "name": "Trading Economics",
+       "kind": "独立媒体",
+       "time": "12月7日",
+       "url": "https://tradingeconomics.com/united-states/currency"
+      },
+      {
+       "name": "Vista Partners",
+       "kind": "独立媒体",
+       "time": "12月8日 05:33",
+       "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 6,
+     "r": "gl",
+     "title": "霍尔木兹又有船只遇袭，布伦特周一盘中反跌 0.55%",
+     "cred": 75,
+     "credReason": "盘中价格单一来源；WTI 收盘跌幅两家不一致",
+     "tags": [
+      "原油",
+      "航运"
+     ],
+     "tagsA": [],
+     "body": "美东 7日 11:28（北京 8日 00:28），布伦特报每桶 91.13 美元，跌 0.55%；WTI 报 82.42 美元，跌 0.88%，两者早盘上涨后转跌。同稿称风险咨询公司 Marisks 统计约 48 小时内阿联酋外海有 6 艘油轮遇袭；伊朗外长阿拉格齐称重开海峡「球在华盛顿一边」。",
+     "why": {
+      "an": false,
+      "text": "据 MarineLink 转载的报道，国际能源署（IEA）预计随中东出口恢复本季度回到过剩，OPEC+ 把现行配额延至 2027 年，沙特阿美把 1月对亚洲售价降至至少 2003 年以来最低；盛宝的 Ole Hansen 称油价 12月余下时间可能区间波动。"
+     },
+     "sources": [
+      {
+       "name": "MarineLink（转载通讯社稿）",
+       "kind": "独立媒体",
+       "time": "12月7日 21:03",
+       "url": "https://www.marinelink.com/news/oil-prices-slip-middle-east-tanker-544851"
+      },
+      {
+       "name": "Yahoo Finance 直播页",
+       "kind": "独立媒体",
+       "time": "12月8日 05:05",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+      }
+     ],
+     "diff": "WTI 收盘：Yahoo 81.23 美元、跌 0.44%；Vista 81.29 美元、跌 2.24%。"
+    },
+    {
+     "type": "flash",
+     "id": "M1",
+     "r": "gl",
+     "cred": 60,
+     "text": "investingLive 分析称欧洲央行 12月会议普遍预期加息 25 个基点，2027 年再加一次。",
+     "reason": "单一媒体分析观点",
+     "source": {
+      "name": "investingLive",
+      "time": "7日 20:46",
+      "url": "https://investinglive.com/forex/eur-usd-rebounds-after-the-soft-us-nfp-report-but-a-less-hawkish-fed-is-needed-for-a-sustained-rally/"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "M2",
+     "r": "gl",
+     "cred": 65,
+     "text": "investingLive 称日本央行「下周」加息至 1.5% 的预期稳固（上期 M1 为共同社报道的 18日会议）。",
+     "reason": "单一媒体",
+     "source": {
+      "name": "investingLive",
+      "time": "7日 20:33",
+      "url": "https://investinglive.com/news/investinglive-european-markets-wrap-dollar-retreats-but-equities-find-little-comfort/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "title": "地缘与冲突",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "hot",
+     "title": "热点",
+     "r": "gl",
+     "cols": [
+      "热点",
+      "最新变化",
+      "来源提到的资产"
+     ],
+     "rows": [
+      {
+       "r": "gl",
+       "cells": [
+        "霍尔木兹与美伊冲突",
+        "UKMTO 称一艘 LNG 船被不明弹药击中起火（#7）；美军称 F-16 系误击坠落（D1）",
+        "原油、油轮（MarineLink，#6）"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "美国联邦经费",
+        "11日到期，特朗普以撤军停援施压（#8）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "以色列政局",
+        "宣誓推迟、信任投票须在 14日前（#9）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "俄乌",
+        "克宫称新年前无三方谈判（#10）；乌方称一天 7 死 47 伤（#11）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "也门",
+        "联军和政府军在 7 省打击胡塞（D2）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "南亚",
+        "巴方指印度卷入矿营袭击（D3）",
+        "来源未提及"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 7,
+     "r": "gl",
+     "title": "UKMTO：一艘 LNG 船在霍尔木兹被不明弹药击中起火",
+     "cred": 70,
+     "credReason": "单一可靠媒体转述 UKMTO 通报，未打开 UKMTO 原文",
+     "tags": [
+      "航运",
+      "天然气"
+     ],
+     "tagsA": [],
+     "body": "据中东之眼（Middle East Eye）北京 8日 04:21 援引英国海上贸易行动办公室（UKMTO），一艘液化天然气（LNG）运输船在阿曼附近通过霍尔木兹海峡时被「不明弹药」击中起火，火势「尚未完全控制」；通报未提伤亡，未归咎任何一方。",
+     "why": {
+      "an": true,
+      "text": "与上期伊方所称 5 艘油轮爆炸不同，这次是第三方航运机构的通报，航运风险的证据在增加；但 #6 显示原油当天未上涨，属简报分析。"
+     },
+     "sources": [
+      {
+       "name": "Middle East Eye（引 UKMTO）",
+       "kind": "独立媒体",
+       "time": "12月8日 04:21",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-lng-tanker-hit-unknown-projectile-hormuz"
+      }
+     ],
+     "flag": "初步通报"
+    },
+    {
+     "type": "item",
+     "n": 8,
+     "r": "gl",
+     "title": "特朗普威胁若政府停摆就撤回海外驻军、停止援乌",
+     "cred": 70,
+     "credReason": "单一可靠媒体转述特朗普社媒原话；威胁本身是一方说法",
+     "tags": [
+      "美国财政"
+     ],
+     "tagsA": [],
+     "body": "据半岛电视台，特朗普 7日在社交媒体发文称，若民主党迫使政府停摆，将把美军从亚洲、欧洲、非洲等地撤回，并停止包括对乌克兰在内的对外援助。国会须在 11日（周五）前通过拨款；民主党希望借参院预算修正案扣留伊朗战争经费。",
+     "why": {
+      "an": false,
+      "text": "半岛电视台称，民主党 1月起将掌握两院多数，2025年10月的停摆持续 43 天，是美国历史上最长的全面停摆。"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "kind": "独立媒体",
+       "time": "12月8日 06:59",
+       "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
+      }
+     ],
+     "flag": "一方说法"
+    },
+    {
+     "type": "item",
+     "n": 9,
+     "r": "gl",
+     "title": "以色列艾森科特政府宣誓推迟，信任投票须在 14日前",
+     "cred": 80,
+     "credReason": "两家独立媒体一致；投票截止日两家说法不一",
+     "tags": [
+      "以色列"
+     ],
+     "tagsA": [],
+     "body": "据以色列 Ynetnews，艾森科特的新政府最早周四（10日）才会宣誓，因与联合托拉犹太教党（UTJ，7 席）的谈判仍在继续；信任投票须在 14日前举行，此前内塔尼亚胡仍是看守总理。半岛电视台称艾森科特获 46 名议员支持，议会过半需 61 席。",
+     "why": {
+      "an": false,
+      "text": "半岛电视台称 UTJ 的 7 席可能起决定作用。"
+     },
+     "sources": [
+      {
+       "name": "Ynetnews",
+       "kind": "独立媒体",
+       "time": "12月7日 15:41",
+       "url": "https://www.ynetnews.com/article/hjmkmk4lqg"
+      },
+      {
+       "name": "Al Jazeera",
+       "kind": "独立媒体",
+       "time": "12月7日 09:14",
+       "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+      }
+     ],
+     "diff": "投票截止：Ynetnews 写 14日（周一），半岛电视台写「本周日」；以较晚发布的 Ynetnews 为准。"
+    },
+    {
+     "type": "item",
+     "n": 10,
+     "r": "gl",
+     "title": "克宫：新年前没有新一轮乌克兰三方谈判安排",
+     "cred": 70,
+     "credReason": "单一可靠媒体转述克宫发言人表态",
+     "tags": [
+      "俄乌"
+     ],
+     "tagsA": [],
+     "body": "据基辅邮报，克宫发言人佩斯科夫 7日称，年底前没有新一轮结束战争的三方谈判计划，「新年前没有具体约定」，但说谈判已停滞「可能为时过早」；他还称若德国直接参与向乌方提供俄境内目标坐标，将「显著」改变局势。",
+     "why": {
+      "an": true,
+      "text": "和谈年内无新安排，冲突持续的时间可能拉长，属简报分析。"
+     },
+     "sources": [
+      {
+       "name": "Kyiv Post",
+       "kind": "独立媒体",
+       "time": "12月7日 23:05（来源未注明时区）",
+       "url": "https://www.kyivpost.com/post/92289"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 11,
+     "r": "gl",
+     "title": "乌方称俄袭击一天致 7 死 47 伤",
+     "cred": 45,
+     "credReason": "乌方地方当局通报经单一媒体汇总，属一方说法",
+     "tags": [
+      "俄乌"
+     ],
+     "tagsA": [],
+     "body": "据基辅独立报汇总乌各州通报，过去一天俄袭击致乌 7 死 47 伤，其中哈尔科夫州 5 死 29 伤；乌方称俄当夜发射 114 架无人机，击落或压制 88 架。",
+     "why": {
+      "an": true,
+      "text": "空袭强度未因和谈话题降温，与 #10 一致，属简报分析。"
+     },
+     "sources": [
+      {
+       "name": "Kyiv Independent",
+       "kind": "独立媒体",
+       "time": "12月7日 18:12",
+       "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/"
+      }
+     ],
+     "flag": "一方说法"
+    },
+    {
+     "type": "flash",
+     "id": "D1",
+     "r": "gl",
+     "cred": 55,
+     "text": "据半岛电视台直播页，美军称 4日在霍尔木兹附近坠落的一架 F-16 是被另一架美军飞机意外击中。",
+     "reason": "单一媒体直播摘要转述美军说法",
+     "source": {
+      "name": "Al Jazeera",
+      "time": "7日",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "D2",
+     "r": "gl",
+     "cred": 45,
+     "text": "中东报称，沙特领导的联军与也门政府军在 7 省空袭和地面打击胡塞武装，也门军方称击毙数十名胡塞人员（一方说法）。",
+     "reason": "一方说法，单一媒体",
+     "source": {
+      "name": "Asharq Al-Awsat",
+      "time": "8日 00:47",
+      "url": "https://english.aawsat.com/arab-world/5350151-coalition-and-yemeni-army-strike-houthis-across-7-governorates"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "D3",
+     "r": "gl",
+     "cred": 45,
+     "text": "巴基斯坦内政部长纳克维称印度卷入俾路支省雷科迪克铜金矿营地遇袭「非常清楚」，7 名袭击者被击毙；印方回应未见报道。",
+     "reason": "巴方一方说法，伤亡数字前后不一",
+     "source": {
+      "name": "Dawn",
+      "time": "7日 21:19",
+      "url": "https://www.dawn.com/news/2049663"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "I1",
+     "r": "gl",
+     "cred": 45,
+     "text": "艾森科特所在的 Yashar 党称，他曾告诉内塔尼亚胡将支持以美联合对伊朗采取军事行动。",
+     "reason": "政党一方说法",
+     "source": {
+      "name": "Al Jazeera",
+      "time": "7日 20:15",
+      "url": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "I2",
+     "r": "gl",
+     "cred": 70,
+     "text": "欧洲议会环境委员会通过欧盟碳市场（ETS）改革妥协案，约 60 名人民党议员反对，全会表决定于 15日、可能推迟。",
+     "reason": "单一可靠媒体",
+     "source": {
+      "name": "Euronews",
+      "time": "8日 02:30",
+      "url": "https://www.euronews.com/2026/12/07/eu-carbon-market-reform-survives-key-vote-but-still-faces-centre-right-rebellion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 12,
+     "r": "gl",
+     "title": "美司法部长称没有证据显示英伟达违反刑法",
+     "cred": 75,
+     "credReason": "两家媒体对表态一致；10-Q 截止日和听证安排仅一家来源",
+     "tags": [
+      "芯片",
+      "出口管制"
+     ],
+     "tagsA": [],
+     "body": "美国司法部长布兰奇（Todd Blanche）6日在电视访谈中称：「我们没有证据显示英伟达违反刑法。」据 TipRanks，联邦检察官在调查几家第三方公司可能违反出口管制，英伟达予以配合；英伟达延期的季报（10-Q）须在 9日前提交，黄仁勋 10日出席众议院情报委员会闭门会议。",
+     "why": {
+      "an": false,
+      "text": "TipRanks 称投资者关注季报能否按期提交和国会听证进展；英伟达 7日仍跌 5.72%（#4）。"
+     },
+     "sources": [
+      {
+       "name": "TipRanks",
+       "kind": "独立媒体",
+       "time": "12月7日 09:46",
+       "url": "https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline"
+      },
+      {
+       "name": "TechCrunch",
+       "kind": "独立媒体",
+       "time": "12月7日 04:29",
+       "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "T1",
+     "r": "gl",
+     "cred": 50,
+     "text": "TrendForce 援引韩媒称，英伟达和 AWS 的 SRAM 推理芯片路线在台积电产能受限下可能利好三星 4nm 代工，三星 4nm 良率据报超过 80%。",
+     "reason": "转引韩媒，关键数字为据报",
+     "source": {
+      "name": "TrendForce",
+      "time": "7日",
+      "url": "https://www.trendforce.com/news/2026/12/07/news-aws-nvidias-sram-push-could-favor-samsung-4nm-amid-high-foundry-costs-tsmc-capacity-constraints/"
+     }
+    }
+   ]
+  }
+ ],
+ "ahead": {
+  "rows": [
+   {
+    "when": "8日（二）",
+    "date": "2026-12-08",
+    "r": "cn",
+    "what": "海关总署公布 11月进出口",
+    "watch": "出口同比与贸易顺差（日程据搜狐转载）"
+   },
+   {
+    "when": "8日（二）",
+    "date": "2026-12-08",
+    "r": "gl",
+    "what": "澳洲联储利率决议",
+    "watch": "预期维持 4.85%（investingLive）"
+   },
+   {
+    "when": "9日（三）09:30",
+    "date": "2026-12-09",
+    "r": "cn",
+    "what": "统计局公布 11月 CPI、PPI",
+    "watch": "CPI 同比、PPI 降幅（日程据搜狐转载）"
+   },
+   {
+    "when": "9日（三）",
+    "date": "2026-12-09",
+    "r": "gl",
+    "what": "英伟达延期季报的提交期限（#12）",
+    "watch": "内控缺陷与出口合规的披露"
+   },
+   {
+    "when": "9日（三）",
+    "date": "2026-12-09",
+    "r": "gl",
+    "what": "新西兰联储、加拿大央行利率决议",
+    "watch": "预期分别加息 25 个基点至 3.00%、2.75%（investingLive）"
+   },
+   {
+    "when": "10日（四）03:00",
+    "date": "2026-12-10",
+    "r": "gl",
+    "what": "FOMC 决议，03:30 沃什记者会（#5）",
+    "watch": "预期加息 25 个基点至 4.00%—4.25%；点阵图"
+   },
+   {
+    "when": "10日（四）",
+    "date": "2026-12-10",
+    "r": "gl",
+    "what": "美国 11月 CPI；瑞士央行决议；黄仁勋出席众院情报委闭门会议",
+    "watch": "核心 CPI 环比预期 0.2%、前值 0.3%（investingLive）；瑞士央行预期维持 0%"
+   },
+   {
+    "when": "10—14日",
+    "date": "2026-12-10",
+    "r": "gl",
+    "what": "以色列议会对艾森科特政府信任投票（#9）",
+    "watch": "UTJ 是否入阁、能否过 61 席"
+   },
+   {
+    "when": "11日（五）",
+    "date": "2026-12-11",
+    "r": "gl",
+    "what": "美国联邦政府经费到期（#8）；欧盟环境部长会议讨论碳市场改革（I2）",
+    "watch": "是否通过临时拨款"
+   },
+   {
+    "when": "11日（五）收市后",
+    "date": "2026-12-11",
+    "r": "cn",
+    "what": "沪深 300、中证 500、中证 1000 样本调整生效；中行、交行派息",
+    "watch": "被动资金调仓（日程据搜狐转载）"
+   }
+  ],
+  "more": "15日欧洲议会全会表决碳市场改革（I2）；日本央行 17—18日会议（M2）；中央经济工作会议日期官方未公布。"
+ },
+ "threads": [
+  {
+   "no": "①",
+   "name": "美联储政策路径与美债利率",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 60,
+   "text": "市场完全定价 10日加息 25 个基点（#5）；纽约联储 1 年期通胀预期降至 3.5%；10 年期美债 5.00%，基本持平。",
+   "next": "10日 03:00 FOMC 决议与点阵图；10日美国 11月 CPI。",
+   "flip": "若 FOMC 不加息或声明暗示暂停，则判断需修正；若点阵图显示 2027 年继续加息，则利率高位更持久。"
+  },
+  {
+   "no": "②",
+   "name": "中东冲突 → 油价 → 通胀",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断更不成立",
+   "conf": 45,
+   "text": "UKMTO 称 LNG 船遇袭（#7），Marisks 称 48 小时内 6 艘油轮遇袭，但布伦特盘中反跌 0.55%，来源称供给过剩预期压制油价（#6）。",
+   "next": "UKMTO 是否通报新事件；布伦特能否守住 90 美元。",
+   "flip": "若出现航运实际中断或保险费率大涨、布伦特回到 95 美元以上，则传导增强。"
+  },
+  {
+   "no": "③",
+   "name": "AI 资本开支与信用",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断更成立",
+   "conf": 50,
+   "text": "英伟达四天累计跌 16%，美光被下调评级，芯片股领跌（#4）；司法部长称无证据显示英伟达违法（#12）。",
+   "next": "9日英伟达季报；10日听证。",
+   "flip": "若季报未披露新的收入或合规损失，则冲击偏短期；若披露出口违规处罚或下调指引，则收入端担忧加重。"
+  },
+  {
+   "no": "④",
+   "name": "中国稳增长与资本市场开放",
+   "r": "cn",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 50,
+   "text": "政治局会议定调更加积极的财政政策和适度宽松的货币政策（#1），但 A 股当天缩量下跌（#2），南向资金净卖出（F2）。",
+   "next": "中央经济工作会议的官方时间与表述；9日 CPI、PPI。",
+   "flip": "若成交继续萎缩、创业板持续走弱，则判断减弱；若会议释放增量政策且成交回升，则增强。"
+  },
+  {
+   "no": "⑥",
+   "name": "美国中期选举及选后政策",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断更成立",
+   "conf": 55,
+   "text": "特朗普威胁停摆就撤军停援（#8），民主党拟扣伊朗战争经费，距 11日到期仍无方案。",
+   "next": "11日经费到期前的临时拨款文本。",
+   "flip": "若 11日前通过临时拨款，则财政不确定性下降；若停摆，则风险偏好受压。"
+  }
+ ],
+ "impacts": [
+  {
+   "title": "政策定调与 A 股成交背离",
+   "r": "cn",
+   "conf": 40,
+   "basis": "一是政治局会议提出更加积极的财政政策、适度宽松的货币政策和扩内需（#1）；二是当天 A 股缩量 4550 亿元，消费领涨、电子与通信领跌（#2）。",
+   "effect": "政策预期 → 内需和消费板块相对占优，AI 硬件链受海外芯片股拖累，属简报分析。",
+   "contra": "会议表述与此前方向一致、增量有限，若中央经济工作会议没有新的规模性安排，消费板块的反弹可能难以延续。",
+   "signals": "9日 CPI、PPI；中央经济工作会议的时间和财政赤字表述；两市成交能否回到 2 万亿元。"
+  },
+  {
+   "title": "海外芯片股下跌向港股、A 股 AI 硬件传导",
+   "r": "gl",
+   "conf": 45,
+   "basis": "一是英伟达四天跌 16%、美光被下调评级，纳指跌 1.49%（#4）；二是 7日 A 股光学光电子、通信设备领跌（#2）。",
+   "effect": "美股芯片估值回调 → 亚洲 AI 硬件链开盘承压，属简报分析，来源未提 A 股。",
+   "contra": "司法部长称无证据显示英伟达违法（#12），若 9日季报按时提交且无新问题，抛压可能缓和。",
+   "signals": "9日英伟达 10-Q；8日 A 股电子、通信板块成交与涨跌。"
+  }
+ ],
+ "notes": "本期 A 股、港股为 12月7日（周一）收盘，美股、美债、美元、原油、黄金为美东 7日收盘或盘中，布伦特为盘中价。只有单一来源或尚未证实的重要事项：LNG 船遇袭（#7，UKMTO 初步通报）；特斯拉与 SpaceX 合并谈判告终（#4，仅一家明确）；WTI 收盘跌幅两家不一致。还没有结果的事件：英伟达季报与 10日听证；以色列信任投票；12月11日美国联邦经费。英文引语为简报译文，原文在各条「来源与原文」里。"
+}

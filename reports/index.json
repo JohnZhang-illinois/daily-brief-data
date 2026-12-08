@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-08",
+  "title": "每日晨报 · 12月8日 周二",
+  "lead": "政治局会议研究 2027 年经济工作，提出更加积极有效的财政政策和适度宽松的货币政策。",
+  "asOf": "2026-12-08T08:15+08:00",
+  "counts": {
+   "items": 12,
+   "flash": 12,
+   "high": 7,
+   "mid": 13,
+   "low": 4
+  },
+  "files": {
+   "issue": "2026-12-08/issue.json",
+   "page": "2026-12-08/page.html",
+   "full": "2026-12-08/full.md",
+   "glance": "2026-12-08/glance.md",
+   "pdfFull": "2026-12-08/full.pdf",
+   "pdfGlance": "2026-12-08/glance.pdf",
+   "poster": "2026-12-08/glance.png",
+   "script": "2026-12-08/audio.txt",
+   "audio": "2026-12-08/audio.mp3",
+   "audioShort": "2026-12-08/audio-short.mp3",
+   "scriptShort": "2026-12-08/audio-short.txt"
+  },
+  "audioSec": 405,
+  "audioShortSec": 158
+ },
+ {
   "date": "2026-12-07",
   "title": "每日晨报 · 12月7日 周一",
   "lead": "伊朗称 5 艘油轮在霍尔木兹海峡东段爆炸起火，原因未说明。",
