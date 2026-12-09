@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-09",
+  "title": "每日晨报 · 12月9日 周三",
+  "lead": "11月出口按美元计同比增 30.2%，进口增 41.8%，顺差 1175 亿美元。",
+  "asOf": "2026-12-09T08:15+08:00",
+  "counts": {
+   "items": 12,
+   "flash": 17,
+   "high": 6,
+   "mid": 19,
+   "low": 4
+  },
+  "files": {
+   "issue": "2026-12-09/issue.json",
+   "page": "2026-12-09/page.html",
+   "full": "2026-12-09/full.md",
+   "glance": "2026-12-09/glance.md",
+   "pdfFull": "2026-12-09/full.pdf",
+   "pdfGlance": "2026-12-09/glance.pdf",
+   "poster": "2026-12-09/glance.png",
+   "script": "2026-12-09/audio.txt",
+   "audio": "2026-12-09/audio.mp3",
+   "audioShort": "2026-12-09/audio-short.mp3",
+   "scriptShort": "2026-12-09/audio-short.txt"
+  },
+  "audioSec": 352,
+  "audioShortSec": 119
+ },
+ {
   "date": "2026-12-08",
   "title": "每日晨报 · 12月8日 周二",
   "lead": "政治局会议研究 2027 年经济工作，提出更加积极有效的财政政策和适度宽松的货币政策。",
