@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-10",
+  "title": "每日晨报 · 12月10日 周四",
+  "lead": "美联储加息 25 个基点至 4.00%—4.25%，12 比 0 一致通过。",
+  "asOf": "2026-12-10T08:15+08:00",
+  "counts": {
+   "items": 14,
+   "flash": 13,
+   "high": 6,
+   "mid": 19,
+   "low": 2
+  },
+  "files": {
+   "issue": "2026-12-10/issue.json",
+   "page": "2026-12-10/page.html",
+   "full": "2026-12-10/full.md",
+   "glance": "2026-12-10/glance.md",
+   "pdfFull": "2026-12-10/full.pdf",
+   "pdfGlance": "2026-12-10/glance.pdf",
+   "poster": "2026-12-10/glance.png",
+   "script": "2026-12-10/audio.txt",
+   "audio": "2026-12-10/audio.mp3",
+   "audioShort": "2026-12-10/audio-short.mp3",
+   "scriptShort": "2026-12-10/audio-short.txt"
+  },
+  "audioSec": 335,
+  "audioShortSec": 129
+ },
+ {
   "date": "2026-12-09",
   "title": "每日晨报 · 12月9日 周三",
   "lead": "11月出口按美元计同比增 30.2%，进口增 41.8%，顺差 1175 亿美元。",
