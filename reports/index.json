@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-11",
+  "title": "每日晨报 · 12月11日 周五",
+  "lead": "美股 10日跌约 3%，标普 500 收 7046.57，道指跌 1586.58 点。",
+  "asOf": "2026-12-11T08:05+08:00",
+  "counts": {
+   "items": 12,
+   "flash": 17,
+   "high": 7,
+   "mid": 21,
+   "low": 1
+  },
+  "files": {
+   "issue": "2026-12-11/issue.json",
+   "page": "2026-12-11/page.html",
+   "full": "2026-12-11/full.md",
+   "glance": "2026-12-11/glance.md",
+   "pdfFull": "2026-12-11/full.pdf",
+   "pdfGlance": "2026-12-11/glance.pdf",
+   "poster": "2026-12-11/glance.png",
+   "script": "2026-12-11/audio.txt",
+   "audio": "2026-12-11/audio.mp3",
+   "audioShort": "2026-12-11/audio-short.mp3",
+   "scriptShort": "2026-12-11/audio-short.txt"
+  },
+  "audioSec": 347,
+  "audioShortSec": 139
+ },
+ {
   "date": "2026-12-10",
   "title": "每日晨报 · 12月10日 周四",
   "lead": "美联储加息 25 个基点至 4.00%—4.25%，12 比 0 一致通过。",
