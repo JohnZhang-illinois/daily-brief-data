@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-12",
+  "title": "每日晨报 · 12月12日 周六",
+  "lead": "美股周五纳指涨 1.09%，但全周标普跌 3.16%、道指跌 3.47%。",
+  "asOf": "2026-12-12T08:04+08:00",
+  "counts": {
+   "items": 13,
+   "flash": 20,
+   "high": 9,
+   "mid": 21,
+   "low": 3
+  },
+  "files": {
+   "issue": "2026-12-12/issue.json",
+   "page": "2026-12-12/page.html",
+   "full": "2026-12-12/full.md",
+   "glance": "2026-12-12/glance.md",
+   "pdfFull": "2026-12-12/full.pdf",
+   "pdfGlance": "2026-12-12/glance.pdf",
+   "poster": "2026-12-12/glance.png",
+   "script": "2026-12-12/audio.txt",
+   "audio": "2026-12-12/audio.mp3",
+   "audioShort": "2026-12-12/audio-short.mp3",
+   "scriptShort": "2026-12-12/audio-short.txt"
+  },
+  "audioSec": 351,
+  "audioShortSec": 129
+ },
+ {
   "date": "2026-12-11",
   "title": "每日晨报 · 12月11日 周五",
   "lead": "美股 10日跌约 3%，标普 500 收 7046.57，道指跌 1586.58 点。",
