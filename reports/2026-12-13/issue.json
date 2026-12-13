@@ -1,0 +1,1006 @@
+{
+ "schema": 1,
+ "date": "2026-12-13",
+ "title": "每日晨报 · 12月13日 周日",
+ "asOf": "2026-12-13T08:03+08:00",
+ "from": "2026-12-12T08:04+08:00",
+ "lead": {
+  "open": "周末三件事都指向周一开盘：中美在 G20 前出现汽车摩擦（#1），白宫压低周二晚宴的成果预期（#6）；美国停摆风险解除（#5）；俄乌确认节日停火（#7）。国内财政部和医保局延续中央经济工作会议部署（#3、#2）。14日开盘看指数调样生效后首日（F3）和成交能否维持 1.7 万亿元上下。",
+  "an": true,
+  "top": [
+   {
+    "ref": 1,
+    "r": "cn",
+    "text": "商务部约谈通用等美国车企，反对美网联汽车法案。",
+    "tags": [
+     "中美"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 6,
+    "r": "cn",
+    "text": "习近平 13—16日出席 G20；白宫称周二晚宴不预期宣布成果。",
+    "tags": [
+     "中美"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 5,
+    "r": "gl",
+    "text": "特朗普签署临时拨款，美国政府停摆避免。",
+    "tags": [
+     "美国财政"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 7,
+    "r": "gl",
+    "text": "俄乌确认两段节日停火，拟 15—16日交换 3404 名战俘。",
+    "tags": [
+     "俄乌"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 2,
+    "r": "cn",
+    "text": "医保局：5 年左右实现集采药按中选价定额报销。",
+    "tags": [
+     "医药"
+    ],
+    "tagsA": []
+   }
+  ]
+ },
+ "markets": {
+  "note": "周末休市 · A 股、港股 11日收盘，美股美东 11日收盘",
+  "rows": [
+   {
+    "id": "sse",
+    "name": "上证指数",
+    "r": "cn",
+    "unit": "点",
+    "dir": -1,
+    "time": "2026-12-11T15:00+08:00",
+    "timeText": "11日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 世纪经济报道",
+     "url": "https://21jingji.com/article/20261211/herald/7a090625edeaa747eef0bbc39f8f4093.html"
+    },
+    "last": 3629.1,
+    "chgPct": -0.65,
+    "note": "该文写两市成交 1.72 万亿元"
+   },
+   {
+    "id": "chinext",
+    "name": "创业板指",
+    "r": "cn",
+    "unit": "点",
+    "dir": -1,
+    "time": "2026-12-11T15:00+08:00",
+    "timeText": "11日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 世纪经济报道",
+     "url": "https://21jingji.com/article/20261211/herald/7a090625edeaa747eef0bbc39f8f4093.html"
+    },
+    "last": 2316.96,
+    "chgPct": -0.96
+   },
+   {
+    "id": "hsi",
+    "name": "恒生指数",
+    "r": "cn",
+    "unit": "点",
+    "dir": -1,
+    "time": "2026-12-11T16:10+08:00",
+    "timeText": "11日收市",
+    "stale": false,
+    "source": {
+     "name": "星岛日报",
+     "url": "https://www.stheadline.com/daily-finance/3647090/%E6%B8%AF%E8%82%A1%E6%89%BF%E6%8E%A5%E5%A4%96%E5%9C%8D%E8%B7%8C197%E9%BB%9E22000%E9%97%9C%E5%A4%B1%E8%80%8C%E5%BE%A9%E5%BE%97"
+    },
+    "last": 22227,
+    "chgText": "跌 197 点",
+    "note": "全周累跌 45 点"
+   },
+   {
+    "id": "southbound",
+    "name": "南向资金",
+    "r": "cn",
+    "unit": "亿港元",
+    "dir": 1,
+    "time": "2026-12-11T16:10+08:00",
+    "timeText": "11日",
+    "stale": false,
+    "source": {
+     "name": "星岛日报",
+     "url": "https://www.stheadline.com/daily-finance/3647090/%E6%B8%AF%E8%82%A1%E6%89%BF%E6%8E%A5%E5%A4%96%E5%9C%8D%E8%B7%8C197%E9%BB%9E22000%E9%97%9C%E5%A4%B1%E8%80%8C%E5%BE%A9%E5%BE%97"
+    },
+    "last": 88.2,
+    "chgText": "净流入"
+   },
+   {
+    "id": "spx",
+    "name": "标普 500",
+    "r": "gl",
+    "unit": "点",
+    "dir": 1,
+    "time": "2026-12-12T05:00+08:00",
+    "timeText": "美东 11日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/"
+    },
+    "last": 7066.17,
+    "chgPct": 0.28,
+    "note": "全周 -3.16%"
+   },
+   {
+    "id": "ixic",
+    "name": "纳斯达克综合",
+    "r": "gl",
+    "unit": "点",
+    "dir": 1,
+    "time": "2026-12-12T05:00+08:00",
+    "timeText": "美东 11日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/"
+    },
+    "last": 23587.96,
+    "chgPct": 1.09,
+    "note": "全周 -2.48%"
+   },
+   {
+    "id": "dji",
+    "name": "道琼斯工业",
+    "r": "gl",
+    "unit": "点",
+    "dir": -1,
+    "time": "2026-12-12T05:00+08:00",
+    "timeText": "美东 11日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/"
+    },
+    "last": 48998.91,
+    "chgPct": -0.32,
+    "note": "全周 -3.47%"
+   },
+   {
+    "id": "ndx",
+    "name": "纳斯达克 100",
+    "r": "gl",
+    "unit": "点",
+    "dir": 1,
+    "time": "2026-12-12T05:00+08:00",
+    "timeText": "美东 11日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/"
+    },
+    "last": 26312.85,
+    "chgPct": 1.28,
+    "note": "全周 -2.17%"
+   },
+   {
+    "id": "rut",
+    "name": "罗素 2000",
+    "r": "gl",
+    "unit": "点",
+    "dir": -1,
+    "time": "2026-12-12T05:00+08:00",
+    "timeText": "美东 11日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/"
+    },
+    "last": 2646.16,
+    "chgPct": -0.26,
+    "note": "全周 -4.57%"
+   },
+   {
+    "id": "sofr",
+    "name": "SOFR",
+    "r": "gl",
+    "unit": "%",
+    "dir": 0,
+    "time": "2026-12-11T00:00+08:00",
+    "timeText": "10日",
+    "stale": false,
+    "source": {
+     "name": "纽约联储",
+     "url": "https://markets.newyorkfed.org/api/rates/all/latest.json"
+    },
+    "last": 4.15,
+    "chgText": "10日生效利率",
+    "note": "11日数据 14日公布"
+   },
+   {
+    "id": "wti",
+    "name": "WTI 原油",
+    "r": "gl",
+    "unit": "美元/桶",
+    "dir": -1,
+    "time": "2026-12-12T06:02+08:00",
+    "timeText": "美东 11日结算",
+    "stale": false,
+    "source": {
+     "name": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+    },
+    "last": 77.2,
+    "chgText": "约 -6%",
+    "note": "上期 76.96 为尾盘价"
+   },
+   {
+    "id": "brent",
+    "name": "布伦特原油",
+    "r": "gl",
+    "unit": "美元/桶",
+    "dir": -1,
+    "time": "2026-12-12T06:02+08:00",
+    "timeText": "美东 11日结算",
+    "stale": false,
+    "source": {
+     "name": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+    },
+    "last": 84.77,
+    "chgText": "约 -6%",
+    "note": "单一来源"
+   },
+   {
+    "id": "gold",
+    "name": "现货黄金",
+    "r": "gl",
+    "unit": "美元/盎司",
+    "dir": 1,
+    "time": "2026-12-12T06:02+08:00",
+    "timeText": "美东 11日 17:02",
+    "stale": false,
+    "source": {
+     "name": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+    },
+    "last": 3727.1,
+    "chgPct": 1.22
+   },
+   {
+    "id": "silver",
+    "name": "现货白银",
+    "r": "gl",
+    "unit": "美元/盎司",
+    "dir": 1,
+    "time": "2026-12-12T06:02+08:00",
+    "timeText": "美东 11日 17:02",
+    "stale": false,
+    "source": {
+     "name": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+    },
+    "last": 43.67,
+    "chgPct": 1.52
+   }
+  ]
+ },
+ "today": [
+  {
+   "when": "全天",
+   "r": "cn",
+   "text": "A 股、港股周末休市；习近平启程赴美出席 G20（#6）"
+  }
+ ],
+ "sections": [
+  {
+   "id": "cn",
+   "title": "中国市场与政策",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 1,
+     "r": "cn",
+     "title": "商务部约谈通用汽车等美国车企",
+     "cred": 85,
+     "credReason": "商务部发言人答记者问，新华财经与新华网同日刊发",
+     "tags": [
+      "中美",
+      "汽车"
+     ],
+     "tagsA": [
+      "A 股"
+     ],
+     "body": "商务部新闻发言人 12日答记者问称，近日约谈了通用汽车等美国车企，了解美方《2026年网联汽车安全法案》具体情况，提醒有关企业不要做有损中美经贸关系稳定的事。商务部称该法案拟限制中国网联汽车及相关软硬件在美进口、生产和销售，中方坚决反对，将密切关注事态后续发展，必要时将采取措施坚决维护中国企业正当合法权益；未列具体措施。",
+     "why": {
+      "an": true,
+      "text": "约谈发生在习近平赴美出席 G20（#6）前夕，中美在汽车和网联软硬件领域的摩擦可能影响汽车产业链的出口预期。"
+     },
+     "diff": "对法案内容的描述均来自中方表述，美方法案文本本期未核对。",
+     "sources": [
+      {
+       "name": "新华财经",
+       "kind": "官方转述",
+       "time": "12月12日 18:38",
+       "url": "https://www.cnfin.com/yw-lb/detail/20261212/4508252_1.html"
+      },
+      {
+       "name": "新华网",
+       "kind": "官方转述",
+       "time": "12月12日 19:54",
+       "url": "https://www.news.cn/fortune/20261212/1a2b68eb23c6448e905ed5a2ed42b4e8/c.html"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 2,
+     "r": "cn",
+     "title": "医保局：5 年左右实现集采药按中选价定额报销",
+     "cred": 80,
+     "credReason": "全国医疗保障工作会议，新华网与新华财经报道一致（同属新华社系统）",
+     "tags": [
+      "医药",
+      "医保"
+     ],
+     "tagsA": [
+      "创新药"
+     ],
+     "body": "国家医保局 12日在全国医疗保障工作会议上称，未来集采药按集采中选价「定额报销」，超出部分由个人自付，用 5 年左右实现目录内集采药品医保支付标准落地。会议另称：2026年基本医保参保 13.31 亿人；1—11月统筹基金总收入 2.81 万亿元、总支出 2.14 万亿元；2027年居民医保个人缴费标准为 400 元。",
+     "data": "新华网举例：中选价 5 元、非中选同规格药 30 元，仍按 5 元报销，个人承担 25 元。",
+     "why": {
+      "an": true,
+      "text": "支付标准向中选价收敛，非中选品种（含部分原研药）的价格和份额压力可能加大，影响仿制药与原研药企的定价。"
+     },
+     "sources": [
+      {
+       "name": "新华网",
+       "kind": "官方转述",
+       "time": "12月12日 09:32",
+       "url": "https://www.news.cn/20261212/9c0db5c046f94127ba65c475c2851a21/c.html"
+      },
+      {
+       "name": "新华财经晚报",
+       "kind": "官方转述",
+       "time": "12月12日 17:58",
+       "url": "https://www.cnfin.com/yw-lb/detail/20261212/4508242_1.html"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 3,
+     "r": "cn",
+     "title": "财政部：明年实施更加积极有效的财政政策",
+     "cred": 75,
+     "credReason": "财政部党组会议，单一媒体（人民财讯）报道",
+     "tags": [
+      "财政政策"
+     ],
+     "tagsA": [
+      "A 股",
+      "债市"
+     ],
+     "body": "财政部党组 11日开会传达学习中央经济工作会议精神，称明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度；发行超长期特别国债支持「两重」「两新」；安排地方政府专项债券用于项目建设、补充政府性基金财力、清理政府拖欠企业账款；适当提高城乡居民基础养老金和退休人员基本养老金。未给赤字率和金额。",
+     "why": {
+      "an": true,
+      "text": "与上期国常会「靠前发力」、央行「综合运用降准降息」相互配合；赤字率和发债规模要等明年全国两会，对债市供给的影响暂无数字。"
+     },
+     "sources": [
+      {
+       "name": "证券时报网（人民财讯）",
+       "kind": "独立媒体",
+       "time": "12月12日 21:40",
+       "url": "https://www.stcn.com/article/detail/4378784.html"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 4,
+     "r": "cn",
+     "title": "港交所咨询：创业板并入主板，新设第 18D 章",
+     "cred": 70,
+     "credReason": "单一媒体报道（21 财经转财联社），港交所咨询文件原文未核对",
+     "tags": [
+      "港股",
+      "市场制度"
+     ],
+     "tagsA": [],
+     "body": "港交所 11日发布咨询，建议将创业板并入主板，新设第 18D 章保留小型公司上市通道；18D 章公司仍不纳入恒生综合指数、不具港股通资格。另拟设有限度交易机制，让符合条件的停牌公司有限度交易（专业投资者可买卖，非专业投资者只可卖出），并研究为退市公司设场外市场。",
+     "why": {
+      "an": true,
+      "text": "属于港股市场结构改革；因 18D 章公司不进港股通，对南向资金的直接影响有限。"
+     },
+     "sources": [
+      {
+       "name": "21 世纪经济报道（转财联社）",
+       "kind": "独立媒体",
+       "time": "12月12日 14:21",
+       "url": "https://m.21jingji.com/article/20261212/herald/b3d50b4e77f1f1395e2aa062668c8adc.html"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "F1",
+     "r": "cn",
+     "cred": 65,
+     "text": "据新华财经早报，沪深北交易所出台房地产企业公司债新规：住宅房企新增发债期限在 3 年以上的应设分期偿还条款，到期剩余未偿还比例不高于 50%；补充流动资金不超过募集资金的 20%。",
+     "reason": "单一来源，交易所原文和发布日期未核",
+     "source": {
+      "name": "新华财经早报",
+      "time": "12日 08:47",
+      "url": "https://www.cnfin.com/zs-lb/detail/20261212/4508148_1.html"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "F2",
+     "r": "cn",
+     "cred": 70,
+     "text": "深圳海关：前 11 个月深圳进出口 5.8 万亿元，同比增长 41.1%；其中出口 3.01 万亿元增 21%，进口 2.79 万亿元增 72%。",
+     "reason": "海关数据经单一媒体转述",
+     "source": {
+      "name": "新华财经晚报",
+      "time": "12日 17:58",
+      "url": "https://www.cnfin.com/yw-lb/detail/20261212/4508242_1.html"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "F3",
+     "r": "cn",
+     "cred": 75,
+     "text": "沪深 300、中证 A50、科创 50 等指数样本调整已于 11日收市后生效，14日（周一）为生效后首个交易日；中证 A50 调入寒武纪、特变电工等，调出中芯国际、片仔癀等。",
+     "reason": "证券时报转述中证指数公司公告",
+     "source": {
+      "name": "证券时报",
+      "time": "12日 07:48",
+      "url": "https://www.stcn.com/article/detail/4378478.html"
+     }
+    }
+   ]
+  },
+  {
+   "id": "os",
+   "title": "海外宏观与市场",
+   "blocks": [
+    {
+     "type": "flash",
+     "id": "M1",
+     "r": "gl",
+     "cred": 75,
+     "text": "Kitco：美东 11日 17:02，现货黄金报 3727.10 美元/盎司，涨 1.22%；WTI 原油结算 77.20 美元/桶，布伦特结算 84.77 美元/桶，均跌约 6%；Kitco 称油价下跌缓解通胀担忧，美元指数从 21 个月高点回落但仍在 105 上方。",
+     "reason": "单一来源；WTI 结算价与上期尾盘价 76.96 口径不同",
+     "source": {
+      "name": "Kitco",
+      "time": "12日 06:02",
+      "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "title": "地缘与冲突",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "hot",
+     "title": "热点",
+     "r": "gl",
+     "cols": [
+      "热点",
+      "最新变化",
+      "来源提到的资产"
+     ],
+     "rows": [
+      {
+       "r": "cn",
+       "cells": [
+        "中美",
+        "商务部约谈美国车企（#1）；白宫称周二晚宴请习近平（#6）",
+        "汽车（商务部提及网联汽车）"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "美国财政",
+        "特朗普签署临时拨款，停摆避免（#5）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "俄乌",
+        "双方确认两段节日停火、交换 3404 名战俘（#7）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "以色列与加沙",
+        "艾森科特就任首日加沙遭打击（I1）；特拉维夫抗议（I2）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "沙特与胡塞",
+        "联军称拦截射向利雅得的导弹（I3）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "南亚",
+        "IMF 批准向巴基斯坦拨付 12 亿美元（I4）",
+        "来源未提及"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 5,
+     "r": "gl",
+     "title": "特朗普签署临时拨款法案，政府停摆避免",
+     "cred": 80,
+     "credReason": "Al Jazeera 引特朗普原话，新华财经报道参院表决票数",
+     "tags": [
+      "美国财政"
+     ],
+     "tagsA": [
+      "美债"
+     ],
+     "body": "较上一期的新变化：据新华财经，美国参议院 11日以 82 票赞成、14 票反对通过短期政府支出法案。据 Al Jazeera，国会两院在经费到期前数小时以两党大比数通过，特朗普 12日称「我签署了协议」（原文：“I signed the agreement”），政府经费暂时延至 2027年3月。",
+     "why": {
+      "an": true,
+      "text": "上期所写的停摆风险解除，财政不确定性推后到 3月。"
+     },
+     "diff": "上期写参院程序表决 85 票对 14 票，本期新华财经写最终通过为 82 票对 14 票；Al Jazeera 未给具体截止日，上期写延至 3月19日。",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "kind": "独立媒体",
+       "time": "12月13日 03:21",
+       "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
+      },
+      {
+       "name": "新华财经晚报",
+       "kind": "官方转述",
+       "time": "12月12日 17:58",
+       "url": "https://www.cnfin.com/yw-lb/detail/20261212/4508242_1.html"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 6,
+     "r": "cn",
+     "title": "习近平 13—16日出席 G20，白宫称周二晚宴",
+     "cred": 85,
+     "credReason": "新华社通稿；白宫表态经 SCMP 报道（白宫说法）",
+     "tags": [
+      "中美"
+     ],
+     "tagsA": [
+      "人民币",
+      "A 股"
+     ],
+     "body": "新华社 12日电：国家主席习近平将于 13日至 16日赴美国迈阿密出席二十国集团领导人第二十一次峰会并发表重要讲话。据 SCMP，白宫首席副新闻秘书 Anna Kelly 12日称，特朗普将在峰会期间于周二晚（美东 15日，约北京 16日上午）为习近平举办小范围双边晚宴，并称「和深圳那次一样，我们不预期这次活动会宣布任何成果」（原文：“Just like at Shenzhen, we are not expecting any announcements from this event.”）。",
+     "why": {
+      "an": true,
+      "text": "元首见面形式已定，但白宫事先压低成果预期；中方通稿未提双边安排。"
+     },
+     "diff": "新华社稿未提中美元首会晤；晚宴安排目前只有美方说法。",
+     "sources": [
+      {
+       "name": "新华网（新华社）",
+       "kind": "官方",
+       "time": "12月12日 22:11",
+       "url": "https://www.news.cn/politics/leaders/20261212/f260853c46ce4a4b827537a955c64dc1/c.html"
+      },
+      {
+       "name": "SCMP",
+       "kind": "独立媒体",
+       "time": "12月13日 00:24",
+       "url": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 7,
+     "r": "gl",
+     "title": "俄乌确认两段节日停火，拟交换 3404 名战俘",
+     "cred": 70,
+     "credReason": "Al Jazeera 与 Kyiv Independent 报道一致，但乌方称时段仍在讨论",
+     "tags": [
+      "俄乌"
+     ],
+     "tagsA": [],
+     "body": "较上一期的新变化：据 Al Jazeera，特朗普 11日分别与普京、泽连斯基通话后，基辅表示支持、莫斯科随后确认 12月31日—1月2日、1月6—8日两段停火，12月24—26日第三段仍在考虑；克宫助理乌沙科夫称双方敲定交换 3404 名战俘（每方 1702 人），暂定 15—16日进行。",
+     "why": {
+      "an": true,
+      "text": "上期所写停火仅为特朗普一方说法，本期俄乌双方均有表态；能否执行看 15—16日换俘。"
+     },
+     "diff": "Kyiv Independent 引泽连斯基称乌方支持，但三个时段仍「在讨论中」（原文：“being discussed”）；该报提到复活节停火期间乌方称俄方违约逾一万次。",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "kind": "独立媒体",
+       "time": "12月12日 20:14",
+       "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+      },
+      {
+       "name": "Kyiv Independent",
+       "kind": "独立媒体",
+       "time": "12月12日 03:51",
+       "url": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "I1",
+     "r": "gl",
+     "cred": 65,
+     "text": "据 Dawn，以军在艾森科特出任总理数小时后空袭加沙，造成 10 人死亡，以军称打击北加沙哈马斯目标；据 Al Jazeera，艾森科特任命前驻联合国大使 Ron Prosor 为驻美大使。",
+     "reason": "伤亡为初步通报，单一媒体",
+     "source": {
+      "name": "Dawn",
+      "time": "12日 10:58",
+      "url": "https://www.dawn.com/news/2050691"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "I2",
+     "r": "gl",
+     "cred": 60,
+     "text": "Times of Israel 12日直播：右翼抗议者堵塞特拉维夫阿亚隆高速数小时，24 人被捕，内塔尼亚胡称「我们才刚刚开始」（原文：“We're just getting started”）。",
+     "reason": "单一媒体，直播页未标时刻",
+     "source": {
+      "name": "Times of Israel",
+      "time": "12日（来源未注明时刻）",
+      "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "I3",
+     "r": "gl",
+     "cred": 45,
+     "text": "沙特领导的联军称拦截并摧毁两枚胡塞武装射向利雅得的弹道导弹；也门政府军称击退胡塞对塔伊兹的多次进攻。",
+     "reason": "联军一方说法",
+     "source": {
+      "name": "Al Jazeera",
+      "time": "12日（来源未注明时刻）",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "I4",
+     "r": "gl",
+     "cred": 70,
+     "text": "IMF 批准向巴基斯坦拨付 12 亿美元，敦促保持改革势头，并称经济风险高。",
+     "reason": "单一媒体报道，IMF 原文未核",
+     "source": {
+      "name": "Dawn",
+      "time": "12日 11:45",
+      "url": "https://www.dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 8,
+     "r": "gl",
+     "title": "OpenAI 推出 GPT-6.3 Astra，API 价格不变",
+     "cred": 65,
+     "credReason": "公司自报，经单一媒体转述",
+     "tags": [
+      "AI"
+     ],
+     "tagsA": [
+      "算力"
+     ],
+     "body": "据 IT之家，OpenAI 高管 Thibault Sottiaux 宣布 12日推出 GPT-6.3 Astra，即日起向 Plus、Pro、Business、Edu 和 Enterprise 用户开放，API 型号 gpt-6.3-astra。API 价格与 GPT-6.2 Astra 相同（每百万 token 输入 8 美元、输出 40 美元），API 标准与快速模式速度提升 25%。",
+     "why": {
+      "an": true,
+      "text": "价格不变而速度提升，意味着单位算力的推理产出提高；对算力需求的净影响要看用量变化。"
+     },
+     "sources": [
+      {
+       "name": "IT之家",
+       "kind": "独立媒体",
+       "time": "12月12日 13:30",
+       "url": "https://www.ithome.com/1/040/897.htm"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "T1",
+     "r": "cn",
+     "cred": 65,
+     "text": "华为轮值董事长徐直军称，2026年昇腾发货量突破百万、未来 5 年有望增长 10 倍；另称存储大幅涨价及全球消费低迷，华为终端明后年可能遇到暂时困难。",
+     "reason": "当事方说法，IT之家与新华财经分别报道",
+     "source": {
+      "name": "IT之家",
+      "time": "12日 14:40",
+      "url": "https://www.ithome.com/1/040/929.htm"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "T2",
+     "r": "cn",
+     "cred": 60,
+     "text": "昇腾开源软件大会上，月之暗面称 Kimi K3.1 Pro（2.8 万亿参数）完成昇腾超节点训推适配，包括在 128 卡 Atlas 950 SuperPOD 上的 LoRA 微调验证，未给性能数据。",
+     "reason": "公司自报，单一媒体",
+     "source": {
+      "name": "IT之家",
+      "time": "12日 14:40",
+      "url": "https://www.ithome.com/1/040/929.htm"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "T3",
+     "r": "gl",
+     "cred": 65,
+     "text": "第 68 届美国血液学会（ASH）年会 12—15日举行；强生公布 MajesTEC-5 Ⅱ期 G 组数据：三抗 ramantamig 联合达雷妥尤单抗和来那度胺治疗 21 名新诊断多发性骨髓瘤患者，总缓解率 100%，76.2% 出现 3/4 级不良事件。",
+     "reason": "公司公布的Ⅱ期数据，单一媒体",
+     "source": {
+      "name": "Fierce Biotech",
+      "time": "12日 21:30",
+      "url": "https://www.fiercebiotech.com/biotech/ash-2026-jjs-trispecific-ramantamig-combo-notches-100-response-newly-diagnosed-multiple"
+     }
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "title": "其他要闻",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 9,
+     "r": "gl",
+     "title": "塞尔维亚国有炸药厂爆炸，至少 11 死逾 1700 伤",
+     "cred": 70,
+     "credReason": "伤亡为初步通报，单一媒体",
+     "tags": [
+      "事故"
+     ],
+     "tagsA": [
+      "军工"
+     ],
+     "body": "据 Al Jazeera，塞尔维亚巴里奇的国有炸药及国防材料厂 Prva Iskra-Namenska 于当地时间 12日约 03:30（北京 10:30）爆炸，至少 11 人死亡、逾 1700 人受伤，原因不明；代理国防部长称不排除破坏，全国哀悼三天。报道称有 14 名中国公民受伤。",
+     "why": {
+      "an": false,
+      "text": "Al Jazeera 称这是该国近年最严重的工业事故之一，并提到工厂涉及国防材料生产。"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "kind": "独立媒体",
+       "time": "12月12日（来源未注明时刻）",
+       "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "O1",
+     "r": "gl",
+     "cred": 65,
+     "text": "索马里国防部称，一架国民军飞机从拜多阿返回摩加迪沙途中坠毁，机上 13 人全部遇难，原因未说明。",
+     "reason": "当局通报，单一媒体",
+     "source": {
+      "name": "Al Jazeera",
+      "time": "12日 08:00",
+      "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
+     }
+    }
+   ]
+  }
+ ],
+ "ahead": {
+  "rows": [
+   {
+    "when": "14日（一）",
+    "date": "2026-12-14",
+    "r": "cn",
+    "what": "A 股、港股恢复交易；指数样本调整生效后首个交易日（F3）",
+    "watch": "成交能否维持 1.7 万亿元上下"
+   },
+   {
+    "when": "14日（一）",
+    "date": "2026-12-14",
+    "r": "gl",
+    "what": "欧盟外长会表决第 22 轮对俄制裁",
+    "watch": "需全体一致"
+   },
+   {
+    "when": "15日（二）06:00",
+    "date": "2026-12-15",
+    "r": "gl",
+    "what": "甲骨文二财季财报电话会（美东 14日盘后发布）",
+    "watch": "云收入与资本开支"
+   },
+   {
+    "when": "15日（二）",
+    "date": "2026-12-15",
+    "r": "cn",
+    "what": "中国 11月工业增加值、社零、固投（FXStreet 日程，时间未给）",
+    "watch": "与中央经济工作会议「靠前发力」对照"
+   },
+   {
+    "when": "15日（二）21:30",
+    "date": "2026-12-15",
+    "r": "gl",
+    "what": "美国 11月 PPI",
+    "watch": "预期环比 -0.2%，前值 +0.3%（预期：investingLive）"
+   },
+   {
+    "when": "15—16日",
+    "date": "2026-12-15",
+    "r": "gl",
+    "what": "俄乌 3404 人换俘（暂定，#7）",
+    "watch": "是否按期执行"
+   },
+   {
+    "when": "16日（三）上午",
+    "date": "2026-12-16",
+    "r": "cn",
+    "what": "特朗普为习近平举办双边晚宴（美东 15日晚，#6）",
+    "watch": "是否有关税或贸易安排表态"
+   },
+   {
+    "when": "16日（三）15:00",
+    "date": "2026-12-16",
+    "r": "gl",
+    "what": "英国 11月 CPI",
+    "watch": "预期同比 3.7%，前值 3.6%（预期：investingLive）"
+   },
+   {
+    "when": "16日（三）21:30",
+    "date": "2026-12-16",
+    "r": "gl",
+    "what": "美国 11月零售销售",
+    "watch": "预期环比 0.0%，前值 +0.2%（预期：investingLive）"
+   },
+   {
+    "when": "17日（四）20:00",
+    "date": "2026-12-17",
+    "r": "gl",
+    "what": "英国央行议息",
+    "watch": "预期由 4.00% 升至 4.25%，投票 8-0-1（预期：investingLive）"
+   },
+   {
+    "when": "17日（四）21:15",
+    "date": "2026-12-17",
+    "r": "gl",
+    "what": "欧洲央行议息",
+    "watch": "预期主要再融资利率由 2.65% 升至 2.90%"
+   },
+   {
+    "when": "18日（五）05:30",
+    "date": "2026-12-18",
+    "r": "gl",
+    "what": "美光一财季财报电话会",
+    "watch": "存储价格（T1 提到存储大幅涨价）"
+   },
+   {
+    "when": "18日（五）",
+    "date": "2026-12-18",
+    "r": "gl",
+    "what": "日本央行议息",
+    "watch": "预期由 1.25% 升至 1.50%，FXStreet 称市场定价加息概率约八成"
+   }
+  ],
+  "more": "俄乌节日停火 12月31日—1月2日、1月6—8日（#7）；伊朗对停靠以色列港口船只的霍尔木兹禁行 1月1日生效；中国 11月金融数据尚未发布。"
+ },
+ "threads": [
+  {
+   "no": "①",
+   "name": "美联储政策路径与美债利率",
+   "r": "gl",
+   "new": false,
+   "verdict": "判断不变",
+   "conf": 65,
+   "text": "本期无新进展，内容为此前的判断：沃勒、库克称明年或再加息两到三次；10 年期美债 11日约 4.90%；美元指数连涨七周（12月12日 · 每日晨报）。",
+   "next": "15日美国 11月 PPI、16日零售销售。",
+   "flip": "若 PPI 环比转负且零售疲弱、官员淡化继续加息，则判断减弱；若核心通胀走高，则加息预期强化。"
+  },
+  {
+   "no": "②",
+   "name": "中东冲突 → 油价 → 通胀",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 35,
+   "text": "布伦特 11日结算 84.77 美元、WTI 77.20 美元，均跌约 6%，Kitco 称油价下跌缓解通胀担忧（M1）；胡塞导弹射向利雅得为联军一方说法（I3）。",
+   "next": "1月1日伊朗霍尔木兹新禁令生效前，各方回应和海峡通行船次。",
+   "flip": "若出现针对油轮的实际行动、油价回到 85 美元（WTI）以上，则传导重新增强；反之油价继续回落。"
+  },
+  {
+   "no": "③",
+   "name": "AI 资本开支与信用",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 55,
+   "text": "华为称昇腾发货 2026年破百万（T1）；OpenAI 推出 GPT-6.3 Astra、价格不变（#8）；甲骨文 15日 06:00 电话会。",
+   "next": "15日甲骨文、18日美光财报。",
+   "flip": "若甲骨文订单和融资顺利、算力租赁股企稳，则融资担忧缓和；若更多项目停工，则信用风险上升。"
+  },
+  {
+   "no": "④",
+   "name": "中国稳增长与资本市场开放",
+   "r": "cn",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 55,
+   "text": "财政部提出更加积极有效的财政政策（#3）；医保局推进集采药定额报销（#2）；港交所咨询创业板并入主板（#4）。",
+   "next": "15日前后 11月经济数据、11月金融数据；14日成交。",
+   "flip": "若成交回落至 1.5 万亿元以下、南向转为净流出，则政策预期未转化为风险偏好；反之若降准落地且成交放大，则增强。"
+  },
+  {
+   "no": "⑥",
+   "name": "美国中期选举及选后政策",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 55,
+   "text": "特朗普签署临时拨款，经费延至 2027年3月，停摆避免（#5）；白宫压低中美晚宴成果预期（#6）。",
+   "next": "16日（北京）中美元首晚宴；3月拨款到期。",
+   "flip": "若晚宴后出现新关税或出口管制，则风险偏好受压；若贸易休战延期，则缓和。"
+  }
+ ],
+ "impacts": [
+  {
+   "title": "G20 前的中美摩擦与汽车链",
+   "r": "cn",
+   "conf": 40,
+   "basis": "一是商务部约谈通用等美国车企并称必要时采取措施（#1）；二是白宫称周二晚宴不预期宣布成果（#6）。",
+   "effect": "峰会前的摩擦与压低的成果预期，可能让汽车和网联软硬件出口链在周一承压；以下传导是简报的分析，来源未提 A 股。",
+   "contra": "商务部未列具体措施，晚宴本身说明沟通渠道仍在，市场可能已在上周消化。",
+   "signals": "若 16日晚宴后出现关税休战延期表态，压力缓解；若美方推进网联汽车法案或中方公布反制，摩擦升级。"
+  },
+  {
+   "title": "美国停摆解除与全球加息周",
+   "r": "gl",
+   "conf": 45,
+   "basis": "一是临时拨款签署，停摆避免（#5）；二是英、欧、日央行 17—18日预期加息（日程）；三是油价 11日跌约 6%（M1）。",
+   "effect": "财政尾部风险解除后，下周焦点回到三家央行和美国 PPI；油价回落可能减轻通胀压力，与加息预期方向相反。以下是简报的分析。",
+   "contra": "若 PPI 偏强，加息预期仍可能推高美元，压制港股。",
+   "signals": "15日 PPI 与预期 -0.2% 的偏离；17—18日三家央行是否全部加息。"
+  }
+ ],
+ "notes": "A 股、港股、美股周末休市，行情为 11日收盘；WTI、布伦特为结算价（上期 WTI 76.96 为尾盘价，口径不同）；上证收盘来源写两市成交 1.72 万亿元，上期写 1.71 万亿元。只有单一来源或尚未证实的重要事项：财政部会议（#3）、港交所咨询（#4）、GPT-6.3 Astra（#8）、塞尔维亚爆炸伤亡（#9）、中美晚宴安排（#6，美方说法）。还没有结果的事件：俄乌第三段停火和换俘执行（#7）；欧盟第 22 轮对俄制裁正式表决。英文引语为简报译文，原文在各条「来源与原文」里。"
+}
