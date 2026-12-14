@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-14",
+  "title": "每日晨报 · 12月14日 周一",
+  "lead": "习近平抵达迈阿密，出席 G20 峰会，将停留至 16日。",
+  "asOf": "2026-12-14T07:56+08:00",
+  "counts": {
+   "items": 8,
+   "flash": 14,
+   "high": 2,
+   "mid": 15,
+   "low": 5
+  },
+  "files": {
+   "issue": "2026-12-14/issue.json",
+   "page": "2026-12-14/page.html",
+   "full": "2026-12-14/full.md",
+   "glance": "2026-12-14/glance.md",
+   "pdfFull": "2026-12-14/full.pdf",
+   "pdfGlance": "2026-12-14/glance.pdf",
+   "poster": "2026-12-14/glance.png",
+   "script": "2026-12-14/audio.txt",
+   "audio": "2026-12-14/audio.mp3",
+   "audioShort": "2026-12-14/audio-short.mp3",
+   "scriptShort": "2026-12-14/audio-short.txt"
+  },
+  "audioSec": 287,
+  "audioShortSec": 102
+ },
+ {
   "date": "2026-12-13",
   "title": "每日晨报 · 12月13日 周日",
   "lead": "商务部约谈通用等美国车企，反对美网联汽车法案。",
