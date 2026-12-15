@@ -1,0 +1,1246 @@
+{
+ "schema": 1,
+ "date": "2026-12-15",
+ "title": "每日晨报 · 12月15日 周二",
+ "asOf": "2026-12-15T07:56+08:00",
+ "from": "2026-12-14T07:56+08:00",
+ "lead": {
+  "open": "美股 14日收跌逾 1%、标普 500 跌破 7000 点，芯片股领跌（#7），港股科技今天可能受压；甲骨文盘后涨约 4%，但未履约订单低于预期（#12）。国内方面，11月社融存量增 7%（#1），证监会提出加力发挥「国家队」稳市作用（#2），14日两市成交缩至 1.49 万亿元（#3）。今天 10:00 的 11月经济数据是盘中主要节点。",
+  "an": true,
+  "top": [
+   {
+    "ref": 7,
+    "r": "gl",
+    "text": "美股三大指数跌逾 1%，标普 500 收 6984 点，跌破 7000 点。",
+    "tags": [
+     "美股"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 2,
+    "r": "cn",
+    "text": "证监会提出加力发挥「国家队」稳市作用，支持汇金发挥类平准基金功能。",
+    "tags": [
+     "A 股"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 1,
+    "r": "cn",
+    "text": "11月末社融存量同比增 7%，M2 增 7.1%，贷款余额增 4.6%。",
+    "tags": [
+     "社融"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 12,
+    "r": "gl",
+    "text": "甲骨文二财季营收增 38%，未履约订单降至 6380 亿美元。",
+    "tags": [
+     "AI 云"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 13,
+    "r": "cn",
+    "text": "甘肃会宁 5.8 级地震，据报至少 39 人遇难。",
+    "tags": [
+     "地震"
+    ],
+    "tagsA": []
+   }
+  ]
+ },
+ "markets": {
+  "note": "A 股、港股为 14日收盘；美股及海外为美东 14日收盘（北京 15日 05:00）",
+  "rows": [
+   {
+    "id": "sse",
+    "name": "上证指数",
+    "r": "cn",
+    "last": 3632.59,
+    "unit": "点",
+    "chgPct": 0.1,
+    "dir": 1,
+    "time": "2026-12-14T15:00+08:00",
+    "timeText": "14日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 世纪经济报道",
+     "url": "https://www.21jingji.com/article/20261214/herald/66eda743a3e305e35e9b6b163c91cefa.html"
+    },
+    "note": "中新网涨跌幅一致"
+   },
+   {
+    "id": "szse",
+    "name": "深证成指",
+    "r": "cn",
+    "last": 10748.88,
+    "unit": "点",
+    "chgPct": 0.6,
+    "dir": 1,
+    "time": "2026-12-14T15:00+08:00",
+    "timeText": "14日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 世纪经济报道",
+     "url": "https://www.21jingji.com/article/20261214/herald/66eda743a3e305e35e9b6b163c91cefa.html"
+    }
+   },
+   {
+    "id": "chinext",
+    "name": "创业板指",
+    "r": "cn",
+    "last": 2322.64,
+    "unit": "点",
+    "chgPct": 0.25,
+    "dir": 1,
+    "time": "2026-12-14T15:00+08:00",
+    "timeText": "14日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 世纪经济报道",
+     "url": "https://www.21jingji.com/article/20261214/herald/66eda743a3e305e35e9b6b163c91cefa.html"
+    }
+   },
+   {
+    "id": "turnover",
+    "name": "两市成交额",
+    "r": "cn",
+    "last": 1.49,
+    "unit": "万亿元",
+    "dir": -1,
+    "time": "2026-12-14T15:00+08:00",
+    "timeText": "14日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 世纪经济报道",
+     "url": "https://www.21jingji.com/article/20261214/herald/66eda743a3e305e35e9b6b163c91cefa.html"
+    },
+    "note": "沪深北合计 14895 亿元",
+    "chgText": "较前一交易日缩量 2247 亿元"
+   },
+   {
+    "id": "hsi",
+    "name": "恒生指数",
+    "r": "cn",
+    "last": 22332.37,
+    "unit": "点",
+    "chgPct": 0.47,
+    "dir": 1,
+    "time": "2026-12-14T16:10+08:00",
+    "timeText": "14日收市",
+    "stale": false,
+    "source": {
+     "name": "中证网（新华社香港电）",
+     "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/14/detail_2026121410059055.html"
+    },
+    "note": "21 财经收评一致"
+   },
+   {
+    "id": "hstech",
+    "name": "恒生科技",
+    "r": "cn",
+    "last": 3632.82,
+    "unit": "点",
+    "chgPct": 2.04,
+    "dir": 1,
+    "time": "2026-12-14T16:10+08:00",
+    "timeText": "14日收市",
+    "stale": false,
+    "source": {
+     "name": "中证网（新华社香港电）",
+     "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/14/detail_2026121410059055.html"
+    }
+   },
+   {
+    "id": "southbound",
+    "name": "南向资金",
+    "r": "cn",
+    "last": 50.69,
+    "unit": "亿港元",
+    "dir": 1,
+    "time": "2026-12-14T16:10+08:00",
+    "timeText": "14日",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://m.21jingji.com/article/20261214/herald/345caef9f2534744d72b4f2999ff77eb.html"
+    },
+    "note": "单一来源",
+    "chgText": "净买入约 50.69 亿港元"
+   },
+   {
+    "id": "spx",
+    "name": "标普 500",
+    "r": "gl",
+    "last": 6984,
+    "unit": "点",
+    "chgPct": -1.15,
+    "dir": -1,
+    "time": "2026-12-15T05:00+08:00",
+    "timeText": "14日收盘 · 美东",
+    "stale": false,
+    "source": {
+     "name": "香港电台（RTHK）",
+     "url": "https://news.rthk.hk/rthk/ch/component/k2/1881535-20261215.htm?spTabChangeable=0"
+    },
+    "note": "investingLive 涨跌幅一致；新华财经早报写 6984.58"
+   },
+   {
+    "id": "ixic",
+    "name": "纳斯达克综合",
+    "r": "gl",
+    "last": 23308,
+    "unit": "点",
+    "chgPct": -1.18,
+    "dir": -1,
+    "time": "2026-12-15T05:00+08:00",
+    "timeText": "14日收盘 · 美东",
+    "stale": false,
+    "source": {
+     "name": "香港电台（RTHK）",
+     "url": "https://news.rthk.hk/rthk/ch/component/k2/1881535-20261215.htm?spTabChangeable=0"
+    }
+   },
+   {
+    "id": "dji",
+    "name": "道琼斯",
+    "r": "gl",
+    "last": 48499,
+    "unit": "点",
+    "dir": -1,
+    "time": "2026-12-15T05:00+08:00",
+    "timeText": "14日收盘 · 美东",
+    "stale": false,
+    "source": {
+     "name": "香港电台（RTHK）",
+     "url": "https://news.rthk.hk/rthk/ch/component/k2/1881535-20261215.htm?spTabChangeable=0"
+    },
+    "note": "新华财经早报写 48499.55、跌 1.01%",
+    "chgText": "跌 494 点（约 1%）"
+   },
+   {
+    "id": "us10y",
+    "name": "美债 10 年",
+    "r": "gl",
+    "last": 4.85,
+    "unit": "%",
+    "dir": -1,
+    "time": "2026-12-15T05:18+08:00",
+    "timeText": "14日尾盘 · 美东",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stock-markets-fall-again-us-dollar-climbs/"
+    },
+    "note": "尾盘报价，非财政部收盘",
+    "chgText": "降 3.2 个基点"
+   },
+   {
+    "id": "dxy",
+    "name": "美元指数",
+    "r": "gl",
+    "unit": "",
+    "chgPct": 0.4,
+    "dir": 1,
+    "time": "2026-12-15T06:23+08:00",
+    "timeText": "15日 06:23",
+    "stale": false,
+    "source": {
+     "name": "香港电台（RTHK）",
+     "url": "https://news.rthk.hk/rthk/ch/component/k2/1881536-20261215.htm?spTabChangeable=0"
+    },
+    "lastText": "近 106"
+   },
+   {
+    "id": "usdjpy",
+    "name": "美元兑日元",
+    "r": "gl",
+    "last": 161.79,
+    "unit": "",
+    "chgPct": -0.27,
+    "dir": -1,
+    "time": "2026-12-15T06:23+08:00",
+    "timeText": "15日 06:23",
+    "stale": false,
+    "source": {
+     "name": "香港电台（RTHK）",
+     "url": "https://news.rthk.hk/rthk/ch/component/k2/1881536-20261215.htm?spTabChangeable=0"
+    }
+   },
+   {
+    "id": "eurusd",
+    "name": "欧元兑美元",
+    "r": "gl",
+    "last": 1.074,
+    "unit": "",
+    "chgPct": -0.35,
+    "dir": -1,
+    "time": "2026-12-15T06:23+08:00",
+    "timeText": "15日 06:23",
+    "stale": false,
+    "source": {
+     "name": "香港电台（RTHK）",
+     "url": "https://news.rthk.hk/rthk/ch/component/k2/1881536-20261215.htm?spTabChangeable=0"
+    }
+   },
+   {
+    "id": "wti",
+    "name": "WTI 原油（1 月合约）",
+    "r": "gl",
+    "last": 77.52,
+    "unit": "美元",
+    "chgPct": 0.41,
+    "dir": 1,
+    "time": "2026-12-15T03:30+08:00",
+    "timeText": "14日结算",
+    "stale": false,
+    "source": {
+     "name": "香港电台（RTHK）",
+     "url": "https://news.rthk.hk/rthk/ch/component/k2/1881532-20261215.htm?spTabChangeable=0"
+    },
+    "note": "investingLive 尾盘 77.43"
+   },
+   {
+    "id": "brent",
+    "name": "布伦特原油（2 月合约）",
+    "r": "gl",
+    "last": 84.78,
+    "unit": "美元",
+    "chgPct": 0.01,
+    "dir": 1,
+    "time": "2026-12-15T03:30+08:00",
+    "timeText": "14日结算",
+    "stale": false,
+    "source": {
+     "name": "香港电台（RTHK）",
+     "url": "https://news.rthk.hk/rthk/ch/component/k2/1881532-20261215.htm?spTabChangeable=0"
+    }
+   },
+   {
+    "id": "gold",
+    "name": "黄金",
+    "r": "gl",
+    "last": 3660.3,
+    "unit": "美元",
+    "chgPct": -1.89,
+    "dir": -1,
+    "time": "2026-12-15T05:06+08:00",
+    "timeText": "现货 · 15日 05:06",
+    "stale": false,
+    "source": {
+     "name": "Kitco",
+     "url": "https://www.kitco.com/"
+    },
+    "note": "investingLive：3665，跌 64 美元"
+   }
+  ]
+ },
+ "today": [
+  {
+   "when": "全天",
+   "r": "cn",
+   "text": "央行开展 5000 亿元买断式逆回购和 4000 亿元 14 天逆回购（#5）"
+  },
+  {
+   "when": "10:00",
+   "r": "cn",
+   "text": "国家统计局发布 11月国民经济运行情况"
+  },
+  {
+   "when": "15:00",
+   "r": "gl",
+   "text": "英国失业率"
+  },
+  {
+   "when": "21:30",
+   "r": "gl",
+   "text": "美国 11月 PPI"
+  },
+  {
+   "when": "全天",
+   "r": "gl",
+   "text": "G20 迈阿密峰会第二天（美东 15日）"
+  }
+ ],
+ "sections": [
+  {
+   "id": "cn",
+   "title": "中国市场与政策",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 1,
+     "r": "cn",
+     "title": "11月末社融存量同比增 7%，M2 增 7.1%",
+     "cred": 90,
+     "credReason": "人民银行数据，新华财经与中证网两家报道数字一致",
+     "tags": [
+      "货币政策",
+      "社融"
+     ],
+     "tagsA": [
+      "A 股",
+      "债市"
+     ],
+     "body": "人民银行 14日发布，11月末社会融资规模存量 470.67 万亿元，同比增长 7%；前 11 个月社融增量 30.21 万亿元，比上年同期少 3.18 万亿元。11月末 M2 余额 361.04 万亿元，同比增长 7.1%；M1 余额 117.67 万亿元，增长 4.2%。",
+     "data": "前 11 个月人民币贷款增加 11.64 万亿元，11月末贷款余额 283.55 万亿元，同比增长 4.6%；对实体经济发放的贷款前 11 个月增加 10.99 万亿元，同比少增 3.95 万亿元。政府债券余额同比增长 14.3%，企业债券余额增长 8.3%。已读页面没有 11月当月新增贷款和社融。",
+     "why": {
+      "an": true,
+      "text": "贷款余额增速 4.6%、前 11 个月社融少增 3.18 万亿元，信用扩张仍主要靠政府债券（余额增 14.3%）；上期标注未发布的金融数据本期落地。"
+     },
+     "sources": [
+      {
+       "name": "新华财经",
+       "kind": "独立媒体",
+       "time": "12月14日",
+       "url": "https://www.cnfin.com/jrjfb-lb/detail/20261214/4508701_1.html"
+      },
+      {
+       "name": "中证网·中证快报",
+       "kind": "独立媒体",
+       "time": "12月14日 22:38",
+       "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/140807.html"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 2,
+     "r": "cn",
+     "title": "证监会提出加力发挥「国家队」稳市作用",
+     "cred": 85,
+     "credReason": "证券时报与中证网两家报道一致；会议原文只写「近日」，具体日期未核实",
+     "tags": [
+      "证监会",
+      "A 股"
+     ],
+     "tagsA": [
+      "券商",
+      "汇金"
+     ],
+     "body": "据证券时报和中证网，证监会党委书记、主席吴清近日主持召开党委（扩大）会议，提出加力发挥「国家队」稳市作用，支持中央汇金公司发挥类「平准基金」功能，用好用足两项结构性货币政策工具，加强 IPO、再融资、融资融券等逆周期调节。",
+     "data": "会议还提出推动尽快出台上市公司监管条例、修订证券公司监管条例、修改基金法，稳步推进 REITs 扩围，加快推出外汇、LNG、电力期货期权。",
+     "why": {
+      "an": true,
+      "text": "「平准基金」类表述和逆周期调节被写进监管部署，可能影响市场对托底资金和 IPO 节奏的预期；14日两市成交缩至 1.49 万亿元（#3）。"
+     },
+     "sources": [
+      {
+       "name": "证券时报",
+       "kind": "独立媒体",
+       "time": "12月15日 06:58",
+       "url": "https://www.stcn.com/article/detail/4380912.html"
+      },
+      {
+       "name": "中证网·中证快报",
+       "kind": "独立媒体",
+       "time": "12月14日 22:38",
+       "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/140807.html"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 3,
+     "r": "cn",
+     "title": "A 股小幅收涨，两市成交缩至 1.49 万亿元",
+     "cred": 90,
+     "credReason": "21 世纪经济报道与中新网两家涨跌幅一致",
+     "tags": [
+      "A 股",
+      "汽车"
+     ],
+     "tagsA": [],
+     "body": "14日沪指涨 0.10% 报 3632.59 点，深证成指涨 0.60% 报 10748.88 点，创业板指涨 0.25% 报 2322.64 点；沪深北三市成交 14895 亿元，较前一交易日 17142 亿元缩量 2247 亿元，超 3700 只个股上涨。汽车领涨，建筑装饰、纺织服饰走强；银行、半导体、社会服务走弱。",
+     "why": {
+      "an": false,
+      "text": "据 21 世纪经济报道，盘中量能偏弱、午后一度翻绿后回升；华泰证券称市场或进入震荡整固（券商观点）。上期关注的 1.7 万亿元成交没有维持。"
+     },
+     "sources": [
+      {
+       "name": "21 世纪经济报道",
+       "kind": "独立媒体",
+       "time": "12月14日 15:36",
+       "url": "https://www.21jingji.com/article/20261214/herald/66eda743a3e305e35e9b6b163c91cefa.html"
+      },
+      {
+       "name": "中新网（中新经纬）",
+       "kind": "独立媒体",
+       "time": "12月14日 15:07",
+       "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748318.shtml"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 4,
+     "r": "cn",
+     "title": "明年起小汽车等消费税征收后移至零售环节",
+     "cred": 90,
+     "credReason": "三部门公告内容，新华财经早报与中证网两家报道一致",
+     "tags": [
+      "消费税",
+      "汽车"
+     ],
+     "tagsA": [
+      "财政"
+     ],
+     "body": "财政部、海关总署、税务总局公告，自 2027年1月1日起，小汽车、摩托车、游艇、其他贵重首饰和珠宝玉石的消费税征收环节由生产、进口环节后移至零售环节；鞭炮焰火改为生产和批发双环节征收。",
+     "why": {
+      "an": true,
+      "text": "征收环节后移会改变消费税在生产地和消费地之间的分布，与地方财源有关；对车企和零售商的具体影响来源未提。"
+     },
+     "sources": [
+      {
+       "name": "新华财经早报",
+       "kind": "独立媒体",
+       "time": "12月15日 07:28",
+       "url": "https://www.cnfin.com/yw-lb/detail/20261215/4508928_1.html"
+      },
+      {
+       "name": "中证网·中证快报",
+       "kind": "独立媒体",
+       "time": "12月14日 22:38",
+       "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/140807.html"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 5,
+     "r": "cn",
+     "title": "央行今天开展 9000 亿元买断式和 14 天逆回购",
+     "cred": 90,
+     "credReason": "人民银行公告内容，中证网与新华财经早报一致",
+     "tags": [
+      "流动性",
+      "央行"
+     ],
+     "tagsA": [
+      "债市"
+     ],
+     "body": "人民银行公告，15日开展 5000 亿元 6 个月期买断式逆回购和 4000 亿元 14 天期逆回购，均为固定数量、利率招标、多重价位中标。据中证网引 Wind 数据，15日有 6000 亿元 6 个月期买断式逆回购到期。",
+     "data": "买断式部分到期 6000 亿元、续作 5000 亿元，计算值：缩量 1000 亿元。",
+     "why": {
+      "an": false,
+      "text": "据中证网，中信证券明明称 14 天期操作可覆盖至 12月29日，用于跨节跨年，并非收紧信号；东方金诚王青称年末政府债融资需要流动性支持。"
+     },
+     "sources": [
+      {
+       "name": "中证网",
+       "kind": "独立媒体",
+       "time": "12月14日 20:32",
+       "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/140786.html"
+      },
+      {
+       "name": "新华财经早报",
+       "kind": "独立媒体",
+       "time": "12月15日 07:28",
+       "url": "https://www.cnfin.com/yw-lb/detail/20261215/4508928_1.html"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 6,
+     "r": "cn",
+     "title": "商务部回应美对量子、半导体物项新增出口管制",
+     "cred": 80,
+     "credReason": "商务部发言人答问，经中证网转载；美方《联邦纪事》原文未核对",
+     "tags": [
+      "出口管制",
+      "半导体"
+     ],
+     "tagsA": [
+      "国产算力"
+     ],
+     "body": "商务部新闻发言人称，美国商务部美东时间 12月11日在《联邦纪事》发布新规，对量子、半导体领域 4 类物项新增出口管制。发言人称美方泛化国家安全、滥用出口管制，中方将深入评估影响，敦促美方纠正，并将采取必要措施坚决维护正当权益。未公布具体反制措施。",
+     "why": {
+      "an": true,
+      "text": "答问发生在中美元首晚宴（北京 16日上午）之前，芯片管制仍是双方分歧点；是否出台反制是后续观察点。"
+     },
+     "sources": [
+      {
+       "name": "中证网（转商务部网站）",
+       "kind": "一手原文",
+       "time": "12月14日 22:36",
+       "url": "https://www.cs.com.cn/xwzx/01/2026/12/14/detail_2026121410059151.html"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "F1",
+     "r": "cn",
+     "cred": 75,
+     "text": "港交所计划于 2027年3月1日推出港元兑人民币（香港）期货。",
+     "reason": "新华财经早报正文，中证网仅见标题；港交所原文未核对",
+     "source": {
+      "name": "新华财经早报",
+      "time": "15日 07:28",
+      "url": "https://www.cnfin.com/yw-lb/detail/20261215/4508928_1.html"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "F2",
+     "r": "cn",
+     "cred": 65,
+     "text": "国家外汇局发布优化跨境投融资便利化政策的通知，涉及直接投资、跨境融资和资本项目登记。",
+     "reason": "仅早报摘要，通知原文未核对",
+     "source": {
+      "name": "新华财经早报",
+      "time": "15日 07:28",
+      "url": "https://www.cnfin.com/yw-lb/detail/20261215/4508928_1.html"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "F3",
+     "r": "cn",
+     "cred": 75,
+     "text": "据 21 财经，长城汽车公告获 41.74 亿元海外税收补贴，占最近一期净利的 42.31%；14日其 H 股涨 14.56%，汽车股领涨港股。",
+     "reason": "同一媒体两篇报道，公司公告原文未核对",
+     "source": {
+      "name": "21 财经",
+      "time": "14日 16:29",
+      "url": "https://www.21jingji.com/article/20261214/herald/18e15b45a25ab96af238b80a71c7f7aa.html"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "F4",
+     "r": "cn",
+     "cred": 75,
+     "text": "14日南向资金净买入约 50.69 亿港元，其中沪港股通约 29.71 亿、深港股通约 20.97 亿港元；腾讯获净买入 5.74 亿港元。",
+     "reason": "单一来源",
+     "source": {
+      "name": "21 财经",
+      "time": "14日 20:10",
+      "url": "https://m.21jingji.com/article/20261214/herald/345caef9f2534744d72b4f2999ff77eb.html"
+     }
+    }
+   ]
+  },
+  {
+   "id": "os",
+   "title": "海外宏观与市场",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "data",
+     "title": "数据",
+     "r": "gl",
+     "cols": [
+      "北京时间",
+      "指标",
+      "实际",
+      "预期",
+      "前值"
+     ],
+     "rows": [
+      {
+       "r": "gl",
+       "cells": [
+        "14日 21:30",
+        "加拿大 11月 CPI 同比",
+        "2.4%",
+        "2.6%（investingLive）",
+        "3.1%"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "14日 21:30",
+        "加拿大 11月 CPI 环比（未季调）",
+        "-0.6%",
+        "",
+        ""
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 7,
+     "r": "gl",
+     "title": "美股三大指数跌逾 1%，标普 500 跌破 7000 点",
+     "cred": 90,
+     "credReason": "香港电台与 investingLive 两家点位和涨跌幅一致",
+     "tags": [
+      "美股",
+      "芯片"
+     ],
+     "tagsA": [
+      "港股科技"
+     ],
+     "body": "14日道指收 48499 点、跌 494 点（约 1%），连跌三日；标普 500 收 6984 点、跌 1.15%，跌破 7000 点；纳指收 23308 点、跌 1.18%，早盘曾涨约 1.4%。investingLive 称三大指数收于全日低位。英伟达跌 3%、Meta 跌逾 4%、高通跌近 5%，银行股疲弱。",
+     "why": {
+      "an": false,
+      "text": "据香港电台，芯片及 AI 股延续上周抛售，英伟达下跌因市场持续怀疑其出口管制问题。美股收盘在北京 15日 05:00，A 股、港股今天开盘才反映。"
+     },
+     "sources": [
+      {
+       "name": "香港电台（RTHK）",
+       "kind": "独立媒体",
+       "time": "12月15日 06:14",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881535-20261215.htm?spTabChangeable=0"
+      },
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月15日 05:18",
+       "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stock-markets-fall-again-us-dollar-climbs/"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "M1",
+     "r": "gl",
+     "cred": 60,
+     "text": "据 investingLive，圣路易斯联储主席穆萨莱姆称美联储需要「很快」再次加息，核心通胀接近 3.5%，风险偏向通胀上行。",
+     "reason": "单一来源，讲话场合和时间未注明；美联储官网未收录",
+     "source": {
+      "name": "investingLive",
+      "time": "15日 05:18",
+      "url": "https://investinglive.com/central-banks/fed-s-musalem-moving-sooner-with-rate-hikes-lessens-risk-of-hit-to-broader-economy/"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "M2",
+     "r": "gl",
+     "cred": 75,
+     "text": "美元指数升 0.4% 至近 106，香港电台称在一年半以上高位附近；英镑兑美元跌 0.62% 至 1.285。来源称市场预期欧洲央行、日本央行、英国央行本周加息。",
+     "reason": "汇价仅香港电台一家，美元走强方向 investingLive 一致",
+     "source": {
+      "name": "香港电台（RTHK）",
+      "time": "15日 06:23",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881536-20261215.htm?spTabChangeable=0"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "M3",
+     "r": "gl",
+     "cred": 75,
+     "text": "现货金跌 1.89% 至每盎司 3660.30 美元；WTI 1 月合约结算 77.52 美元，香港电台称油价仍在近 4 个月低位附近，市场预期明年供应过剩。",
+     "reason": "金价 Kitco 与 investingLive 方向一致、数字时点不同；油价原因解释仅一家来源",
+     "source": {
+      "name": "Kitco；香港电台（RTHK）",
+      "time": "15日 05:06",
+      "url": "https://www.kitco.com/"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "M4",
+     "r": "gl",
+     "cred": 55,
+     "text": "券商观点：据 investingLive，高盛将 2027 年美国 GDP 增长预测从 2.3% 下调至 2.0%。",
+     "reason": "券商观点，仅见标题；预测，不代表会发生",
+     "source": {
+      "name": "investingLive",
+      "time": "15日 04:05",
+      "url": "https://investinglive.com/news/goldman-sachs-trims-2027-us-gdp-forecast-to-2-0-from-2-3/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "title": "地缘与冲突",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "hot",
+     "title": "热点",
+     "r": "gl",
+     "cols": [
+      "热点",
+      "最新变化",
+      "来源提到的资产"
+     ],
+     "rows": [
+      {
+       "r": "cn",
+       "cells": [
+        "中美与 G20",
+        "习近平会见欧盟领导人、默茨（#8）；商务部回应美出口管制（#6）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "伊朗与霍尔木兹",
+        "伊方称 8 艘船触雷，并向科威特一空军基地发射无人机（#10）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "俄乌",
+        "乌方称霍尔季察海事博物馆被毁（D1）；换俘、制裁表决本期未见结果",
+        "来源未提及"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 8,
+     "r": "cn",
+     "title": "习近平在迈阿密会见科斯塔、冯德莱恩和默茨",
+     "cred": 85,
+     "credReason": "新华社通稿；欧方表态为中方转述，欧盟理事会另发会见通报（仅见标题）",
+     "tags": [
+      "中欧",
+      "G20"
+     ],
+     "tagsA": [],
+     "body": "新华社报道，当地时间 13日，习近平在迈阿密会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩，称经贸合作是中欧关系「压舱石、推进剂」，贸易不平衡应「向上平衡、向前发展」，欧盟「去风险」不应该减合作，多元化不应该「去中国化」。同日习近平会见德国总理默茨。",
+     "why": {
+      "an": true,
+      "text": "G20 期间中欧先就经贸分歧表态，后续看欧盟对华贸易措施是否调整；据新华社，欧方表示愿妥处经贸分歧、扩大相互投资。"
+     },
+     "sources": [
+      {
+       "name": "新华网",
+       "kind": "一手原文",
+       "time": "12月14日 09:38",
+       "url": "https://www.news.cn/politics/leaders/20261214/c73fe3f1de1e4e7ab11c312b0d6659e4/c.html"
+      },
+      {
+       "name": "新华网",
+       "kind": "一手原文",
+       "time": "12月14日 08:05",
+       "url": "https://www.news.cn/politics/leaders/20261214/a93289fb8acd4abb995e95bfbd882f45/c.html"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 9,
+     "r": "gl",
+     "title": "美越签署贸易联合声明，协定谈判实质结束",
+     "flag": "美方说法",
+     "cred": 75,
+     "credReason": "白宫事实清单原文，越方说法未核对",
+     "tags": [
+      "关税",
+      "越南"
+     ],
+     "tagsA": [
+      "航空",
+      "供应链"
+     ],
+     "body": "白宫 14日发布，G20 期间特朗普与越共中央总书记苏林签署联合声明，宣布《对等、公平、平衡贸易协定》实质性结束，尚待最终敲定。越方承诺取消几乎所有美国工业品和农产品关税，并采取更多措施打击逃避关税。",
+     "data": "白宫称另有总额超过 190 亿美元的交易，含波音向 Sun PhuQuoc Airways 出售最多 20 架 777-9（132 亿美元）。文件未写美方对越南的关税税率。",
+     "why": {
+      "an": true,
+      "text": "越南是中国对美转口的重要通道，「打击逃避关税」条款的执行细则可能影响相关供应链；来源未提及对中国的具体影响。"
+     },
+     "sources": [
+      {
+       "name": "白宫",
+       "kind": "一手原文",
+       "time": "12月15日 04:57",
+       "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/"
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 10,
+     "r": "gl",
+     "title": "伊朗向科威特一空军基地发射无人机",
+     "flag": "伊方说法",
+     "cred": 45,
+     "credReason": "单一来源直播条目，袭击目标和触雷数字均为伊方说法，未见科威特或美方回应",
+     "tags": [
+      "伊朗",
+      "霍尔木兹"
+     ],
+     "tagsA": [
+      "原油"
+     ],
+     "body": "据半岛电视台直播，伊朗向科威特一处空军基地发射无人机，伊斯兰革命卫队称目标是支持霍尔木兹海峡「石油走私」的美方无人机中心；伊朗海军和革命卫队宣布 14日有 8 艘船只在霍尔木兹海峡触雷。页面未给出科威特方面伤亡或声明。",
+     "why": {
+      "an": true,
+      "text": "较上一期的新变化：上期伊方称 5 艘油轮触雷、美方否认（上期 I2），本期伊方称数量增至 8 艘并对海湾国家动武；同日 WTI 仅涨 0.41%（M3），油价尚未明显反应。"
+     },
+     "sources": [
+      {
+       "name": "半岛电视台（Al Jazeera）",
+       "kind": "独立媒体",
+       "time": "12月15日 06:05（来源未注明时区）",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "I1",
+     "r": "gl",
+     "cred": 60,
+     "text": "白宫 14日列出美国与阿根廷政府关于「技术繁荣协议」的谅解备忘录。",
+     "reason": "白宫页面，仅见标题",
+     "source": {
+      "name": "白宫",
+      "time": "14日",
+      "url": "https://www.whitehouse.gov/releases/2026/12/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-the-argentine-republic-regarding-the-technology-prosperity-deal/"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "D1",
+     "r": "gl",
+     "cred": 40,
+     "text": "乌克兰国家通讯社称，俄军摧毁霍尔季察国家保护区的海事博物馆。",
+     "reason": "乌方说法，仅见标题，无第二来源",
+     "source": {
+      "name": "Ukrinform",
+      "time": "14日 08:30",
+      "url": "https://www.ukrinform.net/rubric-society/4194822-russia-destroys-maritime-museum-at-khortytsia-national-reserve.html"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 11,
+     "r": "gl",
+     "title": "吉利德 anito-cel 公布 117 例Ⅱ期数据",
+     "flag": "公司自报",
+     "cred": 70,
+     "credReason": "公司新闻稿数据，Fierce Biotech 独立报道并附分析师评价",
+     "tags": [
+      "生物技术",
+      "细胞治疗"
+     ],
+     "tagsA": [],
+     "body": "美国血液学会（ASH）年会上，吉利德与 Kite 公布 BCMA CAR-T 疗法 anito-cel 的关键Ⅱ期 iMMagine-1 研究（复发或难治多发性骨髓瘤，单次输注 117 例）：估计中位无进展生存期 26.5 个月，总缓解率 96%（112/117），完全缓解及以上 76%。美国食品药品监督管理局（FDA）目标审评日期为 12月23日。",
+     "data": "18 个月无进展生存率 69%、总生存率 90%；可评估者 MRD 阴性率 95%（91/96）。3 级以上细胞因子释放综合征 1 例，神经毒性（ICANS）9 例（8%）。",
+     "why": {
+      "an": false,
+      "text": "据 Fierce Biotech，分析师意见分歧：Evercore ISI 称无进展生存期「并不算很好」，并对比竞品 Carvykti 的 34.9 个月；TD Cowen 称与 Carvykti 同期数据相当。"
+     },
+     "quote": "\"not really great\"",
+     "sources": [
+      {
+       "name": "Fierce Biotech",
+       "kind": "独立媒体",
+       "time": "12月14日 18:00",
+       "url": "https://www.fiercebiotech.com/biotech/gileads-car-t-data-divide-analysts-carvykti-showdown-looms"
+      },
+      {
+       "name": "吉利德新闻稿",
+       "kind": "一手原文",
+       "time": "12月12日",
+       "url": "https://www.gilead.com/news/news-details/2026/anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "T1",
+     "r": "cn",
+     "cred": 60,
+     "text": "赛力斯 14日发布物理 AI 品牌 AIROB，称其人形机器人已在超级工厂承担生产任务，计划 17日发布首款消费级四足机器人。",
+     "reason": "公司供稿，性能表述为公司说法",
+     "source": {
+      "name": "量子位",
+      "time": "14日 12:28",
+      "url": "https://www.qbitai.com/2026/12/517019.html"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "T2",
+     "r": "gl",
+     "cred": 50,
+     "text": "据 Fierce Biotech，Evaxion 临时从 ASH 撤回癌症疫苗数据，并推迟试验计划以评估靶点验证数据。",
+     "reason": "单一来源，仅见标题",
+     "source": {
+      "name": "Fierce Biotech",
+      "time": "14日 17:09",
+      "url": "https://www.fiercebiotech.com/biotech/evaxion-pulls-ash-readout-delays-trial-plan-cancer-vaccine-assess-target-validation-data"
+     }
+    }
+   ]
+  },
+  {
+   "id": "corp",
+   "title": "重要公司动态",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 12,
+     "r": "gl",
+     "title": "甲骨文二财季营收增 38%，未履约订单降至 6380 亿美元",
+     "cred": 90,
+     "credReason": "公司新闻稿原文，investingLive 数字一致；盘后涨幅仅一家来源",
+     "tags": [
+      "甲骨文",
+      "AI 云"
+     ],
+     "tagsA": [
+      "算力",
+      "信用"
+     ],
+     "body": "甲骨文美东 14日盘后公布截至 11月30日的 2027 财年第二财季：总营收 221 亿美元，同比增长 38%；云收入 143 亿美元，增长 80%，其中云基础设施 100 亿美元，增长 146%。剩余履约义务（RPO）6380 亿美元，同比增加 1150 亿美元，但低于 8 月底的 6640 亿美元。",
+     "data": "季度资本开支 308 亿美元，自由现金流 -244 亿美元；非 GAAP 每股收益 2.04 美元。公司重申全年资本开支 900 亿–950 亿美元。investingLive 称市场预期营收约 213 亿美元、RPO 约 6810 亿美元；盘后股价涨约 4% 至约 103 美元。",
+     "diff": "RPO 公司稿写同比增加，investingLive 强调低于预期并环比下降。",
+     "why": {
+      "an": false,
+      "text": "据 investingLive，积压订单在约 420 亿美元新签云合同下仍减少约 260 亿美元，显示部分既有承诺被削减、重组或推迟；季度资本开支部分靠举债。"
+     },
+     "sources": [
+      {
+       "name": "甲骨文新闻稿",
+       "kind": "一手原文",
+       "time": "12月15日 05:00 后",
+       "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+      },
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月15日 05:21",
+       "url": "https://investinglive.com/stocks/oracle-s-ai-cloud-tops-10-billion-a-quarter-but-its-backlog-slips-to-638-billion/"
+      },
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月15日 05:34",
+       "url": "https://investinglive.com/stocks/four-things-oracle-s-results-tell-markets-about-a-bruised-ai-trade/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "title": "其他要闻",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 13,
+     "r": "cn",
+     "title": "甘肃会宁 5.8 级地震，中国地震局启动三级响应",
+     "flag": "伤亡为初步通报",
+     "cred": 65,
+     "credReason": "地震参数和应急响应为新华社原文；伤亡数字只有半岛电视台转述官方媒体（含通讯社稿），新华社伤亡原文未核对",
+     "tags": [
+      "地震"
+     ],
+     "tagsA": [],
+     "body": "中国地震台网测定，14日 05:13 甘肃白银市会宁县发生 5.8 级地震，震源深度 10 公里；中国地震局启动三级应急响应。据半岛电视台援引中国官方媒体，截至北京 14日上午已有至少 39 人遇难（甘肃 37 人、宁夏 2 人）、88 人受伤，救援人员正搜寻约 41 名被困人员。",
+     "why": {
+      "an": true,
+      "text": "较上一期的新变化：上期只写地震发生（上期 O1），本期有伤亡和应急响应；伤亡仍为初步数字，可能更新。"
+     },
+     "diff": "美国地质调查局（USGS）测定为 5.4 级，警报级别黄色。",
+     "sources": [
+      {
+       "name": "新华网",
+       "kind": "一手原文",
+       "time": "12月14日 08:04",
+       "url": "https://www.news.cn/politics/20261214/5db1f72cdb3c4195984831401be99258/c.html"
+      },
+      {
+       "name": "半岛电视台（Al Jazeera）",
+       "kind": "独立媒体",
+       "time": "12月14日 11:02",
+       "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+      },
+      {
+       "name": "USGS",
+       "kind": "一手原文",
+       "time": "12月14日 05:13",
+       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+      }
+     ]
+    },
+    {
+     "type": "flash",
+     "id": "O1",
+     "r": "gl",
+     "cred": 65,
+     "text": "据半岛电视台，印度西孟加拉邦阿桑索尔附近一座煤矿 13日晚发生爆炸，联邦煤炭部长称约 40 名工人被困井下；当地媒体称 2 人死亡。",
+     "reason": "单一来源，初步通报",
+     "source": {
+      "name": "半岛电视台（Al Jazeera）",
+      "time": "14日 10:15",
+      "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion"
+     }
+    },
+    {
+     "type": "flash",
+     "id": "O2",
+     "r": "gl",
+     "cred": 65,
+     "text": "据《基辅独立报》，塞尔维亚巴里奇军工厂 12日爆炸已致 14 人死亡、近 1800 人受伤或求医，塞尔维亚 13日起全国哀悼 3 天。",
+     "reason": "单一来源，伤亡为初步通报，事件起于 12日",
+     "source": {
+      "name": "Kyiv Independent",
+      "time": "14日 09:39",
+      "url": "https://kyivindependent.com/serbia-begins-3-days-of-mourning-as-more-victims-reported-killed-in-massive-blast/"
+     }
+    }
+   ]
+  }
+ ],
+ "ahead": {
+  "rows": [
+   {
+    "when": "15日（二）09:30",
+    "date": "2026-12-15",
+    "r": "cn",
+    "what": "中国 11月 70 城房价",
+    "watch": "前值 -2.4%（investingLive）"
+   },
+   {
+    "when": "15日（二）10:00",
+    "date": "2026-12-15",
+    "r": "cn",
+    "what": "国家统计局 11月工业、社零、固投",
+    "watch": "investingLive 共识：工业 4.9%（前值 4.8%）、社零 0.7%（前值 0.4%）、固投累计 -8.3%（前值 -8.1%）"
+   },
+   {
+    "when": "15日（二）21:30",
+    "date": "2026-12-15",
+    "r": "gl",
+    "what": "美国 11月 PPI",
+    "watch": "上期所引预期环比 -0.2%、前值 +0.3%"
+   },
+   {
+    "when": "16日（三）上午",
+    "date": "2026-12-16",
+    "r": "cn",
+    "what": "特朗普为习近平举行小范围双边晚宴（美东 15日晚）",
+    "watch": "白宫称不预期宣布成果；据 SCMP，一名美国高级官员预计双方会延长釜山贸易协议"
+   },
+   {
+    "when": "16日（三）15:00",
+    "date": "2026-12-16",
+    "r": "gl",
+    "what": "英国 11月 CPI",
+    "watch": "上期所引预期 3.7%、前值 3.6%"
+   },
+   {
+    "when": "16日（三）21:30",
+    "date": "2026-12-16",
+    "r": "gl",
+    "what": "美国 11月零售销售",
+    "watch": "上期所引预期环比 0.0%、前值 +0.2%"
+   },
+   {
+    "when": "17日（四）",
+    "date": "2026-12-17",
+    "r": "gl",
+    "what": "英国央行、欧洲央行议息；欧洲理事会峰会（17—18日）",
+    "watch": "香港电台称市场预期英欧日三家央行本周加息"
+   },
+   {
+    "when": "18日（五）",
+    "date": "2026-12-18",
+    "r": "gl",
+    "what": "日本央行议息；美光财报；富时罗素中国指数调整生效",
+    "watch": "存储价格；A150 纳入名单"
+   }
+  ],
+  "more": "FDA 对吉利德 anito-cel 的目标审评日为 12月23日（#11）；消费税征收环节后移 2027年1月1日生效（#4）；港元兑人民币期货拟 3月1日推出（F1）；伊朗霍尔木兹禁令 1月1日生效。"
+ },
+ "threads": [
+  {
+   "no": "①",
+   "name": "美联储政策路径与美债利率",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 65,
+   "text": "穆萨莱姆称需要很快再加息（M1，单一来源）；10 年期美债尾盘降 3.2 个基点至 4.85%；美元指数升至近 106（M2）（12月15日 · 每日晨报）。",
+   "next": "15日美国 11月 PPI、16日零售销售；17—18日英欧日议息。",
+   "flip": "若 PPI 环比转负且零售疲弱、官员淡化继续加息，则判断减弱；若核心通胀走高，则加息预期强化。"
+  },
+  {
+   "no": "②",
+   "name": "中东冲突 → 油价 → 通胀",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 35,
+   "text": "伊方称 8 艘船触雷并向科威特基地发射无人机（#10，伊方说法）；WTI 仅涨 0.41% 至 77.52 美元，来源称市场预期明年供应过剩（M3）（12月15日 · 每日晨报）。",
+   "next": "1月1日伊朗禁令生效前海峡通行情况；科威特、美方回应。",
+   "flip": "若出现针对油轮的实际行动、WTI 回到 85 美元以上，则传导重新增强；反之油价继续在低位。"
+  },
+  {
+   "no": "③",
+   "name": "AI 资本开支与信用",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断更成立",
+   "conf": 60,
+   "text": "甲骨文季度资本开支 308 亿美元、自由现金流 -244 亿美元，RPO 低于预期且环比下降（#12）；美股芯片股领跌（#7）（12月15日 · 每日晨报）。",
+   "next": "18日美光财报；甲骨文债券利差。",
+   "flip": "若 RPO 回升、融资顺利，则信用担忧缓和；若更多订单被推迟，则信用风险上升。"
+  },
+  {
+   "no": "④",
+   "name": "中国稳增长与资本市场开放",
+   "r": "cn",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 55,
+   "text": "证监会提出加力发挥「国家队」稳市作用（#2）；社融存量增 7%、贷款余额增 4.6%（#1）；成交缩至 1.49 万亿元（#3）；港元兑人民币期货、外汇局便利化（F1、F2）（12月15日 · 每日晨报）。",
+   "next": "15日 10:00 11月经济数据；成交能否回到 1.7 万亿元。",
+   "flip": "若成交继续回落至 1.5 万亿元以下、南向转为净流出，则政策预期未转化为风险偏好；反之若成交放大，则增强。"
+  },
+  {
+   "no": "⑥",
+   "name": "美国中期选举及选后政策",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "conf": 55,
+   "text": "美越签署贸易联合声明，含打击逃避关税条款（#9）；商务部回应美出口管制（#6）（12月15日 · 每日晨报）。",
+   "next": "北京 16日上午中美元首晚宴。",
+   "flip": "若晚宴后出现新关税或出口管制，则风险偏好受压；若贸易休战延期，则缓和。"
+  }
+ ],
+ "impacts": [
+  {
+   "title": "美股芯片股下跌对港股科技开盘",
+   "r": "cn",
+   "conf": 40,
+   "basis": "一是美股三大指数跌逾 1%，芯片及 AI 股领跌（#7）；二是 14日恒生科技涨 2.04%，在美股下跌之前收盘；三是商务部回应美出口管制（#6）。",
+   "effect": "港股科技今天开盘可能承接隔夜美股芯片股的跌势；以下传导是简报的分析，来源未提港股。",
+   "contra": "甲骨文盘后上涨约 4%（#12），AI 云需求数据可能部分抵消。",
+   "signals": "恒生科技开盘方向；南向资金是否延续净买入。"
+  },
+  {
+   "title": "监管托底表态与 A 股成交",
+   "r": "cn",
+   "conf": 35,
+   "basis": "一是证监会提出加力发挥「国家队」稳市作用、加强 IPO 等逆周期调节（#2）；二是 14日成交缩至 1.49 万亿元（#3）；三是央行 15日开展 9000 亿元逆回购（#5）。",
+   "effect": "托底表述可能稳定指数下行预期，但成交缩量说明增量资金有限；以下是简报的分析。",
+   "contra": "会议日期只写「近日」，市场可能已部分消化；11月经济数据偏弱可能压过政策表述。",
+   "signals": "今天成交额是否回到 1.5 万亿元以上；11月社零、工业是否高于共识。"
+  }
+ ],
+ "notes": "A 股、港股为 14日收盘，美股为美东 14日收盘；美债收益率为美东尾盘报价，非财政部收盘。只有单一来源或尚未证实的重要事项：伊朗无人机袭击和触雷数字（#10，伊方说法）、穆萨莱姆讲话（M1）、甘肃地震伤亡（#13，初步通报）。还没有结果的事件：欧盟第 22 轮对俄制裁正式通过；以色列内阁对 10·7 国家调查委员会的表决；G20 领导人宣言；俄乌换俘。英文引语为简报译文，原文在各条「来源与原文」里。"
+}
