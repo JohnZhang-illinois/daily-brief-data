@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-16",
+  "title": "每日晨报 · 12月16日 周三",
+  "lead": "11月规上工业增 4.6%、社零增 0.5%，1—11月固投降 8.9%，均低于预期。",
+  "asOf": "2026-12-16T07:56+08:00",
+  "counts": {
+   "items": 14,
+   "flash": 17,
+   "high": 8,
+   "mid": 22,
+   "low": 1
+  },
+  "files": {
+   "issue": "2026-12-16/issue.json",
+   "page": "2026-12-16/page.html",
+   "full": "2026-12-16/full.md",
+   "glance": "2026-12-16/glance.md",
+   "pdfFull": "2026-12-16/full.pdf",
+   "pdfGlance": "2026-12-16/glance.pdf",
+   "poster": "2026-12-16/glance.png",
+   "script": "2026-12-16/audio.txt",
+   "audio": "2026-12-16/audio.mp3",
+   "audioShort": "2026-12-16/audio-short.mp3",
+   "scriptShort": "2026-12-16/audio-short.txt"
+  },
+  "audioSec": 375,
+  "audioShortSec": 128
+ },
+ {
   "date": "2026-12-15",
   "title": "每日晨报 · 12月15日 周二",
   "lead": "美股三大指数跌逾 1%，标普 500 收 6984 点，跌破 7000 点。",

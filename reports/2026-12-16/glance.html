@@ -1,0 +1,164 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日晨报 一页速览</title><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a morning paper an investor reads on the phone before the open
+   IDEA a financial newspaper's front page: lead paragraph, briefs, a markets box, a diary
+   PICTURE the markets box (price cards) and the 5-line front page, fixed in place every day
+   COLOUR paper ground, ink, claret for structure; red up / green down only on prices; credibility in a blue-slate scale so it never reads as a price move
+   TYPE Noto Serif SC for masthead and headlines, system sans for text, tabular figures in numbers
+   LAYOUT laptop: main column + sticky right rail (markets, today, contents); phone: lead, top 5, markets, today, then the news */
+:root{color-scheme:light dark;
+--bg:light-dark(#ebe5d8,#1b1916);--paper:light-dark(#f7f3ea,#221f1a);--ink:light-dark(#17150f,#e4ddd0);--mut:light-dark(#5f594f,#9d9487);
+--rule:light-dark(#cfc6b4,#3b362e);--acc:light-dark(#232a36,#b7c0cc);--up:light-dark(#9e2a1f,#d98a7c);--dn:light-dark(#2f6238,#86b58d);
+--c1:light-dark(#2b3645,#a9b4c3);--c2:light-dark(#76818f,#6f7986);--c3:light-dark(#bfc5cc,#464d56);--tag:light-dark(#e3dccd,#2c2823);--note:light-dark(#f1e9d2,#3a3020)}
+:root{--line:light-dark(#17150f,#8e867a)}:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1280px;margin:0 auto;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.sample{background:var(--note);font-size:13px;line-height:1.6;padding:8px 0;border-bottom:1px solid var(--rule)}
+.sample .wrap{display:block}
+header{text-align:center;padding-top:22px}
+.mh{font-family:"Noto Serif SC","Songti SC",serif;font-weight:900;font-size:clamp(34px,6vw,52px);line-height:1.1;letter-spacing:.04em;margin:0}
+.en{font-size:13px;color:var(--mut);letter-spacing:.3em;margin-top:2px}
+.dl{border-top:1px solid var(--line);border-bottom:3px double var(--line);margin-top:12px;padding:6px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;font-size:14px;color:var(--mut)}
+.dl b{color:var(--ink);font-weight:600}
+.bar{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px 0 6px}
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:999px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;border:0;background:transparent;color:var(--ink);padding:6px 16px;min-height:36px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:10px}
+@media(min-width:1000px){.grid{grid-template-columns:190px minmax(0,1fr) 300px;grid-template-areas:"side lead rail" "side main rail";column-gap:28px}.grid.folded{grid-template-columns:44px minmax(0,1fr) 300px}.g-lead{grid-area:lead}.g-main{grid-area:main}.g-rail{grid-area:rail;position:sticky;top:12px;align-self:start;max-height:calc(100vh - 24px);overflow:auto}}
+.grid{row-gap:0}.g-rail{margin-top:20px}
+h2{font-family:"Noto Serif SC","Songti SC",serif;font-weight:900;font-size:22px;line-height:1.3;margin:34px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+h2 small{font-family:inherit;font-size:13px;font-weight:400;color:var(--mut)}
+.layer{font-size:12px;color:var(--mut);font-weight:600;margin:40px 0 -24px;letter-spacing:.25em;font-family:"Noto Serif SC",serif}
+.lead{background:var(--paper);border:1px solid var(--rule);border-top:3px double var(--line);padding:16px 18px;margin-top:8px}
+.lead h3{margin:0 0 6px;font-size:14px;color:var(--ink);letter-spacing:.12em;font-family:"Noto Serif SC",serif}
+.lead p{margin:0;font-size:17px;line-height:1.8}
+.an{font-size:12px;color:var(--mut);border:1px dashed var(--mut);border-radius:4px;padding:0 5px;margin-right:4px;white-space:nowrap;vertical-align:1px}
+ol.top{list-style:none;padding:0;margin:14px 0 0;counter-reset:t}
+ol.top li{counter-increment:t;display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:4px 10px;padding:10px 0;border-bottom:1px solid var(--rule);align-items:start}
+ol.top li::before{content:counter(t);font-family:"Noto Serif SC",serif;font-weight:900;font-size:22px;line-height:1.2;color:var(--ink)}
+ol.top .go{font-size:13px;white-space:nowrap;padding-top:3px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px}
+.tg{font-size:12px;line-height:1.5;background:var(--tag);border-radius:4px;padding:1px 7px;white-space:nowrap}
+.tg.a{background:transparent;border:1px dashed var(--mut);color:var(--mut)}
+.cred{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--mut);white-space:nowrap}
+.cred i{display:inline-block;width:64px;height:6px;border-radius:3px;background:var(--rule);position:relative;overflow:hidden}
+.cred i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--p);background:var(--k)}
+.cred b{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.box{background:var(--paper);border:1px solid var(--rule);padding:12px 14px;margin-bottom:16px}
+.box h3{margin:0 0 8px;font-family:"Noto Serif SC",serif;font-size:16px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.box h3 small{font-family:-apple-system,sans-serif;font-weight:400;font-size:12px;color:var(--mut)}
+.mk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(min-width:600px) and (max-width:999px){.mk{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.q{border-top:1px solid var(--rule);padding-top:6px}
+.q .n{font-size:13px;color:var(--mut)}
+.q .v{font-size:19px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.3;white-space:nowrap}
+.q .c{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.up{color:var(--up)}.dn{color:var(--dn)}
+.q .t{font-size:12px;color:var(--mut);line-height:1.4}
+.q .t em{font-style:normal;color:var(--acc)}
+.today{list-style:none;padding:0;margin:0;font-size:14px;line-height:1.6}
+.today li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:8px;padding:6px 0;border-top:1px solid var(--rule)}
+.today .d{font-variant-numeric:tabular-nums;color:var(--mut);white-space:nowrap}
+.toc{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+.it{background:var(--paper);border:1px solid var(--rule);padding:14px 16px;margin-bottom:12px}
+.it h4{margin:0;font-family:"Noto Serif SC","Songti SC",serif;font-weight:600;font-size:18px;line-height:1.5}
+.it h4 .no{color:var(--mut);margin-right:6px;font-variant-numeric:tabular-nums}
+.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;align-items:center;margin:6px 0 8px}
+.it p{margin:6px 0}
+.why{border-left:2px solid var(--line);padding-left:10px}
+.lab{font-size:13px;color:var(--mut);font-weight:600;margin-right:6px}
+details{margin-top:8px;font-size:14px}
+summary{cursor:pointer;color:var(--acc);font-size:14px;list-style:none;min-height:32px;display:flex;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"＋";margin-right:6px}details[open]>summary::before{content:"－"}
+details ul{margin:4px 0;padding-left:18px}
+.fl{list-style:none;padding:0;margin:0}
+.fl li{padding:8px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.fl .id{font-weight:700;color:var(--acc);margin-right:6px;font-variant-numeric:tabular-nums}
+.sub{font-family:"Noto Serif SC",serif;font-size:16px;margin:18px 0 6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.6}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600;border-bottom:1.5px solid var(--line)}
+td.nw{white-space:nowrap;font-variant-numeric:tabular-nums}
+.th{background:var(--paper);border:1px solid var(--rule);border-left:3px solid var(--line);padding:12px 14px;margin-bottom:12px}
+.th h4{margin:0;font-size:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px}
+.th h4 span{font-size:13px;font-weight:400;color:var(--mut)}
+.th p{margin:4px 0;font-size:15px}
+h2.tog{cursor:pointer;user-select:none;margin-bottom:0;border-bottom:1px solid var(--rule);padding:12px 0;align-items:center}
+h2.tog:hover{color:var(--acc)}
+h2.tog .chev{font-family:-apple-system,sans-serif;font-size:18px;color:var(--acc);margin-left:8px;transition:transform .2s;display:inline-block}
+h2.tog[aria-expanded=true]{border-bottom:2px solid var(--line)}
+h2.tog[aria-expanded=true] .chev{transform:rotate(90deg)}
+.secbody{padding-top:12px}
+.hint{font-size:13px;color:var(--mut);margin:30px 0 -18px}
+@media(prefers-reduced-motion:reduce){h2.tog .chev{transition:none}}
+.side{font-size:14px;line-height:1.45}
+.side .hd{display:flex;justify-content:space-between;align-items:center;font-family:"Noto Serif SC",serif;font-weight:900;font-size:15px;padding:6px 0 8px;border-bottom:2px solid var(--line)}
+.side .fold,.side .x{font:inherit;font-size:13px;background:none;border:0;color:var(--acc);cursor:pointer;min-height:32px;padding:0 4px}
+.side ol{list-style:none;margin:6px 0 0;padding:0}
+.side li>a{display:flex;justify-content:space-between;gap:6px;padding:7px 8px;border-left:3px solid transparent;color:var(--ink);text-decoration:none;border-radius:0 4px 4px 0}
+.side li>a small{color:var(--mut);font-size:12px;white-space:nowrap}
+.side li>a:hover{background:var(--tag)}
+.side li.cur>a{border-left-color:var(--line);background:var(--tag);font-weight:600}
+.side li.open>a::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc);align-self:center;flex:none}
+.side .subs a{display:block;padding:3px 8px 3px 20px;font-size:13px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.side .subs a.cur{color:var(--acc)}
+.side .prog{height:3px;background:var(--rule);margin-top:10px;border-radius:2px;overflow:hidden}
+.side .prog i{display:block;height:100%;width:0;background:var(--acc)}
+.mbtn{display:none}
+@media(min-width:1000px){.g-side{grid-area:side;position:sticky;top:12px;align-self:start;max-height:calc(100vh - 24px);overflow:auto;padding-top:20px}
+.folded .side ol,.folded .side .prog,.folded .side .hd b{display:none}.folded .side .hd{border:0;writing-mode:vertical-rl;justify-content:flex-start}.side .x,.side-bg{display:none}}
+@media(max-width:999px){.side{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--paper);border-top:2px solid var(--ink);max-height:72vh;overflow:auto;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(16px + env(safe-area-inset-bottom,0px));transform:translateY(105%);transition:transform .2s;box-shadow:0 -6px 20px rgba(0,0,0,.15)}
+.side.on{transform:none}.side .fold{display:none}
+.side-bg{position:fixed;inset:0;background:rgba(0,0,0,.3);z-index:19}
+.mbtn{display:flex;align-items:center;gap:6px;position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:18;font:inherit;font-size:14px;background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 16px;min-height:44px;max-width:70vw;box-shadow:0 4px 14px rgba(0,0,0,.2);cursor:pointer}
+.mbtn span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+@media(prefers-reduced-motion:reduce){.side{transition:none}}
+.bar{display:flex;justify-content:center;margin:14px 0 6px}
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:999px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;border:0;background:transparent;color:var(--ink);padding:6px 18px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.fhide{display:none!important}
+.fnote{font-size:13px;color:var(--mut);text-align:center;margin:0 0 6px}
+h4.itog{cursor:pointer}
+h4.itog::after{content:" ＋";color:var(--acc);font-size:14px;font-family:-apple-system,sans-serif;font-weight:400;white-space:nowrap}
+h4.itog[aria-expanded=true]::after{content:" －"}
+.it .meta{margin-bottom:0}.it>.why{margin:8px 0 0;font-size:15px}.it .ibody{margin-top:8px}
+.th h4.itog::after{margin-left:auto}
+.side .all{font:inherit;font-size:13px;width:100%;margin-top:8px;min-height:34px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);border-radius:4px;cursor:pointer}
+.folded .side .all{display:none}
+footer{margin:40px 0 30px;padding-top:10px;border-top:1px solid var(--rule);text-align:center;font-size:13px;color:var(--mut)}
+.brief .full{display:none}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:6px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--mut);font-size:12px}.stack td>span{display:block}ol.top li{grid-template-columns:24px minmax(0,1fr)}ol.top .go{grid-column:2}}
+.chk{color:var(--acc)}
+.priv{border:2px dashed var(--acc);background:var(--paper);padding:12px 16px;margin-top:28px}
+.priv h2{margin-top:0}
+@media print{
+.side,.side-bg,.mbtn,.bar,.hint,.fnote{display:none!important}
+.grid{display:block!important}.g-rail{position:static!important;max-height:none!important}
+.ibody[hidden],.secbody[hidden]{display:block!important}
+h4.itog::after,h2.tog .chev,summary::before{display:none}
+body{background:#fff;font-size:12pt}.it,.th,.box{break-inside:avoid}
+}
+.fsrc{font-size:13px;color:var(--mut)}
+
+.pod{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px auto 0;max-width:560px;padding:8px 12px;background:var(--paper);border:1px solid var(--rule);border-radius:999px}
+.pod .pl{font-family:"Noto Serif SC",serif;font-weight:600;font-size:14px;white-space:nowrap}.pod audio{flex:1;min-width:0;height:36px}.pod .pt{font-size:12px;color:var(--mut);white-space:nowrap}
+@media print{.pod{display:none}}
+
+.gl{max-width:760px;margin:0 auto;padding:0 16px 24px}.gl h2{font-size:17px;margin:18px 0 6px;padding-bottom:4px}
+.gl ul{list-style:none;padding:0;margin:0}.gl li{padding:6px 0;border-bottom:1px solid var(--rule);font-size:14px;line-height:1.6}
+.gl .w{color:var(--mut);font-size:13px}.gl ol{margin:8px 0 0;padding-left:22px;font-size:15px}.gl .mk{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gl .lead p{font-size:15px}@media(max-width:600px){.gl .mk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@page{size:A4;margin:7mm}@media print{body{background:#fff;font-size:8.5pt;line-height:1.4}.gl{max-width:none;padding:0}.gl .mh{font-size:24px!important}.gl .dl{margin-top:4px;padding:2px 0}.gl .lead{padding:8px 10px}.gl .lead p,.gl ol{font-size:9pt;line-height:1.45}.gl .box{padding:6px 10px;margin:8px 0 4px!important}.gl .mk{grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}.gl .q .v{font-size:11pt}.gl .q .c,.gl .q .n,.gl .q .t{font-size:8pt}.gl .cols{columns:2;column-gap:16px}.gl h2{font-size:11pt;margin:6px 0 2px;break-after:avoid}.gl li{font-size:7.8pt;padding:1px 0;line-height:1.3;break-inside:avoid}.gl .w{font-size:7.2pt}.gl .cred i{width:36px}.gl footer{margin:4px 0 0;padding-top:2px;font-size:7pt}.gl header{padding-top:0}.gl .en{margin-top:0}}</style></head><body><div class="gl">
+<header><h1 class="mh" style="font-size:34px">每日晨报</h1><div class="en">DAILY MORNING BRIEF · 一页速览</div>
+<div class="dl"><b>12月16日 星期三</b><span>数据截至 07:56</span><span>要闻 14 条 · 快讯 17 条</span></div></header>
+<div class="lead"><h3>今天开盘看什么</h3><p><span class="an">分析</span>美股 15日全线收跌、道指连跌五日（#5），英伟达续跌而甲骨文大涨（#14），港股科技开盘可能承压；美国 PPI 低于预期，10 年期美债收益率回落（#6）。国内 11月工业、社零、固投均低于预期（#1），15日成交缩至 1.36 万亿元（#3），但南向资金净流入 102.77 亿元（F1）。中美元首已在迈阿密会晤，成果尚未公布（I1）。</p><ol><li>11月规上工业增 4.6%、社零增 0.5%，1—11月固投降 8.9%，均低于预期。</li><li>美股全线收跌，道指跌 1.62% 连跌五日，标普 500 收 6893 点。</li><li>G20 迈阿密峰会通过《多拉尔宣言》，巴西未签，宣言未提俄乌和关税。</li><li>美国 11月 PPI 同比 5.7%，低于预期 5.9%。</li><li>A 股成交缩至 1.36 万亿元，半导体、机器人概念活跃。</li></ol></div>
+<div class="box" style="margin-top:12px"><h3>行情 <small>A 股、港股为 15日收盘 · 美股为美东 15日收盘</small></h3><div class="mk"><div class="q" data-r="cn"><div class="n">上证指数</div><div class="v">—</div><div class="c dn">-0.14%</div><div class="t"><em>15日收盘</em> · <em>来源只给涨跌幅</em></div></div><div class="q" data-r="cn"><div class="n">深证成指</div><div class="v">—</div><div class="c up">+0.21%</div><div class="t"><em>15日收盘</em> · <em>来源只给涨跌幅</em></div></div><div class="q" data-r="cn"><div class="n">创业板指</div><div class="v">—</div><div class="c up">+0.28%</div><div class="t"><em>15日收盘</em> · <em>来源只给涨跌幅</em></div></div><div class="q" data-r="cn"><div class="n">科创 50</div><div class="v">—</div><div class="c up">+0.8%</div><div class="t"><em>15日收盘</em> · <em>来源只给涨跌幅</em></div></div><div class="q" data-r="cn"><div class="n">两市成交额</div><div class="v">13605</div><div class="c dn">缩量 1385 亿元</div><div class="t"><em>15日收盘</em></div></div><div class="q" data-r="cn"><div class="n">恒生指数</div><div class="v">22126</div><div class="c dn">-0.92%</div><div class="t"><em>15日收市</em> · <em>跌 206 点；涨跌幅为计算值</em></div></div><div class="q" data-r="cn"><div class="n">恒生科技</div><div class="v">3596</div><div class="c dn">-0.99%</div><div class="t"><em>15日收市</em> · <em>跌 36 点；涨跌幅为计算值</em></div></div><div class="q" data-r="cn"><div class="n">南向资金</div><div class="v">102.77</div><div class="c up">净流入</div><div class="t"><em>15日</em> · <em>净流入；来源称为上月 20日以来最大单日流入</em></div></div><div class="q" data-r="cn"><div class="n">人民币中间价</div><div class="v">6.7066</div><div class="c dn">&nbsp;</div><div class="t"><em>15日</em> · <em>较前一交易日调降 9 个基点（人民币略走弱）</em></div></div><div class="q" data-r="gl"><div class="n">标普 500</div><div class="v">6893</div><div class="c dn">-1.3%</div><div class="t"><em>15日收盘 · 美东</em> · <em>investingLive 同为 -1.3%</em></div></div><div class="q" data-r="gl"><div class="n">纳斯达克综合</div><div class="v">23106</div><div class="c dn">-0.87%</div><div class="t"><em>15日收盘 · 美东</em> · <em>investingLive 为 -0.9%</em></div></div><div class="q" data-r="gl"><div class="n">道琼斯</div><div class="v">47713</div><div class="c dn">-1.62%</div><div class="t"><em>15日收盘 · 美东</em> · <em>连跌第五日</em></div></div><div class="q" data-r="gl"><div class="n">罗素 2000</div><div class="v">—</div><div class="c dn">-1.2%</div><div class="t"><em>15日收盘 · 美东</em> · <em>来源未给点位</em></div></div><div class="q" data-r="gl"><div class="n">美债 2 年</div><div class="v">4.681</div><div class="c dn">约 -5.5 个基点</div><div class="t"><em>16日 06:28</em> · <em>报价，非财政部收盘</em></div></div><div class="q" data-r="gl"><div class="n">美债 10 年</div><div class="v">4.837</div><div class="c dn">约 -2.18 个基点</div><div class="t"><em>16日 06:28</em> · <em>报价，非财政部收盘；10 年减 2 年约 15.6 个基点（计算值）</em></div></div><div class="q" data-r="gl"><div class="n">美元指数</div><div class="v">105.73</div><div class="c dn">-0.17%</div><div class="t"><em>16日 06:28</em> · <em>约数</em></div></div><div class="q" data-r="gl"><div class="n">美元兑日元</div><div class="v">约 162</div><div class="c up">一度升穿 162，此前约 161.775</div><div class="t"><em>16日 06:28</em></div></div><div class="q" data-r="gl"><div class="n">欧元兑美元</div><div class="v">1.077</div><div class="c ">曾跌至 1.072 后回升</div><div class="t"><em>16日 06:28</em> · <em>约数</em></div></div><div class="q" data-r="gl"><div class="n">WTI 原油（1 月合约）</div><div class="v">76.08</div><div class="c dn">-1.86%</div><div class="t"><em>15日结算</em> · <em>来源称逾四个月低位</em></div></div><div class="q" data-r="gl"><div class="n">布伦特原油（2 月合约）</div><div class="v">83.17</div><div class="c dn">-1.9%</div><div class="t"><em>15日结算</em></div></div><div class="q" data-r="gl"><div class="n">纽约期金（2 月合约）</div><div class="v">3738.1</div><div class="c up">+1.3%</div><div class="t"><em>15日收盘</em> · <em>现货金较早时报 3703.4 美元</em></div></div></div></div>
+<div class="cols"><h2>中国市场与政策</h2><ul><li><b>#1 11月规上工业增 4.6%，社零增 0.5%</b> <span class="cred" style="--p:90%;--k:var(--c1)"><i></i><b>90%</b></span><br><span class="w">三项增速都低于上期所引 investingLive 一致预期（工业 4.9%、社零 0.7%、固投累计 -8.3%），星岛称「三头马车」数据均差过预期；统计局称商品零售回落主要受汽车等商品拉动减弱影响。</span></li><li><b>#2 11月一线城市新房、二手房价格同比转涨</b> <span class="cred" style="--p:75%;--k:var(--c2)"><i></i><b>75%</b></span><br><span class="w">统计局称一线城市房价「同比由降转涨」；二、三线城市新房同比降幅各收窄 0.2 个百分点，但房地产开发投资仍降 22.1%（#1）。</span></li><li><b>#3 A 股成交缩至 1.36 万亿元，半导体领涨</b> <span class="cred" style="--p:75%;--k:var(--c2)"><i></i><b>75%</b></span><br><span class="w"><span class="an">分析</span>成交连续第二天缩量（14日 1.49 万亿元），低于上期关注的 1.7 万亿元；半导体和机器人概念活跃，与 #1 的弱数据同日出现。</span></li><li><b>#4 11月银行结售汇顺差 532 亿美元</b> <span class="cred" style="--p:75%;--k:var(--c2)"><i></i><b>75%</b></span><br><span class="w"><span class="an">分析</span>外汇局称外资净买入境内债券和股票「有所回升」（未给金额）；结售汇保持顺差，与中间价小幅调降（行情）同时出现。</span></li><li class="f"><span class="id">F1</span>15日恒指收 22126 点，跌 206 点；南向资金净流入 102.77 亿元，星岛称为上月 20日以来最大单日流入。星岛称美联储官员「放鹰」、美股隔晚走弱和内地数据差过预期拖累港股。 <span class="cred" style="--p:75%;--k:var(--c2)"><i></i><b>75%</b></span></li></ul><h2>海外宏观与市场</h2><ul><li><b>#5 美股全线收跌，道指跌 1.62% 连跌五日</b> <span class="cred" style="--p:90%;--k:var(--c1)"><i></i><b>90%</b></span><br><span class="w">据香港电台，英伟达续受压、油价下跌拖累能源股；investingLive 称美股高开后收于全日低位，标普 500 成分股 81% 下跌。</span></li><li><b>#6 美国 11月 PPI 同比 5.7%，低于预期 5.9%</b> <span class="cred" style="--p:70%;--k:var(--c2)"><i></i><b>70%</b></span><br><span class="w"><span class="an">分析</span>同比增速低于预期、环比延续下降，但核心环比高于预期；当天 10 年期美债收益率回落约 2 个基点（行情）。</span></li><li><b>#7 10月外国持有美债升至 9.326 万亿美元</b> <span class="cred" style="--p:70%;--k:var(--c2)"><i></i><b>70%</b></span><br><span class="w">香港电台称中国持有量处于逾 18 年低位；外国总持有量在利率上行期间仍增加。</span></li><li class="f"><span class="id">M1</span>英国 11月失业率由 4.6% 升至 4.7%，就业增长不及预期；investingLive 称数据没有改变英国央行的利率前景，市场仍定价至 2027 年底约 62 个基点的加息。 <span class="cred" style="--p:70%;--k:var(--c2)"><i></i><b>70%</b></span></li><li class="f"><span class="id">M2</span>德国 12月 ZEW 经济景气指数降至 24.0，预期 31.0、前值 35.6；欧元区 ZEW 景气 21.6，降 4.9 点。 <span class="cred" style="--p:70%;--k:var(--c2)"><i></i><b>70%</b></span></li><li class="f"><span class="id">M3</span>布伦特 2月合约结算 83.17 美元，跌 1.9%；WTI 1 月合约 76.08 美元，跌 1.86%，收于逾四个月低位。香港电台称市场忧虑全球增长放缓、能源需求转弱，暂时抵销中东紧张局势影响。 <span class="cred" style="--p:70%;--k:var(--c2)"><i></i><b>70%</b></span></li><li class="f"><span class="id">M4</span>纽约期金 2月合约收涨 1.3%，报每盎司 3738.1 美元；香港电台称美元及美债收益率回落支撑金价。美元指数约 105.73，跌 0.17%；美元兑日元一度升穿 162。 <span class="cred" style="--p:70%;--k:var(--c2)"><i></i><b>70%</b></span></li><li class="f"><span class="id">M5</span>券商观点：据 investingLive 转述，美银 12月全球基金经理调查显示，做多美元自 2023年1月以来首次成为最拥挤交易；59% 预期软着陆，现金比例降至 3.5%。 <span class="cred" style="--p:55%;--k:var(--c2)"><i></i><b>55%</b></span></li><li class="f"><span class="id">M6</span>日本 11月贸易逆差 1.2166 万亿日元，预期 6021 亿日元；出口同比 +11.5%（预期 15.1%），进口 +27.5%。 <span class="cred" style="--p:65%;--k:var(--c2)"><i></i><b>65%</b></span></li></ul><h2>地缘与冲突</h2><ul><li><b>#8 G20 迈阿密峰会通过《多拉尔宣言》，巴西未签</b> <span class="cred" style="--p:90%;--k:var(--c1)"><i></i><b>90%</b></span><br><span class="w">据半岛电视台，宣言未提气候变化、俄乌战争和关税，巴西拒签、南非未获邀；俄外长拉夫罗夫称美国反对欧洲在宣言中提及俄乌战争。</span></li><li><b>#9 习近平在 G20 提议成立世界人工智能合作组织</b> <span class="cred" style="--p:90%;--k:var(--c1)"><i></i><b>90%</b></span><br><span class="w"><span class="an">分析</span>中方在美方主办的峰会上提出 AI 多边机制倡议，而特朗普同日称美国拒绝任何「全球主义」AI 监管（I2），双方在 AI 治理上路径不同。</span></li><li><b>#10 俄乌在白俄边境换俘，首日双方各 500 人</b> <span class="cred" style="--p:85%;--k:var(--c1)"><i></i><b>85%</b></span><br><span class="w">半岛电视台称这是战争以来最大规模换俘；特朗普称计划总数 3404 人。同日俄方宣布圣诞和新年期间三次 48 小时停火，泽连斯基表示支持，是否生效未确认。</span></li><li><b>#11 卡塔尔 LNG 船在霍尔木兹被不明物体击中</b> <span class="cred" style="--p:75%;--k:var(--c2)"><i></i><b>75%</b> · 伊方说法（触雷数）</span><br><span class="w"><span class="an">分析</span>伊朗武装部队称过去一天有 8 艘油轮在霍尔木兹触雷，并否认美方的航道安全说法；同日油价仍跌至逾四个月低位（M3）。</span></li><li class="f"><span class="id">I1</span>据央视新闻，当地时间 15日习近平在迈阿密同特朗普举行会晤；快讯未披露内容和成果。SCMP 称这是两人今年第四次会晤，地点为多拉尔度假村。 <span class="cred" style="--p:75%;--k:var(--c2)"><i></i><b>75%</b></span></li><li class="f"><span class="id">I2</span>据半岛电视台，特朗普在 G20 称美国「完全拒绝任何构建全球主义体制来限制或过度监管」人工智能的企图，同时称将就护栏进行对话。 <span class="cred" style="--p:70%;--k:var(--c2)"><i></i><b>70%</b></span></li><li class="f"><span class="id">I3</span>以色列时报：以内阁已投票设立 10·7 国家调查委员会，最高法院院长阿米特将选定 5 名成员；内塔尼亚胡反对。同日议会以 59 比 40 废除削弱总检察长的法律。 <span class="cred" style="--p:70%;--k:var(--c2)"><i></i><b>70%</b></span></li><li class="f"><span class="id">I4</span>新华社：习近平 15日下午在迈阿密会见巴西总统卢拉，提议深化人工智能、关键矿产、卫星通信、金融等合作。 <span class="cred" style="--p:80%;--k:var(--c1)"><i></i><b>80%</b></span></li><li class="f"><span class="id">D1</span>据《基辅独立报》，基辅时间 15日 21:19 起乌空军预警弹道导弹来袭，市长克里琴科确认基辅遭弹道导弹袭击；伤亡未公布。 <span class="cred" style="--p:65%;--k:var(--c2)"><i></i><b>65%</b></span></li><li class="f"><span class="id">D2</span>据以色列时报直播转引，沙特领导的联军称 15日击落一枚瞄准利雅得的胡塞弹道导弹。 <span class="cred" style="--p:45%;--k:var(--c3)"><i></i><b>45%</b></span></li></ul><h2>科技</h2><ul><li><b>#12 OpenAI 向国会和白宫推介设立联邦 AI 机构</b> <span class="cred" style="--p:65%;--k:var(--c2)"><i></i><b>65%</b> · 据报</span><br><span class="w"><span class="an">分析</span>与特朗普同日在 G20 拒绝「全球主义」AI 监管（I2）的表态方向不同，美国 AI 监管框架仍有分歧。</span></li><li class="f"><span class="id">T1</span>赛力斯物理 AI 品牌 AIROB 确认首款消费级四足机器人将于 17日亮相，未公布名称、价格和参数。 <span class="cred" style="--p:70%;--k:var(--c2)"><i></i><b>70%</b></span></li><li class="f"><span class="id">T2</span>快手可灵上线新一代视频模型 Kling 4.5 Preview，可直出 45 秒视频；量子位称达到业界最优，但未给评测基准。 <span class="cred" style="--p:55%;--k:var(--c2)"><i></i><b>55%</b></span></li><li class="f"><span class="id">T3</span>国际热核聚变实验堆（ITER）称九个真空室扇区全部完成，最后一个 10月运抵现场；磁体冷测试设施 2026 年测试了两个环向场线圈。 <span class="cred" style="--p:70%;--k:var(--c2)"><i></i><b>70%</b></span></li><li class="f"><span class="id">T4</span>细胞疗法公司 Capricor 的肌营养不良疗法第二次被 FDA 拒批后，首席执行官 Linda Marbán 辞职，公司裁员约 45%。 <span class="cred" style="--p:75%;--k:var(--c2)"><i></i><b>75%</b></span></li></ul><h2>重要公司动态</h2><ul><li><b>#13 阿斯利康拟以约 101 亿美元收购 Rhythm</b> <span class="cred" style="--p:90%;--k:var(--c1)"><i></i><b>90%</b></span><br><span class="w">据 Fierce Pharma，交易旨在获得罕见肥胖症产品线，预付对价较首次收购传闻前收盘价溢价 48%。</span></li><li><b>#14 甲骨文财报后涨约 10%，英伟达跌约 3.5%</b> <span class="cred" style="--p:85%;--k:var(--c1)"><i></i><b>85%</b></span><br><span class="w">据 investingLive，甲骨文财报缓解了市场对数据中心资本开支的不少担忧；英伟达下跌原因两家来源均未详述。</span></li></ul><h2>36 小时内</h2><ul><li><b>16日（三）上午</b> 中美元首迈阿密会晤的官方通报（I1）<br><span class="w">AI 护栏、贸易休战是否延期；白宫此前称不预期宣布成果</span></li><li><b>16日（三）15:00</b> 英国 11月 CPI<br><span class="w">预期 3.7%，前值 3.6%（investingLive）</span></li><li><b>16日（三）21:30</b> 美国 11月零售销售<br><span class="w">预期环比 0.0%，前值 +0.2%；除汽车预期 -0.1%，前值 +0.6%（investingLive）</span></li><li><b>16日（三）晚</b> 美国 12月标普全球 PMI 初值<br><span class="w">预期与前值未取到</span></li><li><b>17日（四）</b> 赛力斯首款消费级四足机器人发布（T1）<br><span class="w">名称、价格、量产时间</span></li><li><b>17日（四）20:00</b> 英国央行利率决议<br><span class="w">预期加息至 4.25%（前值 4.00%）（investingLive）</span></li><li><b>17日（四）21:15</b> 欧洲央行利率决议（21:45 记者会）<br><span class="w">主要再融资利率预期由 2.65% 升至 2.90%（investingLive）</span></li></ul></div>
+<footer>完整版含正文、数据与全部来源。由 AI 汇编，不构成投资建议。</footer></div></body></html>
