@@ -1,0 +1,1329 @@
+{
+ "schema": 1,
+ "date": "2026-12-19",
+ "title": "每日晨报 · 12月19日 周六",
+ "asOf": "2026-12-19T08:04+08:00",
+ "from": "2026-12-18T07:56+08:00",
+ "lead": {
+  "open": "美股周五连涨第三日，纳指涨 1.92%、全周约涨 5.5%（#4），但美光常规交易收跌逾 6%，存储方向仍有分歧。日本央行加息至 1.5%（#5），威廉姆斯称政策需更具限制性（M1），主要央行偏紧的格局未变。A 股周五成交仍在约 1.36 万亿元（#1），证监会座谈会提到完善稳市机制（#3）。周末看李在明与特朗普会晤，下周一 Anthropic 纳入纳指 100（#11）。",
+  "an": true,
+  "top": [
+   {
+    "ref": 4,
+    "r": "gl",
+    "text": "美股连涨三日，纳指涨 1.92%、标普 500 涨 1.44%；美光收跌逾 6%。",
+    "tags": [
+     "美股"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 5,
+    "r": "gl",
+    "text": "日本央行 7 比 2 加息 25 个基点至 1.5%，21日生效。",
+    "tags": [
+     "日本央行"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 1,
+    "r": "cn",
+    "text": "沪指涨 0.10% 收 3619.74 点，创业板指跌 1.19%，成交约 1.36 万亿元。",
+    "tags": [
+     "A 股"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 6,
+    "r": "cn",
+    "text": "外交部：中美关税休战延期主管部门已表态，对美芯片规则立场一贯。",
+    "tags": [
+     "中美关系"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 3,
+    "r": "cn",
+    "text": "吴清主持座谈会，与会者建议完善资本市场稳市机制、防范输入性风险。",
+    "tags": [
+     "证监会"
+    ],
+    "tagsA": []
+   }
+  ]
+ },
+ "markets": {
+  "note": "A 股、港股为 18日收盘；美股为美东 18日收盘",
+  "rows": [
+   {
+    "id": "sse",
+    "name": "上证指数",
+    "r": "cn",
+    "unit": "点",
+    "last": 3619.74,
+    "chgPct": 0.1,
+    "dir": 1,
+    "time": "2026-12-18T15:00+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经、国际金融报",
+     "url": "https://www.21jingji.com/article/20261218/herald/8b785b13edfba93dbd7986a3e2cfb35b.html"
+    }
+   },
+   {
+    "id": "szse",
+    "name": "深证成指",
+    "r": "cn",
+    "unit": "点",
+    "last": 10722.55,
+    "chgPct": -0.84,
+    "dir": -1,
+    "time": "2026-12-18T15:00+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经、国际金融报",
+     "url": "https://www.21jingji.com/article/20261218/herald/8b785b13edfba93dbd7986a3e2cfb35b.html"
+    }
+   },
+   {
+    "id": "chinext",
+    "name": "创业板指",
+    "r": "cn",
+    "unit": "点",
+    "last": 2338.39,
+    "chgPct": -1.19,
+    "dir": -1,
+    "time": "2026-12-18T15:00+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经、国际金融报",
+     "url": "https://www.21jingji.com/article/20261218/herald/8b785b13edfba93dbd7986a3e2cfb35b.html"
+    }
+   },
+   {
+    "id": "star50",
+    "name": "科创 50",
+    "r": "cn",
+    "unit": "点",
+    "last": 1343.9,
+    "chgPct": 0.28,
+    "dir": 1,
+    "time": "2026-12-18T15:00+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://www.21jingji.com/article/20261218/herald/8b785b13edfba93dbd7986a3e2cfb35b.html"
+    }
+   },
+   {
+    "id": "turnover",
+    "name": "两市成交额",
+    "r": "cn",
+    "unit": "",
+    "lastText": "约 1.36 万亿元",
+    "chgText": "减少 40.26 亿元",
+    "dir": -1,
+    "time": "2026-12-18T15:00+08:00",
+    "timeText": "18日",
+    "stale": false,
+    "source": {
+     "name": "国际金融报、中新网",
+     "url": "https://www.stcn.com/article/detail/4387900.html"
+    },
+    "note": "21 财经写 1.35 万亿元"
+   },
+   {
+    "id": "hsi",
+    "name": "恒生指数",
+    "r": "cn",
+    "unit": "点",
+    "last": 22006.64,
+    "chgPct": 0.61,
+    "dir": 1,
+    "time": "2026-12-18T16:10+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "中证网、香港电台",
+     "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/18/detail_2026121810060331.html"
+    }
+   },
+   {
+    "id": "hstech",
+    "name": "恒生科技",
+    "r": "cn",
+    "unit": "点",
+    "last": 3552.74,
+    "chgPct": -0.03,
+    "dir": -1,
+    "time": "2026-12-18T16:10+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "中证网、香港电台",
+     "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/18/detail_2026121810060331.html"
+    }
+   },
+   {
+    "id": "hscei",
+    "name": "国企指数",
+    "r": "cn",
+    "unit": "点",
+    "last": 7514.94,
+    "chgPct": 0.56,
+    "dir": 1,
+    "time": "2026-12-18T16:10+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "中证网",
+     "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/18/detail_2026121810060331.html"
+    }
+   },
+   {
+    "id": "cnyfix",
+    "name": "人民币中间价",
+    "r": "cn",
+    "unit": "",
+    "last": 6.706,
+    "chgText": "调升 27 个基点",
+    "dir": 1,
+    "time": "2026-12-18T09:15+08:00",
+    "timeText": "18日",
+    "stale": false,
+    "source": {
+     "name": "新华网",
+     "url": "http://www.xinhuanet.com/20261218/9a971d18bf1a463ba22727f03f5428d5/c.html"
+    }
+   },
+   {
+    "id": "dr007",
+    "name": "DR007",
+    "r": "cn",
+    "unit": "%",
+    "last": 1.3294,
+    "chgText": "+3.8bp",
+    "dir": 1,
+    "time": "2026-12-18T17:00+08:00",
+    "timeText": "18日",
+    "stale": false,
+    "source": {
+     "name": "新华财经",
+     "url": "https://www.cnfin.com/yw-lb/detail/20261218/4511257_1.html"
+    }
+   },
+   {
+    "id": "spx",
+    "name": "标普 500",
+    "r": "gl",
+    "unit": "点",
+    "last": 7300.19,
+    "chgPct": 1.44,
+    "dir": 1,
+    "time": "2026-12-19T05:00+08:00",
+    "timeText": "美东 18日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive、香港电台",
+     "url": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/"
+    },
+    "note": "香港电台写 7301 点、涨 1.46%"
+   },
+   {
+    "id": "ixic",
+    "name": "纳斯达克综合",
+    "r": "gl",
+    "unit": "点",
+    "last": 24888.18,
+    "chgPct": 1.92,
+    "dir": 1,
+    "time": "2026-12-19T05:00+08:00",
+    "timeText": "美东 18日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive、香港电台",
+     "url": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/"
+    }
+   },
+   {
+    "id": "dji",
+    "name": "道琼斯",
+    "r": "gl",
+    "unit": "点",
+    "last": 49575.19,
+    "chgPct": 1.23,
+    "dir": 1,
+    "time": "2026-12-19T05:00+08:00",
+    "timeText": "美东 18日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive、香港电台",
+     "url": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/"
+    }
+   },
+   {
+    "id": "ndx",
+    "name": "纳斯达克 100",
+    "r": "gl",
+    "unit": "点",
+    "last": 27826.76,
+    "chgPct": 1.53,
+    "dir": 1,
+    "time": "2026-12-19T05:00+08:00",
+    "timeText": "美东 18日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/"
+    }
+   },
+   {
+    "id": "rut",
+    "name": "罗素 2000",
+    "r": "gl",
+    "unit": "点",
+    "last": 2687.77,
+    "chgPct": 0.75,
+    "dir": 1,
+    "time": "2026-12-19T05:00+08:00",
+    "timeText": "美东 18日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/"
+    }
+   },
+   {
+    "id": "ust10",
+    "name": "美债 10 年",
+    "r": "gl",
+    "unit": "%",
+    "last": 4.98,
+    "chgText": "+1bp",
+    "dir": 1,
+    "time": "2026-12-19T06:03+08:00",
+    "timeText": "美东 18日尾盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/"
+    }
+   },
+   {
+    "id": "eurusd",
+    "name": "欧元兑美元",
+    "r": "gl",
+    "unit": "",
+    "last": 1.0666,
+    "chgText": "连跌第八周",
+    "dir": -1,
+    "time": "2026-12-19T06:03+08:00",
+    "timeText": "18日周收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/"
+    }
+   },
+   {
+    "id": "wti",
+    "name": "WTI 原油",
+    "r": "gl",
+    "unit": "美元",
+    "last": 81.6,
+    "chgText": "+0.09 美元",
+    "dir": 1,
+    "time": "2026-12-19T06:03+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/"
+    },
+    "note": "合约月份未注明"
+   },
+   {
+    "id": "gold",
+    "name": "现货黄金",
+    "r": "gl",
+    "unit": "美元/盎司",
+    "last": 3653.1,
+    "chgPct": -1.12,
+    "dir": -1,
+    "time": "2026-12-19T05:35+08:00",
+    "timeText": "美东 18日 16:35",
+    "stale": false,
+    "source": {
+     "name": "Kitco",
+     "url": "https://www.kitco.com/"
+    },
+    "note": "investingLive 写跌 37 美元至 3657 美元"
+   }
+  ]
+ },
+ "today": [
+  {
+   "when": "全天",
+   "r": "cn",
+   "text": "A 股、港股周末休市"
+  },
+  {
+   "when": "上午",
+   "r": "gl",
+   "text": "李在明与特朗普在佛罗里达会晤（佛州时间 18日晚）"
+  },
+  {
+   "when": "全天",
+   "r": "cn",
+   "text": "王毅在上海出席世界人工智能合作组织理事会全体会议（#6）"
+  }
+ ],
+ "sections": [
+  {
+   "id": "cn",
+   "title": "中国市场与政策",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 1,
+     "r": "cn",
+     "title": "沪指涨 0.10%，创业板指跌 1.19%，成交约 1.36 万亿元",
+     "grade": "high",
+     "basis": "两源一致",
+     "credReason": "21 财经、中新网、国际金融报三家指数涨跌幅一致；成交额 21 财经写 1.35 万亿元，另两家写约 1.36 万亿元。",
+     "tags": [
+      "A 股"
+     ],
+     "tagsA": [
+      "机器人"
+     ],
+     "body": "18日收盘：上证指数涨 0.10% 报 3619.74 点，深证成指跌 0.84% 报 10722.55 点，创业板指跌 1.19% 报 2338.39 点，科创 50 涨 0.28% 报 1343.90 点。两市成交约 1.36 万亿元，国际金融报称较前一交易日减少 40.26 亿元。铁路公路、旅游、酒店餐饮、白酒、航运港口上涨，海南自贸港概念走强；自动化设备、通信设备、汽车零部件、房地产、贵金属下跌，物理 AI、光芯片、CPO、具身智能跌幅居前。",
+     "why": {
+      "an": false,
+      "text": "国际金融报援引私募人士称这是「存量博弈下的高开兑现」，并提到年末机构结算、增量资金观望；成交已连续两日在 1.36 万亿元附近，未回到 1.5 万亿元。"
+     },
+     "sources": [
+      {
+       "name": "21 世纪经济报道",
+       "kind": "独立媒体",
+       "time": "12月18日 15:13",
+       "url": "https://www.21jingji.com/article/20261218/herald/8b785b13edfba93dbd7986a3e2cfb35b.html"
+      },
+      {
+       "name": "中新网",
+       "kind": "独立媒体",
+       "time": "12月18日 15:06",
+       "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750997.shtml"
+      },
+      {
+       "name": "证券时报网（转国际金融报）",
+       "kind": "独立媒体",
+       "time": "12月18日 21:56",
+       "url": "https://www.stcn.com/article/detail/4387900.html"
+      }
+     ],
+     "diff": "成交额：21 财经 1.35 万亿元，中新网、国际金融报约 1.36 万亿元。三家都未给出沪深 300 点位。",
+     "cred": 85
+    },
+    {
+     "type": "item",
+     "n": 2,
+     "r": "cn",
+     "title": "国常会研究预算管理制度改革",
+     "grade": "mid",
+     "basis": "原文转述",
+     "credReason": "新华社通稿经新华财经转发，正文已读；中国政府网原文未打开。",
+     "tags": [
+      "财政"
+     ],
+     "tagsA": [],
+     "body": "国务院总理李强 18日主持国务院常务会议，听取公立医院改革工作进展汇报，研究预算管理制度改革，提出深化零基预算改革、兜牢基层「三保」底线、健全政府债务管理；会议还部署应对大范围雨雪冰冻天气和地震灾区抗震救灾。",
+     "why": {
+      "an": true,
+      "text": "预算和政府债务管理是财政扩张空间的约束条件，后续看细则是否涉及地方债务限额和财政投放节奏。"
+     },
+     "sources": [
+      {
+       "name": "新华社（新华财经转发）",
+       "kind": "官方",
+       "time": "12月18日 20:10",
+       "url": "https://www.cnfin.com/yw-lb/detail/20261218/4511262_1.html"
+      }
+     ],
+     "cred": 65
+    },
+    {
+     "type": "item",
+     "n": 3,
+     "r": "cn",
+     "title": "吴清主持座谈会，与会者建议完善资本市场稳市机制",
+     "grade": "mid",
+     "basis": "原文转述",
+     "credReason": "新华财经转述证监会网站；证监会原文未打开。",
+     "tags": [
+      "A 股",
+      "证监会"
+     ],
+     "tagsA": [],
+     "body": "据证监会网站，证监会主席吴清 17日在北京主持座谈会，听取上市公司负责人和证券基金机构专家意见。与会者建议「持续完善资本市场稳市机制，加强输入性风险防范应对」，健全长周期考核、促进长钱长投，鼓励分红回购增持，深化再融资和并购重组改革。吴清称要「坚持稳中求进、以进促稳」。",
+     "why": {
+      "an": true,
+      "text": "「输入性风险防范」与本周海外加息周期同时出现；稳市机制和长钱入市是 A 股成交缩量阶段的政策看点。"
+     },
+     "sources": [
+      {
+       "name": "新华财经",
+       "kind": "独立媒体",
+       "time": "12月18日 19:13",
+       "url": "https://www.cnfin.com/yw-lb/detail/20261218/4511241_1.html"
+      }
+     ],
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F1",
+     "r": "cn",
+     "grade": "high",
+     "basis": "两源一致",
+     "text": "18日恒指涨 0.61% 收 22006.64 点，国企指数涨 0.56% 收 7514.94 点，恒生科技指数跌 0.03% 收 3552.74 点；主板成交 2134.57 亿港元。洛阳钼业升近 3%，龙湖跌逾 2%。",
+     "reason": "中证网、香港电台、21 财经点位一致。",
+     "source": {
+      "name": "中证网",
+      "kind": "独立媒体",
+      "time": "12月18日 19:38",
+      "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/18/detail_2026121810060331.html"
+     },
+     "cred": 85
+    },
+    {
+     "type": "flash",
+     "id": "F2",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "单一来源",
+     "text": "人民银行 18日开展 2465 亿元隔夜逆回购，利率 1.25%；当日到期 2625 亿元，净回笼 160 亿元。DR007 报 1.3294%，上行 3.8 个基点。",
+     "reason": "仅新华财经货币市场日报一家；到期量与 17日操作量一致。",
+     "source": {
+      "name": "新华财经",
+      "kind": "独立媒体",
+      "time": "12月18日 19:50",
+      "url": "https://www.cnfin.com/yw-lb/detail/20261218/4511257_1.html"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F3",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "原文转述",
+     "text": "18日人民币对美元中间价报 6.7060，调升 27 个基点。",
+     "reason": "新华网中英文两稿一致，均转述外汇交易中心。",
+     "source": {
+      "name": "新华网",
+      "kind": "官方",
+      "time": "12月18日 10:07",
+      "url": "http://www.xinhuanet.com/20261218/9a971d18bf1a463ba22727f03f5428d5/c.html"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F4",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "原文转述",
+     "text": "财政部：1—11月全国一般公共预算收入 209592 亿元，同比增 4.5%；证券交易印花税 2675 亿元，增 44.2%；国有土地使用权出让收入 22557 亿元，降 22.5%。",
+     "reason": "新华财经晚报转述财政部，财政部原文未打开。",
+     "source": {
+      "name": "新华财经晚报",
+      "kind": "独立媒体",
+      "time": "12月18日 17:39",
+      "url": "https://www.cnfin.com/hb-lb/detail/20261218/4511160_1.html"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F5",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "单一来源",
+     "text": "金融监管总局发布《银行保险机构金融消费投诉处理管理办法》，2027年4月1日起施行。",
+     "reason": "仅新华财经，监管原文未打开。",
+     "source": {
+      "name": "新华财经",
+      "kind": "独立媒体",
+      "time": "12月18日 17:30",
+      "url": "https://www.cnfin.com/hb-lb/detail/20261218/4511153_1.html"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F6",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "单一来源",
+     "text": "证监会通报：收购人中昊芯英涉嫌严重虚增收入和利润，拟对相关违法主体罚没共计 3.9 亿元，改正前限制其表决权，涉嫌犯罪线索移送公安；天普股份当晚披露行政处罚事先告知书。",
+     "reason": "证券时报正文已读，证监会原文未打开；为拟处罚。",
+     "source": {
+      "name": "证券时报网",
+      "kind": "独立媒体",
+      "time": "12月18日 19:16",
+      "url": "https://www.stcn.com/article/detail/4387723.html"
+     },
+     "cred": 65
+    }
+   ]
+  },
+  {
+   "id": "os",
+   "title": "海外宏观与市场",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "data",
+     "title": "数据",
+     "r": "gl",
+     "cols": [
+      "北京时间",
+      "指标",
+      "实际",
+      "预期",
+      "前值"
+     ],
+     "rows": [
+      {
+       "r": "gl",
+       "cells": [
+        "18日 07:30",
+        "日本 11月核心 CPI（剔除生鲜食品）同比",
+        "2.6%",
+        "",
+        "2.2%"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "18日 07:30",
+        "日本 11月全国 CPI 同比",
+        "2.5%",
+        "",
+        "2.3%"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "18日 约 11:00",
+        "日本央行政策利率（#5）",
+        "1.5%",
+        "",
+        "1.25%"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "18日 23:00",
+        "美国 12月密歇根大学消费者信心终值",
+        "56.4",
+        "55.7",
+        ""
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 4,
+     "r": "gl",
+     "title": "美股连涨三日，纳指涨 1.92%、标普涨 1.44%",
+     "grade": "high",
+     "basis": "两源一致",
+     "credReason": "香港电台与 investingLive 三大指数点位一致；标普涨幅两家差 0.02 个百分点；板块和个股说法分别来自两家，VIX、费城半导体未取到。",
+     "tags": [
+      "美股",
+      "美光",
+      "Anthropic"
+     ],
+     "tagsA": [],
+     "body": "美东 18日收盘，纳斯达克综合指数连涨第三个交易日。investingLive 称标普 500 十一个板块全部上涨，能源领涨、可选消费和信息技术其次；Anthropic 涨 12.78%，AppLovin 涨 9.25%，CoreWeave 涨 7.56%，特斯拉涨 4.60%，香港电台称英伟达涨 2.5%。反向看，美光一度跌超 10%、收跌逾 6%，SanDisk 跌逾 4%，博通、高通持平；investingLive 称道指 30 只成分股 26 只上涨。10 年期美债收益率约 4.98%，美元走强，WTI 微涨，黄金下跌。",
+     "why": {
+      "an": false,
+      "text": "事件：据香港电台，美光上季业绩胜预期，但称出口管制等因素抑制需求，股价一度跌超 10%；据 investingLive，买盘从半导体扩散到更多板块。政策信号：纽约联储主席威廉姆斯称政策需更具限制性（M1）。"
+     },
+     "sources": [
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月19日 05:20",
+       "url": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/"
+      },
+      {
+       "name": "香港电台",
+       "kind": "独立媒体",
+       "time": "12月19日 06:16",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882111-20261219.htm"
+      },
+      {
+       "name": "investingLive 美洲时段综述",
+       "kind": "独立媒体",
+       "time": "12月19日 06:03",
+       "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/"
+      }
+     ],
+     "data": "道指 49575.19 点，涨 1.23%；标普 500 7300.19 点，涨 1.44%；纳指综合 24888.18 点，涨 1.92%；纳指 100 27826.76 点，涨 1.53%；罗素 2000 2687.77 点，涨 0.75%。",
+     "diff": "香港电台写标普 500 7301 点、涨 1.46%，investingLive 写 7300.19 点、涨 1.44%；本周涨幅（纳指约 5.5%、标普约 3.3%、道指约 1.2%）只有香港电台。",
+     "cred": 85
+    },
+    {
+     "type": "item",
+     "n": 5,
+     "r": "gl",
+     "title": "日本央行 7 比 2 加息 25 个基点至 1.5%",
+     "grade": "high",
+     "basis": "官方原文",
+     "credReason": "日本央行声明原文已打开，与 investingLive 的 7 比 2、1.5% 一致；前值 1.25% 来自 investingLive。",
+     "tags": [
+      "日本央行",
+      "日元"
+     ],
+     "tagsA": [],
+     "body": "日本央行 18日以 7 比 2 决定将无担保隔夜拆借利率引导至 1.5% 左右，21日生效；委员浅田统一郎、佐藤绫野反对。声明称经济温和复苏、部分受中东局势拖累，将继续加息、调整宽松程度；风险包括中东、AI 发展和汇率，通胀预期上升可能使基础通胀大幅超过 2%。",
+     "why": {
+      "an": false,
+      "text": "investingLive 称植田记者会没有释放比市场定价更激进的紧缩路径，记者会期间日元走低（M2）。"
+     },
+     "sources": [
+      {
+       "name": "日本央行",
+       "kind": "官方",
+       "time": "12月18日",
+       "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+      },
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月18日 21:22",
+       "url": "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/"
+      }
+     ],
+     "cred": 85
+    },
+    {
+     "type": "flash",
+     "id": "M1",
+     "r": "gl",
+     "grade": "mid",
+     "basis": "单一来源",
+     "text": "纽约联储主席威廉姆斯 18日接受采访称，货币政策需更具限制性，需求正成为推高通胀的新因素；investingLive 称市场定价 1月加息概率约 85%。",
+     "reason": "investingLive 要点转述，采访原文未读；市场定价为该站自述。",
+     "source": {
+      "name": "investingLive",
+      "kind": "独立媒体",
+      "time": "12月18日 21:48",
+      "url": "https://investinglive.com/central-banks/williams-says-policy-needs-to-be-more-restrictive-as-demand-becomes-the-new-thin"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "M2",
+     "r": "gl",
+     "grade": "mid",
+     "basis": "单一来源",
+     "text": "日本央行加息后，美元兑日元在植田记者会期间升破 161.00，欧元兑日元测试 173.00。",
+     "reason": "仅 investingLive，为欧洲时段盘中报价。",
+     "source": {
+      "name": "investingLive",
+      "kind": "独立媒体",
+      "time": "12月18日 21:22",
+      "url": "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "M3",
+     "r": "gl",
+     "grade": "mid",
+     "basis": "单一来源",
+     "text": "欧元兑美元本周收于 1.0666，连续第八周下跌，investingLive 称为 2025年2月以来最低周收盘。",
+     "reason": "仅 investingLive。",
+     "source": {
+      "name": "investingLive",
+      "kind": "独立媒体",
+      "time": "12月19日 06:03",
+      "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/"
+     },
+     "cred": 65
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "title": "地缘与冲突",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "hot",
+     "title": "热点",
+     "r": "gl",
+     "cols": [
+      "热点",
+      "方向（分析）",
+      "最新变化",
+      "来源提到的资产"
+     ],
+     "rows": [
+      {
+       "r": "cn",
+       "cells": [
+        "外交与政局｜中美关系",
+        "持平（#6）",
+        "外交部称关税休战延期主管部门已表态，对美芯片位置验证规则立场一贯（#6）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "cn",
+       "cells": [
+        "外交与政局｜台海与日本",
+        "持平（#7）",
+        "外交部就日本修订「安保三文件」称其负有不拥有核武器的国际法义务（#7）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "航运与能源｜红海与海湾",
+        "持平（I2、I4、I5）",
+        "霍尔木兹油轮遇袭数量报道不一（I4）；胡塞与沙特方面互称遭袭（I5）；美国宣布涉伊朗石油贸易新制裁（I2）",
+        "商船航运（Dawn 转法新社）"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "武装冲突｜黎巴嫩",
+        "新出现（#8）",
+        "安理会通过联黎部队撤出决议，以军同日空袭黎南部（#8）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "制裁与管制｜对俄制裁",
+        "新出现（I1）",
+        "中方称反对未经安理会授权的单边制裁（I1）",
+        "来源未提及"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 6,
+     "r": "cn",
+     "title": "外交部：中美关税休战延期主管部门已表态",
+     "grade": "high",
+     "basis": "官方原文",
+     "credReason": "外交部 18日记者会实录原文已打开；美方芯片位置验证规则原文本期未读到。",
+     "tags": [
+      "中美关系"
+     ],
+     "tagsA": [],
+     "body": "外交部发言人郭嘉昆 18日答问：关于中美关税休战延期，称「中方主管部门已经就此作出了表态」，没有更多信息补充；关于美国芯片位置验证规则，称「中方在美国输华芯片问题上的立场是一贯的」；关于特朗普所称对华出口原油，称「开展互利合作、维护中美经贸关系稳定发展，符合两国共同利益」。外交部同时宣布王毅 19日在上海出席世界人工智能合作组织理事会全体会议。",
+     "why": {
+      "an": true,
+      "text": "中方对贸易安排延期和芯片管制均未添新内容，延续上期商务部「落实吉隆坡联合安排进一步延期」的口径。"
+     },
+     "sources": [
+      {
+       "name": "中国外交部",
+       "kind": "官方",
+       "time": "12月18日",
+       "url": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261218_12082501.shtml"
+      }
+     ],
+     "cred": 85
+    },
+    {
+     "type": "item",
+     "n": 7,
+     "r": "cn",
+     "title": "中方回应日本修订安保三文件：负有无核国际法义务",
+     "grade": "high",
+     "basis": "官方原文",
+     "credReason": "外交部记者会实录原文已打开。",
+     "tags": [
+      "中日关系"
+     ],
+     "tagsA": [],
+     "body": "就日本修订「安保三文件」及核武器问题，郭嘉昆称，日本作为《不扩散核武器条约》无核武器缔约国，「不接受、不制造、不拥有、不扩散核武器是日方不容辩驳、不可推卸的国际法义务」。",
+     "why": {
+      "an": true,
+      "text": "中日围绕安保与台日经济框架的交涉连续两期出现，东亚安全议题对区域风险偏好有影响。"
+     },
+     "sources": [
+      {
+       "name": "中国外交部",
+       "kind": "官方",
+       "time": "12月18日",
+       "url": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261218_12082501.shtml"
+      }
+     ],
+     "cred": 85
+    },
+    {
+     "type": "item",
+     "n": 8,
+     "r": "gl",
+     "title": "安理会通过决议，联黎部队授权到期后撤出",
+     "grade": "mid",
+     "basis": "原文转述",
+     "credReason": "仅 Dawn 直播页转述路透社、法新社；联合国新闻稿未打开，投票数未见。",
+     "tags": [
+      "中东"
+     ],
+     "tagsA": [],
+     "body": "据 Dawn 转述路透社，联合国安理会通过法国起草的决议，安排联黎部队在 12月31日授权到期后撤出；法新社称任务持续至 2027年底分阶段撤出完成。黎巴嫩总理萨拉姆表示欢迎，称有助避免「安全真空」。黎巴嫩国家通讯社称以军同日空袭黎南部希亚姆一所学校周边。",
+     "why": {
+      "an": true,
+      "text": "联黎部队撤出后黎以边境的安全安排转由黎军承担，以黎冲突的风险点从本期起单独跟踪。"
+     },
+     "sources": [
+      {
+       "name": "Dawn（转路透社、法新社）",
+       "kind": "独立媒体",
+       "time": "12月19日 01:51",
+       "url": "https://www.dawn.com/live/iran-israel-war"
+      }
+     ],
+     "flag": "据报",
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "I1",
+     "r": "cn",
+     "grade": "high",
+     "basis": "官方原文",
+     "text": "外交部就欧盟第 22 轮对俄制裁称，中方一贯反对缺乏国际法依据、没有联合国安理会授权的非法单边制裁。",
+     "reason": "外交部记者会实录原文。",
+     "source": {
+      "name": "中国外交部",
+      "kind": "官方",
+      "time": "12月18日",
+      "url": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261218_12082501.shtml"
+     },
+     "cred": 85
+    },
+    {
+     "type": "flash",
+     "id": "I2",
+     "r": "gl",
+     "grade": "mid",
+     "basis": "原文转述",
+     "text": "据 Dawn 转述路透社，美国国务院宣布新一轮涉伊朗制裁，针对石油和石化贸易，涉及印度、巴基斯坦、土耳其实体。",
+     "reason": "国务院原文未打开，名单与数量待核。",
+     "source": {
+      "name": "Dawn（转路透社）",
+      "kind": "独立媒体",
+      "time": "12月19日 02:09",
+      "url": "https://www.dawn.com/live/iran-israel-war"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "I3",
+     "r": "gl",
+     "grade": "mid",
+     "basis": "单一来源",
+     "text": "巴基斯坦、土耳其、埃及、沙特四国外长 18日起在柏林与英、法、德、意外长会商，寻求打破美伊谈判僵局，议题含霍尔木兹和曼德海峡航运安全，会议预计两天。",
+     "reason": "仅 Dawn 一家；未见联合声明。",
+     "source": {
+      "name": "Dawn",
+      "kind": "独立媒体",
+      "time": "12月18日 14:08",
+      "url": "https://www.dawn.com/news/2052106/pakistan-turkiye-egypt-and-saudi-arabia-to-meet-european-partners-today-on-us-iran-imp"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "I4",
+     "r": "gl",
+     "grade": "low",
+     "basis": "来源矛盾",
+     "text": "霍尔木兹海峡 18日再有油轮遇袭，半岛电视台直播页标题称 8 艘、创单日纪录，Dawn 标题称 2 艘触雷；Dawn 转法新社称开战以来至少 200 艘商船遇袭。",
+     "reason": "两家标题数量不一致，正文均无逐船细节。",
+     "source": {
+      "name": "半岛电视台",
+      "kind": "独立媒体",
+      "time": "12月18日 23:10",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-to"
+     },
+     "cred": 40
+    },
+    {
+     "type": "flash",
+     "id": "I5",
+     "r": "gl",
+     "grade": "low",
+     "basis": "一方说法",
+     "text": "胡塞武装发言人称袭击沙特利雅得一座炼油厂和电站；沙特领导的联军称吉赞一座配电站遭袭，胡塞方面称沙特空袭荷台达一座电站。",
+     "reason": "均为交战方各自声称，仅 Dawn 汇总，损失未核实。",
+     "source": {
+      "name": "Dawn（转法新社、阿纳多卢）",
+      "kind": "独立媒体",
+      "time": "12月18日 23:23",
+      "url": "https://www.dawn.com/live/iran-israel-war"
+     },
+     "cred": 40
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 9,
+     "r": "cn",
+     "title": "九部门印发人形机器人产业标准体系建设指南",
+     "grade": "mid",
+     "basis": "原文转述",
+     "credReason": "IT之家与新华财经晚报都报道，工信部原文未打开。",
+     "tags": [
+      "机器人"
+     ],
+     "tagsA": [
+      "物理AI"
+     ],
+     "body": "工业和信息化部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》，提出到 2028年完成至少 100 项关键标准制定，开展标准宣贯和实施推广的企事业单位超过 200 家。",
+     "why": {
+      "an": true,
+      "text": "标准体系先于规模量产落地，同日 A 股具身智能、物理 AI 板块下跌（#1），政策与股价方向不一致。"
+     },
+     "sources": [
+      {
+       "name": "IT之家",
+       "kind": "独立媒体",
+       "time": "12月18日 09:19",
+       "url": "https://www.ithome.com/1/043/827.htm"
+      },
+      {
+       "name": "新华财经晚报",
+       "kind": "独立媒体",
+       "time": "12月18日 17:39",
+       "url": "https://www.cnfin.com/hb-lb/detail/20261218/4511160_1.html"
+      }
+     ],
+     "cred": 65
+    },
+    {
+     "type": "item",
+     "n": 10,
+     "r": "gl",
+     "title": "Atlas 工厂试点完成 98% 排序，速度约为需求一半",
+     "grade": "mid",
+     "basis": "初步消息",
+     "credReason": "公司自报试点数据，仅 The Robot Report 一家深度报道。",
+     "tags": [
+      "机器人"
+     ],
+     "tagsA": [
+      "物理AI"
+     ],
+     "body": "据 The Robot Report，波士顿动力人形机器人 Atlas 在现代汽车集团佐治亚州工厂做了一周零部件排序试点，完成 98% 的排序；工厂需要每小时至少 60 件，Atlas 平均约 30 件，约每 20 分钟需要人工提示。公司目标 2027年达到生产就绪、2028年在该工厂部署，并称目标把速度提高 2 倍。",
+     "why": {
+      "an": true,
+      "text": "人形机器人在真实产线的节拍差距有了可核对的数字，量产时间表仍以公司目标为主。"
+     },
+     "sources": [
+      {
+       "name": "The Robot Report",
+       "kind": "独立媒体",
+       "time": "12月19日 04:44",
+       "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/"
+      }
+     ],
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "T1",
+     "r": "gl",
+     "grade": "mid",
+     "basis": "单一来源",
+     "text": "科罗拉多州 Platte River 电力局与激光聚变公司 Xcimer 签署谅解备忘录，评估在柯林斯堡附近建设首座商业激光聚变电站；Xcimer 预计 2030 年代中期向电网供电。",
+     "reason": "仅 World Nuclear News；为意向性备忘录，属计划而非实验结果。",
+     "source": {
+      "name": "World Nuclear News",
+      "kind": "独立媒体",
+      "time": "12月18日",
+      "url": "https://www.world-nuclear-news.org/articles/colorado-utility-considers-deploying-xcimer-fusion-plant"
+     },
+     "cred": 65
+    }
+   ]
+  },
+  {
+   "id": "corp",
+   "title": "重要公司动态",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 11,
+     "r": "gl",
+     "title": "Anthropic 涨 12.78%，21日纳入纳指 100",
+     "grade": "mid",
+     "basis": "单一来源",
+     "credReason": "涨幅 investingLive 与香港电台一致；市值和纳入指数日期只有香港电台，纳斯达克公告未打开。",
+     "tags": [
+      "Anthropic",
+      "纳指 100"
+     ],
+     "tagsA": [],
+     "body": "Anthropic 18日收涨 12.78%（investingLive）。香港电台称其创上市以来新高、连升第六日，市值突破 2 万亿美元，将于 21日开市前纳入纳斯达克 100 指数。",
+     "why": {
+      "an": true,
+      "text": "纳入纳指 100 意味着跟踪该指数的被动资金需要配置，权重股变化会影响指数构成。"
+     },
+     "sources": [
+      {
+       "name": "香港电台",
+       "kind": "独立媒体",
+       "time": "12月19日 06:16",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882111-20261219.htm"
+      },
+      {
+       "name": "investingLive",
+       "kind": "独立媒体",
+       "time": "12月19日 05:20",
+       "url": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/"
+      }
+     ],
+     "cred": 65
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "title": "其他要闻",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 12,
+     "r": "gl",
+     "title": "北海道东部近海强震，日本气象厅测定 7.4 级",
+     "grade": "high",
+     "basis": "两源一致",
+     "credReason": "USGS 官方数据与时事社转述日本气象厅时间、位置一致；震级口径不同，并列写明；未见伤亡报道。",
+     "tags": [
+      "日本"
+     ],
+     "tagsA": [],
+     "body": "北京时间 18日 20:54，北海道东部近海发生强震。时事社转述日本气象厅：初步测定 7.4 级，震源深约 40 公里，最大震度 5 强（别海町），预计无海啸灾害；气象厅发布「北海道・三陆冲后发地震注意情报」。美国地质调查局（USGS）测定为 7.1 级，PAGER 警报为黄色。",
+     "why": {
+      "an": false,
+      "text": "气象厅称发生更大地震的可能性高于平时；北海道东部的港口和电力设施后续通报是看点。"
+     },
+     "sources": [
+      {
+       "name": "USGS",
+       "kind": "官方",
+       "time": "12月18日 20:54",
+       "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.geojson"
+      },
+      {
+       "name": "nippon.com（时事社稿）",
+       "kind": "独立媒体",
+       "time": "12月19日 00:29",
+       "url": "https://www.nippon.com/en/articles/-/59225"
+      }
+     ],
+     "flag": "初步通报",
+     "diff": "震级：日本气象厅 7.4 级，USGS 7.1 级。",
+     "cred": 85
+    },
+    {
+     "type": "item",
+     "n": 13,
+     "r": "gl",
+     "title": "印度西孟加拉邦煤矿爆炸死亡升至 36 人",
+     "grade": "mid",
+     "basis": "单一来源",
+     "credReason": "仅法新社一稿（Dawn 转载）；伤亡为初步通报。",
+     "tags": [
+      "印度"
+     ],
+     "tagsA": [],
+     "body": "据法新社，印度西孟加拉邦阿桑索尔附近一座煤矿 15日深夜因甲烷积聚爆炸，又寻获 18 具遗体，死亡升至 36 人，仍有 20 余人被困。部分幸存者称运营方无视安全警告。",
+     "why": {
+      "an": true,
+      "text": "伤亡人数仍在上升，属本时段内首次达到报道门槛的事故新进展。"
+     },
+     "sources": [
+      {
+       "name": "Dawn（转法新社）",
+       "kind": "独立媒体",
+       "time": "12月18日 08:43",
+       "url": "https://www.dawn.com/news/2052060/toll-rises-to-36-as-18-more-bodies-found-after-mine-blast-in-india"
+      }
+     ],
+     "flag": "初步通报",
+     "cred": 65
+    }
+   ]
+  }
+ ],
+ "ahead": {
+  "rows": [
+   {
+    "when": "19日（六）上午",
+    "date": "2026-12-19",
+    "r": "gl",
+    "what": "李在明与特朗普在佛罗里达会晤",
+    "watch": "核动力潜艇、关税与对美投资"
+   },
+   {
+    "when": "19日（六）",
+    "date": "2026-12-19",
+    "r": "cn",
+    "what": "王毅出席世界人工智能合作组织理事会全体会议（#6）",
+    "watch": "AI 治理合作表述"
+   },
+   {
+    "when": "19日（六）",
+    "date": "2026-12-19",
+    "r": "gl",
+    "what": "柏林四国与欧洲四国外长会商第二天（I3）",
+    "watch": "是否发表联合声明、美伊谈判能否恢复"
+   },
+   {
+    "when": "20—21日",
+    "date": "2026-12-20",
+    "r": "cn",
+    "what": "王毅主持第七次中国—中亚外长会晤",
+    "watch": "第三届中国—中亚峰会日期"
+   },
+   {
+    "when": "21日（一）",
+    "date": "2026-12-21",
+    "r": "gl",
+    "what": "Anthropic 开市前纳入纳指 100（#11）；日本央行 1.5% 新利率生效（#5）",
+    "watch": "日元走势（M2）"
+   },
+   {
+    "when": "21日（一）",
+    "date": "2026-12-21",
+    "r": "cn",
+    "what": "A 股、港股恢复交易",
+    "watch": "成交能否回到 1.5 万亿元以上（#1）"
+   }
+  ],
+  "more": "31日联黎部队授权到期（#8）；伊朗霍尔木兹禁令 1月1日生效（沿用上期）。"
+ },
+ "threads": [
+  {
+   "no": "①",
+   "name": "美联储政策路径与美债利率",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "grade": "mid",
+   "text": "日本央行加息至 1.5%（#5）；威廉姆斯称政策需更具限制性，investingLive 称市场定价 1月加息概率约 85%（M1）；10 年期美债约 4.98%（#4）（12月19日 · 每日晨报）。",
+   "next": "1月 FOMC 会议；下周美国通胀数据。",
+   "flip": "若通胀数据回落、官员淡化继续加息，则判断减弱；若收益率升破 5%，高久期资产承压加重。",
+   "conf": 55
+  },
+  {
+   "no": "②",
+   "name": "中东冲突 → 油价 → 通胀",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "grade": "low",
+   "text": "霍尔木兹油轮遇袭数量报道不一（I4）；胡塞与沙特方面互称遭袭（I5）；美国宣布涉伊朗石油贸易新制裁（I2）；WTI 收 81.60 美元，仅微涨（#4）（12月19日 · 每日晨报）。",
+   "next": "1月1日伊朗霍尔木兹禁令生效（沿用）；柏林会商结果（I3）。",
+   "flip": "若航运中断、WTI 回到 85 美元以上，则传导增强；若美伊谈判恢复，则减弱。",
+   "conf": 30
+  },
+  {
+   "no": "③",
+   "name": "AI 资本开支与信用",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "grade": "mid",
+   "text": "美光常规交易收跌逾 6%，香港电台称公司提到出口管制抑制需求；纳指仍涨 1.92%、买盘扩散，Anthropic 涨 12.78%（#4、#11）（12月19日 · 每日晨报）。",
+   "next": "21日 Anthropic 纳入纳指 100；英伟达 1月董事作证（沿用）。",
+   "flip": "若存储股继续下跌并拖累芯片指数，则对 AI 需求的担忧上升；若涨势继续扩散，则缓和。",
+   "conf": 55
+  },
+  {
+   "no": "④",
+   "name": "中国稳增长与资本市场开放",
+   "r": "cn",
+   "new": true,
+   "verdict": "判断不变",
+   "grade": "mid",
+   "text": "A 股成交约 1.36 万亿元（#1）；国常会研究预算管理制度改革（#2）；证监会座谈会提完善稳市机制（#3）；央行 18日净回笼 160 亿元（F2）（12月19日 · 每日晨报）。",
+   "next": "成交能否回到 1.5 万亿元以上（沿用）；年末央行投放。",
+   "flip": "若成交继续萎缩、恒指连跌延续，则判断减弱；若稳市措施落地且成交放大，则增强。",
+   "conf": 55
+  },
+  {
+   "no": "⑥",
+   "name": "美国中期选举及选后政策",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "grade": "mid",
+   "text": "外交部称关税休战延期主管部门已表态，对美芯片位置验证规则立场一贯（#6）；美国宣布涉伊朗石油贸易新制裁（I2）（12月19日 · 每日晨报）。",
+   "next": "美方对贸易安排延期的确认；芯片位置验证规则正式文本。",
+   "flip": "若出现新关税或出口管制，则风险偏好受压；若贸易休战延期获美方确认，则缓和。",
+   "conf": 55
+  }
+ ],
+ "impacts": [
+  {
+   "title": "日本央行加息与全球利率",
+   "r": "gl",
+   "grade": "low",
+   "basis": "一是日本央行加息至 1.5% 并称将继续加息（#5）；二是威廉姆斯称政策需更具限制性（M1）；三是 10 年期美债约 4.98%（#4）。",
+   "effect": "主要央行同向偏紧，美债收益率维持高位，高估值成长股和港股科技的估值可能继续受压；以下传导是简报的分析，来源未提。",
+   "contra": "investingLive 称植田未释放更鹰信号、日元走软（M2），若各央行接近终点，收益率可能回落。",
+   "signals": "美债 10 年期能否升破 5%；美元兑日元能否站稳 161 以上。",
+   "conf": 30
+  },
+  {
+   "title": "A 股缩量与稳市政策",
+   "r": "cn",
+   "grade": "low",
+   "basis": "一是两市成交约 1.36 万亿元，连续两日未回到 1.5 万亿元（#1）；二是证监会座谈会提完善稳市机制和长钱长投（#3）；三是国常会研究预算管理制度改革（#2）。",
+   "effect": "政策表态偏稳，但成交缩量显示增量资金观望，指数可能维持窄幅震荡；以下传导是简报的分析，来源未提。",
+   "contra": "若稳市措施或财政细则落地超预期，成交可能放大。",
+   "signals": "21日 A 股成交额；恒指能否结束三周连跌。",
+   "conf": 30
+  }
+ ],
+ "notes": "本周回顾：美股本周纳指约涨 5.5%、标普 500 约涨 3.3%、道指约涨 1.2%（#4，香港电台）；恒指本周跌约 1%、连跌三周，恒生科技本周跌 0.2%（香港电台）；A 股本周窄幅震荡，国际金融报称为本周第三次冲高回落，来源未给周涨跌数字；欧元兑美元连续第八周下跌（M3）。本周三件事：英国央行维持利率、欧洲央行与日本央行加息（#5）；美股芯片股大涨后，美光财报引发存储方向分化（#4）；中美称延续贸易安排，美方确认仍待观察（#6）。A 股、港股为 18日收盘，周末休市；美股为美东 18日收盘。只有单一来源或尚未证实的重要事项：联黎部队撤出决议（#8）、霍尔木兹遇袭船数（I4）、Anthropic 纳入纳指 100 日期（#11）。还没有结果的事件：李在明与特朗普会晤；美方对中美贸易安排延期的确认。英文引语为简报译文，原文在各条「来源与原文」里。"
+}

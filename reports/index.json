@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-19",
+  "title": "每日晨报 · 12月19日 周六",
+  "lead": "美股连涨三日，纳指涨 1.92%、标普 500 涨 1.44%；美光收跌逾 6%。",
+  "asOf": "2026-12-19T08:04+08:00",
+  "counts": {
+   "items": 13,
+   "flash": 15,
+   "high": 8,
+   "mid": 18,
+   "low": 2
+  },
+  "files": {
+   "issue": "2026-12-19/issue.json",
+   "page": "2026-12-19/page.html",
+   "full": "2026-12-19/full.md",
+   "glance": "2026-12-19/glance.md",
+   "pdfFull": "2026-12-19/full.pdf",
+   "pdfGlance": "2026-12-19/glance.pdf",
+   "poster": "2026-12-19/glance.png",
+   "script": "2026-12-19/audio.txt",
+   "audio": "2026-12-19/audio.mp3",
+   "audioShort": "2026-12-19/audio-short.mp3",
+   "scriptShort": "2026-12-19/audio-short.txt"
+  },
+  "audioSec": 363,
+  "audioShortSec": 126
+ },
+ {
   "date": "2026-12-18",
   "title": "每日晨报 · 12月18日 周五",
   "lead": "美股大涨，纳指涨 4.14%、标普 500 涨 3.19%，费城半导体指数涨 8.6%。",
