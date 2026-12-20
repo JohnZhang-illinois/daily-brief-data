@@ -1,0 +1,1024 @@
+{
+ "schema": 1,
+ "date": "2026-12-20",
+ "title": "每日晨报 · 12月20日 周日",
+ "asOf": "2026-12-20T07:55+08:00",
+ "from": "2026-12-19T07:55+08:00",
+ "lead": {
+  "open": "周末 A 股、港股、美股休市，周一沿用 18日收盘。开盘前看两件政策事：对美韩欧三元乙丙橡胶续征反倾销税 20日起执行（#1），三部门通报尊界踏板支架断裂、江淮召回 2.5 万辆（#2）。外部看美韩会晤，特朗普把对韩 900 亿美元逆差与驻韩美军挂钩（#3）；下周三美国公布 PCE 和三季度 GDP 终值，圣诞前交易日缩短。",
+  "an": true,
+  "top": [
+   {
+    "ref": 3,
+    "r": "gl",
+    "text": "李在明会见特朗普，特朗普以 900 亿美元逆差为由称谈不拢就撤驻韩美军。",
+    "tags": [
+     "韩国"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 5,
+    "r": "cn",
+    "text": "世界人工智能合作组织 19日在上海正式投入实体化运行，中方发布六项支持举措。",
+    "tags": [
+     "人工智能"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 2,
+    "r": "cn",
+    "text": "三部门通报尊界 V800 踏板支架设计问题，江淮召回 25321 辆。",
+    "tags": [
+     "汽车"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 1,
+    "r": "cn",
+    "text": "对美韩欧三元乙丙橡胶续征反倾销税 5 年，20日起执行。",
+    "tags": [
+     "反倾销"
+    ],
+    "tagsA": []
+   }
+  ]
+ },
+ "markets": {
+  "note": "周末休市 · A 股、港股 18日收盘，美股美东 18日收盘",
+  "rows": [
+   {
+    "id": "sse",
+    "name": "上证指数",
+    "r": "cn",
+    "unit": "点",
+    "last": 3619.74,
+    "chgPct": 0.1,
+    "dir": 1,
+    "time": "2026-12-18T15:00+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经、国际金融报",
+     "url": "https://www.21jingji.com/article/20261218/herald/8b785b13edfba93dbd7986a3e2cfb35b.html"
+    }
+   },
+   {
+    "id": "szse",
+    "name": "深证成指",
+    "r": "cn",
+    "unit": "点",
+    "last": 10722.55,
+    "chgPct": -0.84,
+    "dir": -1,
+    "time": "2026-12-18T15:00+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经、国际金融报",
+     "url": "https://www.21jingji.com/article/20261218/herald/8b785b13edfba93dbd7986a3e2cfb35b.html"
+    }
+   },
+   {
+    "id": "chinext",
+    "name": "创业板指",
+    "r": "cn",
+    "unit": "点",
+    "last": 2338.39,
+    "chgPct": -1.19,
+    "dir": -1,
+    "time": "2026-12-18T15:00+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经、国际金融报",
+     "url": "https://www.21jingji.com/article/20261218/herald/8b785b13edfba93dbd7986a3e2cfb35b.html"
+    }
+   },
+   {
+    "id": "star50",
+    "name": "科创 50",
+    "r": "cn",
+    "unit": "点",
+    "last": 1343.9,
+    "chgPct": 0.28,
+    "dir": 1,
+    "time": "2026-12-18T15:00+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "21 财经",
+     "url": "https://www.21jingji.com/article/20261218/herald/8b785b13edfba93dbd7986a3e2cfb35b.html"
+    }
+   },
+   {
+    "id": "turnover",
+    "name": "两市成交额",
+    "r": "cn",
+    "unit": "",
+    "lastText": "约 1.36 万亿元",
+    "chgText": "减少 40.26 亿元",
+    "dir": -1,
+    "time": "2026-12-18T15:00+08:00",
+    "timeText": "18日",
+    "stale": false,
+    "source": {
+     "name": "国际金融报、中新网",
+     "url": "https://www.stcn.com/article/detail/4387900.html"
+    },
+    "note": "21 财经写 1.35 万亿元"
+   },
+   {
+    "id": "hsi",
+    "name": "恒生指数",
+    "r": "cn",
+    "unit": "点",
+    "last": 22006.64,
+    "chgPct": 0.61,
+    "dir": 1,
+    "time": "2026-12-18T16:10+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "中证网、香港电台",
+     "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/18/detail_2026121810060331.html"
+    }
+   },
+   {
+    "id": "hstech",
+    "name": "恒生科技",
+    "r": "cn",
+    "unit": "点",
+    "last": 3552.74,
+    "chgPct": -0.03,
+    "dir": -1,
+    "time": "2026-12-18T16:10+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "中证网、香港电台",
+     "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/18/detail_2026121810060331.html"
+    }
+   },
+   {
+    "id": "hscei",
+    "name": "国企指数",
+    "r": "cn",
+    "unit": "点",
+    "last": 7514.94,
+    "chgPct": 0.56,
+    "dir": 1,
+    "time": "2026-12-18T16:10+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "中证网",
+     "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/18/detail_2026121810060331.html"
+    }
+   },
+   {
+    "id": "cnyfix",
+    "name": "人民币中间价",
+    "r": "cn",
+    "unit": "",
+    "last": 6.706,
+    "chgText": "调升 27 个基点",
+    "dir": 1,
+    "time": "2026-12-18T09:15+08:00",
+    "timeText": "18日",
+    "stale": false,
+    "source": {
+     "name": "新华网",
+     "url": "http://www.xinhuanet.com/20261218/9a971d18bf1a463ba22727f03f5428d5/c.html"
+    }
+   },
+   {
+    "id": "dr007",
+    "name": "DR007",
+    "r": "cn",
+    "unit": "%",
+    "last": 1.3294,
+    "chgText": "+3.8bp",
+    "dir": 1,
+    "time": "2026-12-18T17:00+08:00",
+    "timeText": "18日",
+    "stale": false,
+    "source": {
+     "name": "新华财经",
+     "url": "https://www.cnfin.com/yw-lb/detail/20261218/4511257_1.html"
+    }
+   },
+   {
+    "id": "spx",
+    "name": "标普 500",
+    "r": "gl",
+    "unit": "点",
+    "last": 7300.19,
+    "chgPct": 1.44,
+    "dir": 1,
+    "time": "2026-12-19T05:00+08:00",
+    "timeText": "美东 18日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive、香港电台",
+     "url": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/"
+    },
+    "note": "香港电台写 7301 点、涨 1.46%"
+   },
+   {
+    "id": "ixic",
+    "name": "纳斯达克综合",
+    "r": "gl",
+    "unit": "点",
+    "last": 24888.18,
+    "chgPct": 1.92,
+    "dir": 1,
+    "time": "2026-12-19T05:00+08:00",
+    "timeText": "美东 18日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive、香港电台",
+     "url": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/"
+    }
+   },
+   {
+    "id": "dji",
+    "name": "道琼斯",
+    "r": "gl",
+    "unit": "点",
+    "last": 49575.19,
+    "chgPct": 1.23,
+    "dir": 1,
+    "time": "2026-12-19T05:00+08:00",
+    "timeText": "美东 18日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive、香港电台",
+     "url": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/"
+    }
+   },
+   {
+    "id": "ndx",
+    "name": "纳斯达克 100",
+    "r": "gl",
+    "unit": "点",
+    "last": 27826.76,
+    "chgPct": 1.53,
+    "dir": 1,
+    "time": "2026-12-19T05:00+08:00",
+    "timeText": "美东 18日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/"
+    }
+   },
+   {
+    "id": "rut",
+    "name": "罗素 2000",
+    "r": "gl",
+    "unit": "点",
+    "last": 2687.77,
+    "chgPct": 0.75,
+    "dir": 1,
+    "time": "2026-12-19T05:00+08:00",
+    "timeText": "美东 18日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/"
+    }
+   },
+   {
+    "id": "ust10",
+    "name": "美债 10 年",
+    "r": "gl",
+    "unit": "%",
+    "last": 4.98,
+    "chgText": "+1bp",
+    "dir": 1,
+    "time": "2026-12-19T06:03+08:00",
+    "timeText": "美东 18日尾盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/"
+    }
+   },
+   {
+    "id": "eurusd",
+    "name": "欧元兑美元",
+    "r": "gl",
+    "unit": "",
+    "last": 1.0666,
+    "chgText": "连跌第八周",
+    "dir": -1,
+    "time": "2026-12-19T06:03+08:00",
+    "timeText": "18日周收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/"
+    }
+   },
+   {
+    "id": "wti",
+    "name": "WTI 原油",
+    "r": "gl",
+    "unit": "美元",
+    "last": 81.6,
+    "chgText": "+0.09 美元",
+    "dir": 1,
+    "time": "2026-12-19T06:03+08:00",
+    "timeText": "18日收盘",
+    "stale": false,
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/"
+    },
+    "note": "合约月份未注明"
+   },
+   {
+    "id": "gold",
+    "name": "现货黄金",
+    "r": "gl",
+    "unit": "美元/盎司",
+    "last": 3653.1,
+    "chgPct": -1.12,
+    "dir": -1,
+    "time": "2026-12-19T05:35+08:00",
+    "timeText": "美东 18日 16:35",
+    "stale": false,
+    "source": {
+     "name": "Kitco",
+     "url": "https://www.kitco.com/"
+    },
+    "note": "Kitco 周评称现货金本周跌 0.69%；investingLive 写跌 37 美元至 3657 美元"
+   },
+   {
+    "id": "sofr",
+    "name": "SOFR",
+    "r": "gl",
+    "unit": "%",
+    "last": 4.17,
+    "dir": 0,
+    "time": "2026-12-18T21:00+08:00",
+    "timeText": "17日（18日公布）",
+    "stale": true,
+    "source": {
+     "name": "纽约联储",
+     "url": "https://markets.newyorkfed.org/api/rates/all/latest.json"
+    },
+    "note": "18日的值 21日公布"
+   }
+  ]
+ },
+ "today": [
+  {
+   "when": "全天",
+   "r": "cn",
+   "text": "对美韩欧三元乙丙橡胶反倾销税续征开始执行（#1）"
+  }
+ ],
+ "sections": [
+  {
+   "id": "cn",
+   "title": "中国市场与政策",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 1,
+     "r": "cn",
+     "title": "对美韩欧三元乙丙橡胶续征反倾销税 5 年",
+     "grade": "mid",
+     "basis": "原文转述",
+     "credReason": "中新网与新华财经晚报两家一致，都转述商务部 2026年第69号公告；商务部原文未打开。",
+     "tags": [
+      "反倾销",
+      "化工"
+     ],
+     "tagsA": [
+      "中美关系"
+     ],
+     "body": "商务部 19日发布 2026年第69号公告，期终复审裁定：终止反倾销措施可能导致倾销和损害继续或再度发生，自 12月20日起对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税，期限 5 年，税率沿用 2020年第60号公告：美国公司 214.9%—222.0%，韩国公司 12.5%—24.5%，欧盟公司 14.7%—31.7%。申请人未对英国产品申请复审，对英措施已于 2025年12月20日到期终止。",
+     "why": {
+      "an": true,
+      "text": "三元乙丙橡胶是汽车密封件、电线电缆的常用合成橡胶；续征维持国内同类产品的价格保护，影响限于化工细分领域。"
+     },
+     "sources": [
+      {
+       "name": "中新网",
+       "kind": "独立媒体",
+       "time": "12月19日 15:33",
+       "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751599.shtml"
+      },
+      {
+       "name": "新华财经晚报",
+       "kind": "独立媒体",
+       "time": "12月19日 17:36",
+       "url": "https://www.cnfin.com/yw-lb/detail/20261219/4511449_1.html"
+      }
+     ],
+     "cred": 65
+    },
+    {
+     "type": "item",
+     "n": 2,
+     "r": "cn",
+     "title": "三部门通报尊界踏板支架断裂，江淮召回 2.5 万辆",
+     "grade": "mid",
+     "basis": "原文转述",
+     "credReason": "召回数量和原因新华财经晚报、21 财经两家一致；分车型数字只有 21 财经，调查结论只有新华财经转述；三部门通报和江淮公告原文未打开。",
+     "tags": [
+      "汽车",
+      "召回"
+     ],
+     "tagsA": [
+      "监管"
+     ],
+     "body": "工信部、中央网信办、市场监管总局联合调查组 19日通报，尊界 V800 制动踏板总成支架在销轴孔处断裂，结论为「支架结构强度设计存在问题」。江淮汽车向市场监管总局备案召回 25321 辆，其中尊界 S800 21161 辆、V800 3667 辆、V680 493 辆，原因是制动踏板总成存在设计缺陷。据新华财经，江淮称初步评估召回对当期业绩无重大影响，但部分车型销售受一定影响。",
+     "why": {
+      "an": false,
+      "text": "据新华财经转述，江淮公告称部分车型销售受影响；三部门联合通报车辆设计缺陷，显示对智能汽车安全的监管在收紧。"
+     },
+     "sources": [
+      {
+       "name": "新华财经晚报",
+       "kind": "独立媒体",
+       "time": "12月19日 17:36",
+       "url": "https://www.cnfin.com/yw-lb/detail/20261219/4511449_1.html"
+      },
+      {
+       "name": "21 世纪经济报道",
+       "kind": "独立媒体",
+       "time": "12月19日 10:30",
+       "url": "https://m.21jingji.com/article/20261219/herald/888917c2dd97dd6fa978dd132a91a169.html"
+      }
+     ],
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F1",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "单一来源",
+     "text": "人民银行决定授权中国银行澳门分行担任葡语国家人民币清算行，以促进中国与葡语国家贸易投资便利化。",
+     "reason": "仅新华财经晚报一家，人民银行原文按规则不读。",
+     "source": {
+      "name": "新华财经晚报",
+      "time": "19日 17:36",
+      "url": "https://www.cnfin.com/yw-lb/detail/20261219/4511449_1.html"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F2",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "原文转述",
+     "text": "国家能源局：11月全社会用电量 8720 亿千瓦时，同比增长 4.3%，较 9月、10月分别回升 3.1 和 2.8 个百分点；1—11月累计 98162 亿千瓦时，增长 3.7%。",
+     "reason": "新华财经转述国家能源局，原文未打开。",
+     "source": {
+      "name": "新华财经",
+      "time": "19日 15:35",
+      "url": "https://www.cnfin.com/yw-lb/detail/20261219/4511418_1.html"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F3",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "原文转述",
+     "text": "国铁集团：1—11月国家铁路发送货物 37.8 亿吨，同比增长 1.3%；11月日均装车首次突破 20 万车，创历史新高。",
+     "reason": "新华财经晚报转述国铁集团，原文未打开。",
+     "source": {
+      "name": "新华财经晚报",
+      "time": "19日 17:36",
+      "url": "https://www.cnfin.com/yw-lb/detail/20261219/4511449_1.html"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F4",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "原文转述",
+     "text": "国务院食安办、公安部、农业农村部、市场监管总局 19日就哈尔滨濒死病猪非法屠宰事件约谈哈尔滨市政府主要负责人，要求严肃追责问责。",
+     "reason": "新华财经晚报转述，官方原文未打开。",
+     "source": {
+      "name": "新华财经晚报",
+      "time": "19日 17:36",
+      "url": "https://www.cnfin.com/yw-lb/detail/20261219/4511449_1.html"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F5",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "单一来源",
+     "text": "据证券时报，广东省委金融办披露，12月以来华发集团及华发股份四笔公开债本息兑付合计 34.8 亿元，21日、22日到期的两笔本息已划转。",
+     "reason": "仅证券时报转述，省委金融办原文和华发公告未打开。",
+     "source": {
+      "name": "证券时报网",
+      "time": "19日 17:11",
+      "url": "https://www.stcn.com/article/detail/4388262.html"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F6",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "单一来源",
+     "text": "下周 A 股 2 只新股申购，合计预计募资 18.49 亿元；37 只股票解禁，解禁市值 392 亿元，优迅股份 70.14 亿元最大。",
+     "reason": "仅证券时报统计，口径未注明。",
+     "source": {
+      "name": "证券时报网",
+      "time": "19日 18:38",
+      "url": "https://www.stcn.com/article/detail/4388285.html"
+     },
+     "cred": 65
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "title": "地缘与冲突",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "hot",
+     "title": "热点",
+     "r": "gl",
+     "cols": [
+      "热点",
+      "方向（分析）",
+      "最新变化",
+      "来源提到的资产"
+     ],
+     "rows": [
+      {
+       "r": "gl",
+       "cells": [
+        "外交与政局｜美韩关系",
+        "新出现（#3、I1）",
+        "特朗普以 900 亿美元逆差为由称谈不拢就撤军，双方同意继续磋商（#3）；特朗普称明年拟会见金正恩（I1）",
+        "韩国芯片投资、阿拉斯加液化天然气（Korea Times）"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "航运与能源｜红海与海湾",
+        "持平（I2）",
+        "胡塞称沙特所有红海港口都是目标，联军称打击拉斯伊萨港（I2）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "武装冲突｜以色列与伊朗",
+        "新出现（#4、I3）",
+        "美国务院绕过国会非正式审查推进对以军售（#4）；特朗普将与以色列总理谈重启打击伊朗的考虑（I3）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "武装冲突｜黎巴嫩",
+        "持平（I4）",
+        "以军称在黎南部打死两名真主党成员（I4）",
+        "来源未提及"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 3,
+     "r": "gl",
+     "title": "李在明会见特朗普，特朗普称谈不拢就撤驻韩美军",
+     "grade": "high",
+     "basis": "两源一致",
+     "credReason": "Korea Herald、Korea Times、半岛电视台三家对特朗普的撤军表态一致；白宫和韩国总统府原文未打开；核潜艇诉求只有 Korea Herald 提到。",
+     "tags": [
+      "韩国",
+      "贸易逆差",
+      "半导体"
+     ],
+     "tagsA": [
+      "美元"
+     ],
+     "body": "韩国总统李在明与特朗普 19日（北京时间上午）在海湖庄园会晤。特朗普称「我们不能允许他们有 900 亿美元的贸易逆差，同时还为他们的军队付钱」，「希望能谈出结果，如果谈不成，我们就得离开」，并要求恢复每年 30 亿美元的防务费分担协议，未达成。韩国国家安保室长魏圣洛称，双方同意就贸易逆差问题继续磋商、加快造船合作；李在明要求加快核动力潜艇等磋商，并称「我们将自己保卫大韩民国」。",
+     "why": {
+      "an": false,
+      "text": "据 Korea Times 援引韩方官员，逆差扩大主要因韩国芯片出口，特朗普同时要求韩方扩大半导体投资；撤军表态把贸易逆差与安全安排挂钩。"
+     },
+     "sources": [
+      {
+       "name": "Korea Herald",
+       "kind": "独立媒体",
+       "time": "12月19日 12:06",
+       "url": "https://www.koreaherald.com/article/10974699"
+      },
+      {
+       "name": "The Korea Times",
+       "kind": "独立媒体",
+       "time": "12月19日 14:35",
+       "url": "https://www.koreatimes.co.kr/foreignaffairs/20261219/trump-urges-korea-to-expand-chip-investment-to-narrow-90-bil-trade-deficit-seoul-official"
+      },
+      {
+       "name": "半岛电视台（Al Jazeera）",
+       "kind": "独立媒体",
+       "time": "12月19日",
+       "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+      }
+     ],
+     "quote": "\"We can't allow them to have a $90 billion trade deficit and in addition to that we pay for their military.\" \"Hopefully we can work something out. And if we can't, we'll have to leave.\" (Korea Herald); \"We will defend the Republic of Korea ourselves.\" (Al Jazeera)",
+     "diff": "半岛电视台描述撤军时用 will、正文用 could，措辞强度有出入；阿拉斯加液化天然气投资只见 Korea Times，韩方官员称处于初步审查阶段。",
+     "cred": 85
+    },
+    {
+     "type": "item",
+     "n": 4,
+     "r": "gl",
+     "title": "美国务院绕过国会非正式审查推进对以军售",
+     "grade": "mid",
+     "basis": "细节有出入",
+     "credReason": "半岛电视台和以色列时报两家都报道绕过国会审查、规模约 70 亿美元，但金额口径不一；国务院原文未打开。",
+     "tags": [
+      "以色列",
+      "军售"
+     ],
+     "tagsA": [
+      "军工"
+     ],
+     "body": "据半岛电视台，美国国务院 18日正式通知国会一批对以色列军售，绕过参众两院外委会两党首席议员的非正式审查；国务院称 13 宗军售涉及 4 国、合计 77 亿美元，并称已与国会充分磋商。参议员沙欣、众议员米克斯表示反对。以色列时报称特朗普政府推进约 70 亿美元对以军售，国会民主党人反对。",
+     "why": {
+      "an": false,
+      "text": "据半岛电视台，通知时间恰在国会节日休会前；大额军售在美伊谈判停滞时推进，与中东局势的走向相关。"
+     },
+     "sources": [
+      {
+       "name": "半岛电视台（Al Jazeera）",
+       "kind": "独立媒体",
+       "time": "12月19日",
+       "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel"
+      },
+      {
+       "name": "以色列时报（Times of Israel）",
+       "kind": "独立媒体",
+       "time": "12月19日",
+       "url": "https://www.timesofisrael.com/liveblog-december-19-2026/"
+      }
+     ],
+     "diff": "金额：半岛电视台标题写近 70 亿美元、链接写 60 亿美元、国务院口径 77 亿美元（4 国合计）；以色列时报写 70 亿美元。",
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "I1",
+     "r": "gl",
+     "grade": "mid",
+     "basis": "两源一致",
+     "text": "特朗普在与李在明会晤时称，计划明年某个时候会见朝鲜领导人金正恩（#3）。",
+     "reason": "Korea Herald、半岛电视台两家一致；属意向表态，无日程、无朝方回应。",
+     "source": {
+      "name": "半岛电视台",
+      "time": "19日",
+      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "I2",
+     "r": "gl",
+     "grade": "low",
+     "basis": "一方说法",
+     "text": "也门胡塞武装称「沙特所有红海港口都是目标」，威胁报复沙特主导的联军对拉斯伊萨港的打击；联军称打击了该港的胡塞船只和补给。",
+     "reason": "仅半岛电视台直播页，双方各自说法，无法独立核实。",
+     "source": {
+      "name": "半岛电视台直播",
+      "time": "19日",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+     },
+     "cred": 40
+    },
+    {
+     "type": "flash",
+     "id": "I3",
+     "r": "gl",
+     "grade": "mid",
+     "basis": "单一来源",
+     "text": "据以色列时报，特朗普将与以色列总理艾森科特会晤，希望听取以方对重启打击伊朗的考虑，议程含沙以关系正常化；会晤日期未见报道。",
+     "reason": "仅以色列时报直播页摘要，正文未读到。",
+     "source": {
+      "name": "以色列时报直播",
+      "time": "19日",
+      "url": "https://www.timesofisrael.com/liveblog-december-19-2026/"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "I4",
+     "r": "gl",
+     "grade": "low",
+     "basis": "一方说法",
+     "text": "以军称在黎巴嫩南部空袭打死两名真主党人员。",
+     "reason": "仅以色列时报直播页摘要，为以军说法。",
+     "source": {
+      "name": "以色列时报直播",
+      "time": "19日",
+      "url": "https://www.timesofisrael.com/liveblog-december-19-2026/"
+     },
+     "cred": 40
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 5,
+     "r": "cn",
+     "title": "世界人工智能合作组织正式投入实体化运行",
+     "grade": "high",
+     "basis": "官方原文",
+     "credReason": "外交部新闻稿、王毅致辞全文和六项举措三篇原文均已打开，内容一致；首任秘书长姓名、成员国数量原文未给。",
+     "tags": [
+      "人工智能",
+      "AI 治理"
+     ],
+     "tagsA": [
+      "开源大模型"
+     ],
+     "body": "王毅 19日在上海出席世界人工智能合作组织理事会全体会议并致辞，宣布该组织当天正式投入实体化运行，称其为人工智能领域首个政府间国际组织。会议通过理事会议事规则、秘书处工作条例和财务条例，任命首任秘书长，300 余人出席。王毅发布中方六项支持举措，包括支持成员国部署、训练主权大模型并共建开源生态，为成员国人工智能发展提供融资和援助，优先提供专题研修名额，推动气象智能预警方案「妈祖」优先落地。",
+     "why": {
+      "an": false,
+      "text": "据外交部，中国作为东道国将提供全力支持；该组织是中方推动人工智能全球治理的机构载体，后续看成员国范围和融资规模。"
+     },
+     "sources": [
+      {
+       "name": "外交部",
+       "kind": "官方",
+       "time": "12月19日 18:41",
+       "url": "https://www.mfa.gov.cn/web/wjbzhd/202612/t20261219_12082967.shtml"
+      },
+      {
+       "name": "外交部（王毅致辞全文）",
+       "kind": "官方",
+       "time": "12月19日 19:17",
+       "url": "https://www.mfa.gov.cn/web/wjbzhd/202612/t20261219_12082971.shtml"
+      },
+      {
+       "name": "外交部（六项举措）",
+       "kind": "官方",
+       "time": "12月19日 20:49",
+       "url": "https://www.mfa.gov.cn/web/wjbzhd/202612/t20261219_12082983.shtml"
+      }
+     ],
+     "cred": 85
+    },
+    {
+     "type": "item",
+     "n": 6,
+     "r": "gl",
+     "title": "Anthropic 称下一代 Opus 起拒绝协助大模型预训练研究",
+     "grade": "mid",
+     "basis": "原文转述",
+     "credReason": "仅 IT之家一家报道，转述 Anthropic 18日博文；Anthropic 原文未打开。",
+     "tags": [
+      "人工智能",
+      "Anthropic"
+     ],
+     "tagsA": [
+      "AI 安全"
+     ],
+     "body": "据 IT之家，Anthropic 联合创始人 Sam McCandlish 在 18日博文中宣布，从下一代 Opus 模型起，Claude 将屏蔽大语言模型预训练相关研究（预训练数据、分词器、模型架构、优化器、扩展规律等），覆盖所有模型规模；金融模型、推荐系统、反欺诈等非大语言模型工作不受影响，被拦截任务自动回退到较早模型。Anthropic 称措施为自愿，支持对所有前沿开发者设约 60—90 天的等待期。",
+     "why": {
+      "an": false,
+      "text": "据 IT之家转述，Anthropic 称算力倍增器「一旦扩散就无法收回」；头部公司自设能力扩散限制，是前沿 AI 安全治理的新做法，可能影响依赖其模型做研发的开发者。"
+     },
+     "sources": [
+      {
+       "name": "IT之家",
+       "kind": "独立媒体",
+       "time": "12月19日 11:20",
+       "url": "https://www.ithome.com/1/044/408.htm"
+      }
+     ],
+     "cred": 65
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "title": "其他要闻",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 7,
+     "r": "gl",
+     "title": "厄瓜多尔西部洪灾至少 11 人死亡、12 人失踪",
+     "grade": "mid",
+     "basis": "单一来源",
+     "credReason": "伤亡数字只有半岛电视台一家，为初步通报；GDACS 只证实有厄瓜多尔洪水事件（绿色）。",
+     "tags": [
+      "灾害",
+      "厄尔尼诺"
+     ],
+     "tagsA": [],
+     "body": "据半岛电视台，厄瓜多尔西部圣维森特、曼塔洪灾至少 11 人死亡（圣维森特 9 人、曼塔 2 人），圣维森特 12 人失踪（当地消防部门负责人）；总统诺沃亚宣布紧急状态。该报称自 8月29日以来厄瓜多尔已有 74 人死于厄尔尼诺相关灾害。GDACS 18日列出厄瓜多尔洪水，警报为绿色。",
+     "why": {
+      "an": false,
+      "text": "据半岛电视台，灾害与厄尔尼诺相关；国家宣布紧急状态，伤亡为初步通报，可能继续变化。"
+     },
+     "sources": [
+      {
+       "name": "半岛电视台（Al Jazeera）",
+       "kind": "独立媒体",
+       "time": "12月19日",
+       "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
+      },
+      {
+       "name": "GDACS",
+       "kind": "官方",
+       "time": "12月18日 19:35",
+       "url": "https://www.gdacs.org/xml/rss.xml"
+      }
+     ],
+     "cred": 65
+    }
+   ]
+  }
+ ],
+ "ahead": {
+  "rows": [
+   {
+    "when": "20—21日",
+    "date": "2026-12-20",
+    "r": "cn",
+    "what": "王毅主持第七次中国—中亚外长会晤（上期预告）",
+    "watch": "会晤成果与第三届中国—中亚峰会日期"
+   },
+   {
+    "when": "21日（一）",
+    "date": "2026-12-21",
+    "r": "cn",
+    "what": "A 股、港股恢复交易；上证 REITs 全收益指数和价格指数发布",
+    "watch": "成交能否回到 1.5 万亿元以上；汽车板块对召回的反应（#2）"
+   },
+   {
+    "when": "21日（一）",
+    "date": "2026-12-21",
+    "r": "gl",
+    "what": "Anthropic 等 5 家纳入纳指 100 生效；日本央行 1.5% 政策利率生效",
+    "watch": "日元与科技股走势"
+   },
+   {
+    "when": "21—22日",
+    "date": "2026-12-21",
+    "r": "cn",
+    "what": "华发集团两笔债券到期（F5）",
+    "watch": "本息已划转，看是否如期兑付"
+   },
+   {
+    "when": "22日（二）",
+    "date": "2026-12-22",
+    "r": "cn",
+    "what": "宇隆科技申购（F6）",
+    "watch": "拟发行 1.29 亿股，募资 10.87 亿元"
+   },
+   {
+    "when": "22日（二）",
+    "date": "2026-12-22",
+    "r": "gl",
+    "what": "美国 12月谘商会消费者信心指数；澳洲联储会议纪要",
+    "watch": "来源未给预期"
+   },
+   {
+    "when": "23日（三）21:30",
+    "date": "2026-12-23",
+    "r": "gl",
+    "what": "美国三季度 GDP 第三次估计、11月个人收入与支出（PCE）；耐用品订单、新屋销售同日",
+    "watch": "通胀是否支持 1月加息定价"
+   },
+   {
+    "when": "24日（四）",
+    "date": "2026-12-24",
+    "r": "gl",
+    "what": "美国初请失业金；SIFMA 建议美债提前至北京时间 25日 03:00 收市；美国联邦机构放假",
+    "watch": "假日前流动性"
+   },
+   {
+    "when": "25日（五）",
+    "date": "2026-12-25",
+    "r": "gl",
+    "what": "圣诞节，美股休市，SIFMA 建议美、英、日债市休市",
+    "watch": ""
+   }
+  ],
+  "more": "1月1日伊朗霍尔木兹禁令（上期预告）；1月美联储议息会议。"
+ },
+ "threads": [
+  {
+   "no": "①",
+   "name": "美联储政策路径与美债利率",
+   "r": "gl",
+   "new": false,
+   "verdict": "判断不变",
+   "grade": "mid",
+   "text": "本时段无新进展。日本央行加息至 1.5%（#5）；威廉姆斯称政策需更具限制性，investingLive 称市场定价 1月加息概率约 85%（M1）；10 年期美债约 4.98%（#4）（12月19日 · 每日晨报）。",
+   "next": "23日美国 PCE 和三季度 GDP 终值；1月 FOMC 会议。",
+   "flip": "若通胀数据回落、官员淡化继续加息，则判断减弱；若收益率升破 5%，高久期资产承压加重。",
+   "conf": 55
+  },
+  {
+   "no": "②",
+   "name": "中东冲突 → 油价 → 通胀",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "grade": "low",
+   "text": "胡塞称沙特所有红海港口都是目标（I2）；特朗普将与以色列总理谈重启打击伊朗的考虑（I3）（12月20日 · 每日晨报）。",
+   "next": "1月1日伊朗霍尔木兹禁令生效（沿用）；特朗普与以色列总理会晤（I3）。",
+   "flip": "若航运中断、WTI 回到 85 美元以上，则传导增强；若美伊谈判恢复，则减弱。",
+   "conf": 30
+  },
+  {
+   "no": "③",
+   "name": "AI 资本开支与信用",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "grade": "mid",
+   "text": "Anthropic 称下一代 Opus 起拒绝协助大模型预训练研究（#6）；世界人工智能合作组织投入运行（#5）（12月20日 · 每日晨报）。",
+   "next": "21日 Anthropic 纳入纳指 100（沿用）；英伟达 1月董事作证（沿用）。",
+   "flip": "若存储股继续下跌并拖累芯片指数，则对 AI 需求的担忧上升；若涨势继续扩散，则缓和。",
+   "conf": 55
+  },
+  {
+   "no": "④",
+   "name": "中国稳增长与资本市场开放",
+   "r": "cn",
+   "new": true,
+   "verdict": "判断不变",
+   "grade": "mid",
+   "text": "11月全社会用电量同比增 4.3%、较前两月回升（F2）；国铁 11月日均装车创新高（F3）（12月20日 · 每日晨报）。",
+   "next": "21日成交能否回到 1.5 万亿元以上（沿用）；年末央行投放。",
+   "flip": "若成交继续萎缩、恒指连跌延续，则判断减弱；若稳市措施落地且成交放大，则增强。",
+   "conf": 55
+  },
+  {
+   "no": "⑥",
+   "name": "美国中期选举及选后政策",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "grade": "mid",
+   "text": "特朗普把对韩 900 亿美元逆差与驻韩美军挂钩，要求扩大对美芯片投资（#3）（12月20日 · 每日晨报）。",
+   "next": "美韩贸易逆差后续磋商；芯片位置验证规则正式文本（沿用）。",
+   "flip": "若出现新关税或出口管制，则风险偏好受压；若贸易休战延期获美方确认，则缓和。",
+   "conf": 55
+  }
+ ],
+ "impacts": [
+  {
+   "title": "美韩贸易与安全挂钩",
+   "r": "gl",
+   "grade": "low",
+   "basis": "一是特朗普以 900 亿美元逆差为由称谈不拢就撤驻韩美军，并要求恢复每年 30 亿美元防务费分担（#3）；二是据韩方官员，逆差扩大主要因芯片出口，美方要求扩大半导体投资（#3）。",
+   "effect": "若美方继续把安全安排与贸易挂钩，韩国对美芯片投资和出口安排可能面临追加谈判，存储链的政策不确定性上升；以下传导是简报的分析，来源未提。",
+   "contra": "双方同意继续磋商、加快造船合作（#3），表态可能主要是谈判筹码。",
+   "signals": "美韩后续磋商是否出现关税或投资承诺；韩元和韩国芯片股周一表现。",
+   "conf": 30
+  },
+  {
+   "title": "国内监管与 A 股周一开盘",
+   "r": "cn",
+   "grade": "low",
+   "basis": "一是三部门联合通报车辆设计缺陷，江淮召回 2.5 万辆（#2）；二是 11月用电量同比增 4.3%，较前两月回升（F2）；三是下周解禁市值 392 亿元（F6）。",
+   "effect": "召回和联合通报可能使智能汽车板块关注安全合规成本；用电量回升对工业需求预期偏正面；以下传导是简报的分析，来源未提。",
+   "contra": "江淮称召回对当期业绩无重大影响（#2），市场影响可能有限。",
+   "signals": "21日汽车板块和两市成交额；12月 PMI 能否延续用电量回升。",
+   "conf": 30
+  }
+ ],
+ "notes": "A 股、港股、美股周末休市，行情为 18日收盘；SOFR 为 17日数值。只有单一来源或尚未证实的重要事项：Anthropic 预训练研究限制（#6，仅一家转述）、厄瓜多尔洪灾伤亡（#7，初步通报）、特朗普与以色列总理会晤（I3）。还没有结果的事件：美韩贸易逆差磋商；中国—中亚外长会晤。英文引语为简报译文，原文在各条「来源与原文」里。"
+}
