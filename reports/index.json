@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-22",
+  "title": "每日晨报 · 12月22日 周二",
+  "lead": "美国会两院通过芯片出口管制法案，送交特朗普签署，目前尚未成法。",
+  "asOf": "2026-12-22T08:06+08:00",
+  "counts": {
+   "items": 20,
+   "flash": 11,
+   "high": 11,
+   "mid": 19,
+   "low": 1
+  },
+  "files": {
+   "issue": "2026-12-22/issue.json",
+   "page": "2026-12-22/page.html",
+   "full": "2026-12-22/full.md",
+   "glance": "2026-12-22/glance.md",
+   "pdfFull": "2026-12-22/full.pdf",
+   "pdfGlance": "2026-12-22/glance.pdf",
+   "poster": "2026-12-22/glance.png",
+   "script": "2026-12-22/audio.txt",
+   "audio": "2026-12-22/audio.mp3",
+   "audioShort": "2026-12-22/audio-short.mp3",
+   "scriptShort": "2026-12-22/audio-short.txt"
+  },
+  "audioSec": 404,
+  "audioShortSec": 165
+ },
+ {
   "date": "2026-12-21",
   "title": "每日晨报 · 12月21日 周一",
   "lead": "韩文秀称地方隐性债务 2028 年底前清零、融资平台 2027 年 6 月底前退出，明年提高养老金。",
