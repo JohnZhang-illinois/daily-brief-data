@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-23",
+  "title": "每日晨报 · 12月23日 周三",
+  "lead": "美股四连升中断，费城半导体约跌 4.6%，英伟达跌 4.6%。",
+  "asOf": "2026-12-23T08:07+08:00",
+  "counts": {
+   "items": 14,
+   "flash": 17,
+   "high": 5,
+   "mid": 25,
+   "low": 1
+  },
+  "files": {
+   "issue": "2026-12-23/issue.json",
+   "page": "2026-12-23/page.html",
+   "full": "2026-12-23/full.md",
+   "glance": "2026-12-23/glance.md",
+   "pdfFull": "2026-12-23/full.pdf",
+   "pdfGlance": "2026-12-23/glance.pdf",
+   "poster": "2026-12-23/glance.png",
+   "script": "2026-12-23/audio.txt",
+   "audio": "2026-12-23/audio.mp3",
+   "audioShort": "2026-12-23/audio-short.mp3",
+   "scriptShort": "2026-12-23/audio-short.txt"
+  },
+  "audioSec": 384,
+  "audioShortSec": 159
+ },
+ {
   "date": "2026-12-22",
   "title": "每日晨报 · 12月22日 周二",
   "lead": "美国会两院通过芯片出口管制法案，送交特朗普签署，目前尚未成法。",
