@@ -1,0 +1,1626 @@
+{
+ "schema": 1,
+ "date": "2026-12-25",
+ "title": "每日晨报 · 12月25日 周五",
+ "asOf": "2026-12-25T08:05+08:00",
+ "from": "2026-12-24T07:55+08:00",
+ "lead": {
+  "open": "先看芯片股：特朗普称会签署芯片出口管制法案（#7），消息在 A 股昨天收市后才出现，费城半导体指数收跌 0.9%（#5）。支撑来自另一面，商务部确认中美经贸安排延长半年（#8），人民币夜盘升至 6.6785（#3）。今天港股、美股休市，没有南向资金；A 股昨天成交已缩到 1.21 万亿元（#1），量能是主要看点。",
+  "an": true,
+  "top": [
+   {
+    "ref": 7,
+    "r": "gl",
+    "text": "特朗普称会签署芯片出口管制法案；外交部此前表示，若落地必将坚决反制。",
+    "tags": [
+     "芯片"
+    ],
+    "tagsA": [
+     "A 股"
+    ]
+   },
+   {
+    "ref": 8,
+    "r": "cn",
+    "text": "商务部确认，中美经贸安排延长至 2027年7月10日。",
+    "tags": [
+     "中美关系"
+    ],
+    "tagsA": [
+     "出口链"
+    ]
+   },
+   {
+    "ref": 3,
+    "r": "cn",
+    "text": "在岸人民币夜盘收报 6.6785，较上一交易日升 255 点。",
+    "tags": [
+     "人民币"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 1,
+    "r": "cn",
+    "text": "A 股缩量收涨，机器人领涨，三市成交约 1.21 万亿元。",
+    "tags": [
+     "A 股"
+    ],
+    "tagsA": []
+   },
+   {
+    "ref": 5,
+    "r": "gl",
+    "text": "标普 500 涨 0.71%，费城半导体指数逆势跌 0.9%。",
+    "tags": [
+     "美股"
+    ],
+    "tagsA": []
+   }
+  ]
+ },
+ "markets": {
+  "note": "A 股为 24日收盘；港股为 24日半日市；美股 24日提前收市",
+  "rows": [
+   {
+    "id": "sse",
+    "name": "上证指数",
+    "r": "cn",
+    "unit": "点",
+    "last": 3583.72,
+    "chgPct": 0.14,
+    "dir": 1,
+    "time": "2026-12-24T15:00+08:00",
+    "timeText": "24日收盘",
+    "stale": false,
+    "source": {
+     "name": "中证指数公司、21经济网",
+     "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000001&startDate=20261222&endDate=20261225"
+    }
+   },
+   {
+    "id": "szse",
+    "name": "深证成指",
+    "r": "cn",
+    "unit": "点",
+    "last": 10478.06,
+    "chgPct": 0.39,
+    "dir": 1,
+    "time": "2026-12-24T15:00+08:00",
+    "timeText": "24日收盘",
+    "stale": false,
+    "source": {
+     "name": "21经济网",
+     "url": "https://www.21jingji.com/article/20261224/herald/d6b4d7617fb0dee16a7e184dc62b20f8.html"
+    }
+   },
+   {
+    "id": "chinext",
+    "name": "创业板指",
+    "r": "cn",
+    "unit": "点",
+    "last": 2238.04,
+    "chgPct": 0.48,
+    "dir": 1,
+    "time": "2026-12-24T15:00+08:00",
+    "timeText": "24日收盘",
+    "stale": false,
+    "source": {
+     "name": "21经济网",
+     "url": "https://www.21jingji.com/article/20261224/herald/d6b4d7617fb0dee16a7e184dc62b20f8.html"
+    }
+   },
+   {
+    "id": "star50",
+    "name": "科创 50",
+    "r": "cn",
+    "unit": "点",
+    "last": 1263.06,
+    "chgPct": 1.35,
+    "dir": 1,
+    "time": "2026-12-24T15:00+08:00",
+    "timeText": "24日收盘",
+    "stale": false,
+    "source": {
+     "name": "中证指数公司",
+     "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000688&startDate=20261222&endDate=20261225"
+    }
+   },
+   {
+    "id": "csi300",
+    "name": "沪深 300",
+    "r": "cn",
+    "unit": "点",
+    "last": 3929.5,
+    "chgPct": 0.0,
+    "dir": 0,
+    "time": "2026-12-24T15:00+08:00",
+    "timeText": "24日收盘",
+    "stale": false,
+    "source": {
+     "name": "中证指数公司",
+     "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000300&startDate=20261222&endDate=20261225"
+    }
+   },
+   {
+    "id": "turnover",
+    "name": "三市成交额",
+    "r": "cn",
+    "unit": "",
+    "dir": -1,
+    "time": "2026-12-24T15:00+08:00",
+    "timeText": "24日",
+    "stale": false,
+    "source": {
+     "name": "21经济网、同花顺",
+     "url": "https://www.21jingji.com/article/20261224/herald/d6b4d7617fb0dee16a7e184dc62b20f8.html"
+    },
+    "note": "沪深京合计；同花顺为 12058 亿元",
+    "lastText": "12060 亿元",
+    "chgText": "-1132 亿元"
+   },
+   {
+    "id": "hsi",
+    "name": "恒生指数",
+    "r": "cn",
+    "unit": "点",
+    "last": 22697.41,
+    "chgPct": 0.46,
+    "dir": 1,
+    "time": "2026-12-24T12:10+08:00",
+    "timeText": "24日半日市收盘",
+    "stale": false,
+    "source": {
+     "name": "新华社、香港电台",
+     "url": "https://cj.sina.com.cn/articles/view/1699432410/654b47da02001ypzz"
+    }
+   },
+   {
+    "id": "hstech",
+    "name": "恒生科技",
+    "r": "cn",
+    "unit": "点",
+    "last": 3621.78,
+    "chgPct": 0.81,
+    "dir": 1,
+    "time": "2026-12-24T12:10+08:00",
+    "timeText": "24日半日市收盘",
+    "stale": false,
+    "source": {
+     "name": "新华社、香港电台",
+     "url": "https://cj.sina.com.cn/articles/view/1699432410/654b47da02001ypzz"
+    }
+   },
+   {
+    "id": "hscei",
+    "name": "国企指数",
+    "r": "cn",
+    "unit": "点",
+    "last": 7748.94,
+    "chgPct": 0.55,
+    "dir": 1,
+    "time": "2026-12-24T12:10+08:00",
+    "timeText": "24日半日市收盘",
+    "stale": false,
+    "source": {
+     "name": "新华社",
+     "url": "https://cj.sina.com.cn/articles/view/1699432410/654b47da02001ypzz"
+    }
+   },
+   {
+    "id": "southbound",
+    "name": "南向资金",
+    "r": "cn",
+    "unit": "亿港元",
+    "last": 6.64,
+    "dir": 1,
+    "time": "2026-12-24T12:10+08:00",
+    "timeText": "24日",
+    "stale": false,
+    "source": {
+     "name": "港交所每日统计，计算值",
+     "url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261224e.js"
+    },
+    "note": "净买入：沪、深港通南向买入合计 253.69 亿港元，卖出合计 247.05 亿港元；半日市"
+   },
+   {
+    "id": "cnyfix",
+    "name": "人民币中间价",
+    "r": "cn",
+    "unit": "",
+    "last": 6.704,
+    "dir": 1,
+    "time": "2026-12-24T09:15+08:00",
+    "timeText": "24日",
+    "stale": false,
+    "source": {
+     "name": "中国外汇交易中心",
+     "url": "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/fx/ccpr.json"
+    },
+    "note": "美元兑人民币，23日为 6.7081",
+    "chgText": "调升 41 个基点"
+   },
+   {
+    "id": "cny",
+    "name": "在岸人民币",
+    "r": "cn",
+    "unit": "",
+    "last": 6.6785,
+    "dir": 1,
+    "time": "2026-12-25T03:00+08:00",
+    "timeText": "25日 03:00 夜盘收盘",
+    "stale": false,
+    "source": {
+     "name": "同花顺",
+     "url": "http://stock.10jqka.com.cn/20261225/c683253760.shtml"
+    },
+    "note": "外汇交易中心同时点报价 买 6.67850 / 卖 6.67970",
+    "chgText": "升 255 点"
+   },
+   {
+    "id": "cnh",
+    "name": "离岸人民币",
+    "r": "cn",
+    "unit": "",
+    "last": 6.6809,
+    "dir": 1,
+    "time": "2026-12-25T03:00+08:00",
+    "timeText": "25日夜盘收盘",
+    "stale": false,
+    "source": {
+     "name": "星岛",
+     "url": "https://m.stnn.cc/detail/6b2d9bf88f9d2b19ddc8a184.html"
+    },
+    "chgText": "升 282 点"
+   },
+   {
+    "id": "dr007",
+    "name": "DR007（银行间存款类机构 7 天回购定盘利率 FDR007）",
+    "r": "cn",
+    "unit": "%",
+    "last": 1.25,
+    "dir": -1,
+    "time": "2026-12-24T11:30+08:00",
+    "timeText": "24日 11:30",
+    "stale": false,
+    "source": {
+     "name": "中国外汇交易中心",
+     "url": "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/currency/fdr.json"
+    },
+    "chgText": "-1bp"
+   },
+   {
+    "id": "hxc",
+    "name": "纳斯达克中国金龙指数",
+    "r": "cn",
+    "unit": "",
+    "chgPct": 2.03,
+    "dir": 1,
+    "time": "2026-12-25T02:00+08:00",
+    "timeText": "美东 24日收盘",
+    "stale": false,
+    "source": {
+     "name": "财联社早报",
+     "url": "https://finance.eastmoney.com/a/202612253963737182.html"
+    },
+    "note": "来源未给点位"
+   },
+   {
+    "id": "spx",
+    "name": "标普 500",
+    "r": "gl",
+    "unit": "点",
+    "last": 7431,
+    "chgPct": 0.71,
+    "dir": 1,
+    "time": "2026-12-25T02:00+08:00",
+    "timeText": "美东 24日收盘",
+    "stale": false,
+    "source": {
+     "name": "TheStreet、Investrade",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+    },
+    "note": "点位为来源取整值"
+   },
+   {
+    "id": "ixic",
+    "name": "纳斯达克综合",
+    "r": "gl",
+    "unit": "点",
+    "last": 25187,
+    "chgPct": 0.63,
+    "dir": 1,
+    "time": "2026-12-25T02:00+08:00",
+    "timeText": "美东 24日收盘",
+    "stale": false,
+    "source": {
+     "name": "Investrade、财联社早报",
+     "url": "https://www.investrade.com/market-review-december-24-2026/"
+    },
+    "note": "点位为来源取整值"
+   },
+   {
+    "id": "dji",
+    "name": "道琼斯",
+    "r": "gl",
+    "unit": "点",
+    "last": 50538,
+    "chgPct": 0.86,
+    "dir": 1,
+    "time": "2026-12-25T02:00+08:00",
+    "timeText": "美东 24日收盘",
+    "stale": false,
+    "source": {
+     "name": "Investrade、财联社早报",
+     "url": "https://www.investrade.com/market-review-december-24-2026/"
+    },
+    "note": "点位为来源取整值"
+   },
+   {
+    "id": "ndx",
+    "name": "纳斯达克 100",
+    "r": "gl",
+    "unit": "",
+    "chgPct": 0.5,
+    "dir": 1,
+    "time": "2026-12-25T02:00+08:00",
+    "timeText": "美东 24日收盘",
+    "stale": false,
+    "source": {
+     "name": "TheStreet",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+    },
+    "note": "来源未给点位"
+   },
+   {
+    "id": "rut",
+    "name": "罗素 2000",
+    "r": "gl",
+    "unit": "点",
+    "last": 2701,
+    "chgPct": 0.47,
+    "dir": 1,
+    "time": "2026-12-25T02:00+08:00",
+    "timeText": "美东 24日收盘",
+    "stale": false,
+    "source": {
+     "name": "Investrade",
+     "url": "https://www.investrade.com/market-review-december-24-2026/"
+    },
+    "note": "点位为来源取整值"
+   },
+   {
+    "id": "vix",
+    "name": "VIX",
+    "r": "gl",
+    "unit": "点",
+    "last": 14.82,
+    "chgPct": -5.48,
+    "dir": -1,
+    "time": "2026-12-25T02:15+08:00",
+    "timeText": "美东 24日收盘",
+    "stale": false,
+    "source": {
+     "name": "Cboe",
+     "url": "https://www.cboe.com/tradable_products/vix/"
+    },
+    "note": "点位按前收 15.68 减 0.86 计算；TheStreet 写 14.83"
+   },
+   {
+    "id": "sox",
+    "name": "费城半导体",
+    "r": "gl",
+    "unit": "点",
+    "last": 9743.25,
+    "chgPct": -0.9,
+    "dir": -1,
+    "time": "2026-12-25T02:00+08:00",
+    "timeText": "美东 24日收盘",
+    "stale": false,
+    "source": {
+     "name": "纳斯达克指数页、TheStreet",
+     "url": "https://indexes.nasdaqomx.com/Index/Overview/SOX"
+    },
+    "note": "涨跌幅为计算值，对比 23日收盘 9831.26 点"
+   },
+   {
+    "id": "ust2",
+    "name": "美债 2 年",
+    "r": "gl",
+    "unit": "%",
+    "last": 4.85,
+    "dir": -1,
+    "time": "2026-12-25T02:00+08:00",
+    "timeText": "美东 24日",
+    "stale": false,
+    "source": {
+     "name": "美国财政部",
+     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+    },
+    "chgText": "-1bp"
+   },
+   {
+    "id": "ust10",
+    "name": "美债 10 年",
+    "r": "gl",
+    "unit": "%",
+    "last": 5.04,
+    "dir": 1,
+    "time": "2026-12-25T02:00+08:00",
+    "timeText": "美东 24日",
+    "stale": false,
+    "source": {
+     "name": "美国财政部",
+     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+    },
+    "note": "10 年减 2 年利差 19bp（计算值）；TheStreet 列市场报价 5.03%",
+    "chgText": "+1bp"
+   },
+   {
+    "id": "ust30",
+    "name": "美债 30 年",
+    "r": "gl",
+    "unit": "%",
+    "last": 5.43,
+    "dir": 1,
+    "time": "2026-12-25T02:00+08:00",
+    "timeText": "美东 24日",
+    "stale": false,
+    "source": {
+     "name": "美国财政部",
+     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+    },
+    "chgText": "+1bp"
+   },
+   {
+    "id": "sofr",
+    "name": "SOFR",
+    "r": "gl",
+    "unit": "%",
+    "last": 4.19,
+    "dir": 1,
+    "time": "2026-12-24T21:00+08:00",
+    "timeText": "23日（24日公布）",
+    "stale": true,
+    "source": {
+     "name": "纽约联储",
+     "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/3.json"
+    },
+    "chgText": "+2bp"
+   },
+   {
+    "id": "usdjpy",
+    "name": "美元兑日元",
+    "r": "gl",
+    "unit": "",
+    "last": 161.88,
+    "dir": 1,
+    "time": "2026-12-25T02:00+08:00",
+    "timeText": "美东 24日",
+    "stale": false,
+    "source": {
+     "name": "Investrade",
+     "url": "https://www.investrade.com/market-review-december-24-2026/"
+    },
+    "note": "仅一家来源，未注明取数时刻",
+    "chgText": "+0.12"
+   },
+   {
+    "id": "wti",
+    "name": "WTI 原油",
+    "r": "gl",
+    "unit": "美元/桶",
+    "last": 80.93,
+    "chgPct": -0.44,
+    "dir": -1,
+    "time": "2026-12-25T03:30+08:00",
+    "timeText": "美东 24日",
+    "stale": false,
+    "source": {
+     "name": "财联社早报",
+     "url": "https://finance.eastmoney.com/a/202612253963737182.html"
+    },
+    "note": "结算价；Investrade 列 2月合约 80.81 美元"
+   },
+   {
+    "id": "brent",
+    "name": "布伦特原油",
+    "r": "gl",
+    "unit": "美元/桶",
+    "last": 90.8,
+    "chgPct": 0.17,
+    "dir": 1,
+    "time": "2026-12-25T03:30+08:00",
+    "timeText": "美东 24日",
+    "stale": false,
+    "source": {
+     "name": "财联社早报",
+     "url": "https://finance.eastmoney.com/a/202612253963737182.html"
+    },
+    "note": "结算价，来源未注明合约；Investrade 写 87.94 美元、跌 0.51 美元"
+   },
+   {
+    "id": "gold",
+    "name": "黄金",
+    "r": "gl",
+    "unit": "美元/盎司",
+    "last": 3646.7,
+    "chgPct": 0.78,
+    "dir": 1,
+    "time": "2026-12-25T02:00+08:00",
+    "timeText": "美东 24日",
+    "stale": false,
+    "source": {
+     "name": "Investrade、TheStreet",
+     "url": "https://www.investrade.com/market-review-december-24-2026/"
+    },
+    "note": "2月合约结算价"
+   },
+   {
+    "id": "copper",
+    "name": "沪铜 2702",
+    "r": "cn",
+    "unit": "元/吨",
+    "last": 91870,
+    "chgPct": 0.97,
+    "dir": 1,
+    "time": "2026-12-24T15:00+08:00",
+    "timeText": "24日收盘",
+    "stale": false,
+    "source": {
+     "name": "上海期货交易所",
+     "url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261224.dat"
+    },
+    "note": "较前结算价涨 880 元；当日结算价 91340"
+   },
+   {
+    "id": "n225",
+    "name": "日经 225",
+    "r": "gl",
+    "unit": "点",
+    "last": 60615.39,
+    "chgPct": 0.7,
+    "dir": 1,
+    "time": "2026-12-24T14:30+08:00",
+    "timeText": "24日收盘",
+    "stale": false,
+    "source": {
+     "name": "日经指数官网",
+     "url": "https://indexes.nikkei.co.jp/en/nkave"
+    }
+   }
+  ]
+ },
+ "today": [
+  {
+   "when": "开盘",
+   "r": "cn",
+   "text": "A 股照常交易，首次反映特朗普对芯片法案的表态（#7）"
+  },
+  {
+   "when": "上午",
+   "r": "cn",
+   "text": "央行开展 2000 亿元一年期 MLF，本月净回笼 2000 亿元（F1）"
+  },
+  {
+   "when": "全天",
+   "r": "gl",
+   "text": "圣诞节，美股、港股休市"
+  }
+ ],
+ "sections": [
+  {
+   "id": "cn",
+   "title": "中国市场与政策",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 1,
+     "r": "cn",
+     "title": "A 股缩量收涨，机器人板块领涨",
+     "grade": "high",
+     "basis": "两源一致",
+     "credReason": "涨跌幅和缩量额 21 经济网与同花顺一致，上证、科创 50 另有中证指数公司数据；深证成指和创业板指点位仅 21 经济网一家。",
+     "tags": [
+      "A 股",
+      "机器人"
+     ],
+     "tagsA": [],
+     "body": "24日上证指数涨 0.14%，深证成指涨 0.39%，创业板指涨 0.48%，科创 50 涨 1.35%，超 2900 只个股上涨。机器人、汽车零部件、医疗服务领涨，绿的谐波涨超 10%，雷赛智能涨停；酒店餐饮、稀土、白酒领跌。沪深京成交约 1.21 万亿元，比前一日少 1132 亿元。",
+     "why": {
+      "an": true,
+      "text": "中美休战延期的消息下，指数止跌但成交继续萎缩，还不能说明增量资金回来；若成交跟不上，则反弹容易停在机器人等题材上。"
+     },
+     "sources": [
+      {
+       "name": "21经济网",
+       "kind": "独立媒体",
+       "time": "12月24日 15:07",
+       "url": "https://www.21jingji.com/article/20261224/herald/d6b4d7617fb0dee16a7e184dc62b20f8.html"
+      },
+      {
+       "name": "同花顺涨停复盘",
+       "kind": "独立媒体",
+       "time": "12月24日 15:44",
+       "url": "http://yuanchuang.10jqka.com.cn/20261224/c683232214.shtml"
+      },
+      {
+       "name": "中证指数公司",
+       "kind": "官方",
+       "time": "12月24日",
+       "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000001&startDate=20261222&endDate=20261225"
+      }
+     ],
+     "data": "上证指数 3583.72 点；深证成指 10478.06 点；创业板指 2238.04 点；科创 50 1263.06 点；沪深 300 3929.50 点，持平。",
+     "cred": 85
+    },
+    {
+     "type": "item",
+     "n": 2,
+     "r": "cn",
+     "title": "恒指半日市涨 0.46%，本周涨 3.1%",
+     "grade": "high",
+     "basis": "两源一致",
+     "credReason": "恒指、恒生科技和成交额新华社与香港电台一致；国企指数仅新华社一家；南向资金为港交所原始数据计算。",
+     "tags": [
+      "港股",
+      "腾讯",
+      "联想"
+     ],
+     "tagsA": [
+      "南向资金"
+     ],
+     "body": "24日平安夜半日市，恒生指数收报 22697.41 点，涨 0.46%；恒生科技涨 0.81%，国企指数涨 0.55%，主板成交 934.03 亿港元。联想涨逾 4%，MiniMax 涨逾 7%，腾讯跌 0.44%。南向资金净买入 6.64 亿港元，此前两天为净卖出。",
+     "why": {
+      "an": false,
+      "text": "据香港电台，AI 概念、机器人、内银股和部分医药股走强，恒指结束三周跌势。"
+     },
+     "sources": [
+      {
+       "name": "新华社（新浪财经载）",
+       "kind": "独立媒体",
+       "time": "12月24日 18:17",
+       "url": "https://cj.sina.com.cn/articles/view/1699432410/654b47da02001ypzz"
+      },
+      {
+       "name": "香港电台",
+       "kind": "独立媒体",
+       "time": "12月24日 12:20",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882701-20261224.htm"
+      },
+      {
+       "name": "港交所每日统计",
+       "kind": "官方",
+       "time": "12月24日",
+       "url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261224e.js"
+      }
+     ],
+     "cred": 85
+    },
+    {
+     "type": "item",
+     "n": 3,
+     "r": "cn",
+     "title": "在岸人民币夜盘收 6.6785，升 255 点",
+     "grade": "high",
+     "basis": "两源一致",
+     "credReason": "同花顺的夜盘收盘价与外汇交易中心同时点报价（中间值 6.6791）吻合；升值原因仅一家转述。",
+     "tags": [
+      "人民币"
+     ],
+     "tagsA": [
+      "港股",
+      "航空"
+     ],
+     "body": "北京时间 25日凌晨 3 时，在岸人民币兑美元夜盘收报 6.6785，较上一交易日升 255 点；离岸人民币夜盘收报 6.6809，升 282 点。24日中间价为 6.7040，调升 41 个基点。",
+     "why": {
+      "an": false,
+      "text": "据 FXBrokerTrust 转述，升值与离岸流动性偏紧、假期前美元多头平仓、中美休战延期后美元卖盘增加有关；彭博引述的交易员称，未见中资大行大额买入美元。"
+     },
+     "sources": [
+      {
+       "name": "同花顺快讯",
+       "kind": "独立媒体",
+       "time": "12月25日 03:14",
+       "url": "http://stock.10jqka.com.cn/20261225/c683253760.shtml"
+      },
+      {
+       "name": "中国外汇交易中心",
+       "kind": "官方",
+       "time": "12月25日 03:00",
+       "url": "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/fx/rfx-sp-quot.json"
+      },
+      {
+       "name": "星岛",
+       "kind": "独立媒体",
+       "time": "12月25日",
+       "url": "https://m.stnn.cc/detail/6b2d9bf88f9d2b19ddc8a184.html"
+      },
+      {
+       "name": "FXBrokerTrust（外汇资讯网站）",
+       "kind": "独立媒体",
+       "time": "12月24日 16:01",
+       "url": "https://fxbrokertrust.com/zh-cn/insights/11744"
+      }
+     ],
+     "diff": "同一篇转述的开源证券观点认为，升值节奏可能放缓，汇率大概率回到双向波动。",
+     "cred": 85
+    },
+    {
+     "type": "item",
+     "n": 4,
+     "r": "cn",
+     "title": "潘功胜与吴清会谈，研究完善稳市机制",
+     "grade": "mid",
+     "basis": "原文转述",
+     "credReason": "澎湃刊发央行网站稿，21 财经、财联社早报一致；央行原文尚未核对。",
+     "tags": [
+      "资本市场",
+      "债券市场"
+     ],
+     "tagsA": [
+      "A 股",
+      "银行"
+     ],
+     "body": "人民银行行长潘功胜与证监会主席吴清 24日会谈，讨论用好支持资本市场的两项工具，优化中央汇金公司的类「平准基金」功能，提供充足流动性保障，并推动债券市场互联互通和协同监管。",
+     "why": {
+      "an": true,
+      "text": "在成交萎缩时两部门再提稳市机制，对银行等权重股的下行风险有托底含义；这次是讨论议题，没有宣布新额度或新工具。"
+     },
+     "sources": [
+      {
+       "name": "澎湃新闻（央行网站稿）",
+       "kind": "独立媒体",
+       "time": "12月24日 18:17",
+       "url": "https://www.thepaper.cn/newsDetail_forward_34778591"
+      },
+      {
+       "name": "21财经",
+       "kind": "独立媒体",
+       "time": "12月24日 20:02",
+       "url": "https://m.21jingji.com/article/20261224/herald/cd902de2cd0fa5101c95d44064fe26b1.html"
+      },
+      {
+       "name": "财联社早报（东方财富载）",
+       "kind": "独立媒体",
+       "time": "12月25日 07:00",
+       "url": "https://finance.eastmoney.com/a/202612253963737182.html"
+      }
+     ],
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F1",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "原文转述",
+     "text": "央行今天开展 2000 亿元一年期 MLF（中期借贷便利）操作；本月到期 4000 亿元，本月净回笼 2000 亿元。",
+     "reason": "规模两家一致，都转述央行公告；到期量仅新浪一篇，引自 Wind。",
+     "source": {
+      "name": "新浪财经",
+      "time": "24日 18:24",
+      "url": "https://finance.sina.com.cn/wm/2026-12-24/doc-inkffsni7587809.shtml"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F2",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "原文转述",
+     "text": "商务部称，今年消费品以旧换新带动相关销售超 2.4 万亿元，2027 年将优化实施机制；具体额度尚未公布。",
+     "reason": "财联社、新浪两份早报转述，商务部原文尚未核对。",
+     "source": {
+      "name": "财联社早报",
+      "time": "25日 07:00",
+      "url": "https://finance.eastmoney.com/a/202612253963737182.html"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F3",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "原文转述",
+     "text": "全国住房城乡建设工作会议提出，2027 年努力稳住房地产市场；预计 2026 年实施城市更新项目近 4.8 万个。",
+     "reason": "仅新浪早报转述，住建部原文尚未核对。",
+     "source": {
+      "name": "新浪证券早报",
+      "time": "25日 07:13",
+      "url": "https://finance.sina.com.cn/stock/y/2026-12-25/doc-inkfhyfr6607509.shtml"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F4",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "原文转述",
+     "text": "国内汽油、柴油价格自 24日 24 时起每吨分别下调 275 元、270 元。",
+     "reason": "两份早报一致，国家发展改革委原文尚未核对。",
+     "source": {
+      "name": "财联社早报",
+      "time": "25日 07:00",
+      "url": "https://finance.eastmoney.com/a/202612253963737182.html"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F5",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "原文转述",
+     "text": "盘后公告：兆易创新实控人 12月14日至 24日增持约 10.11 亿元；华发股份 110 亿元存量借款转为永续债权；ST易购收盘价首次低于 1 元。",
+     "reason": "两份早报转述，各公司公告原文尚未核对。",
+     "source": {
+      "name": "财联社早报",
+      "time": "25日 07:00",
+      "url": "https://finance.eastmoney.com/a/202612253963737182.html"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "F6",
+     "r": "cn",
+     "grade": "mid",
+     "basis": "原文转述",
+     "text": "小米拟认购约 7.79 亿港元的中创新航新股，持股比例将升至约 5.71%。",
+     "reason": "仅同花顺转载的证券报头版摘要，公告原文尚未核对。",
+     "source": {
+      "name": "同花顺（四大证券报摘要）",
+      "time": "25日",
+      "url": "http://stock.10jqka.com.cn/20261225/c683254556.shtml"
+     },
+     "cred": 65
+    }
+   ]
+  },
+  {
+   "id": "os",
+   "title": "海外宏观与市场",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "data",
+     "title": "数据",
+     "r": "gl",
+     "cols": [
+      "北京时间",
+      "指标",
+      "实际",
+      "预期（investingLive 列）",
+      "前值"
+     ],
+     "rows": [
+      {
+       "r": "gl",
+       "cells": [
+        "25日 07:30",
+        "日本 12月东京 CPI 同比",
+        "3.1%",
+        "3.1%",
+        "2.8%"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "25日 07:30",
+        "日本 12月东京核心 CPI 同比（除生鲜）",
+        "3.1%",
+        "3.2%",
+        "2.9%"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "25日 07:30",
+        "日本 12月东京 CPI 同比（除生鲜和能源）",
+        "2.6%",
+        "2.6%",
+        "2.5%"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "25日 07:30",
+        "日本 11月失业率",
+        "2.5%",
+        "2.4%",
+        "2.4%"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 5,
+     "r": "gl",
+     "title": "美股提前收市，标普涨 0.71%，费半跌 0.9%",
+     "grade": "high",
+     "basis": "两源一致",
+     "credReason": "标普点位和各指数涨跌幅两家一致；道指、纳指、罗素点位仅 Investrade，板块和个股仅 TheStreet。",
+     "tags": [
+      "美股",
+      "芯片"
+     ],
+     "tagsA": [],
+     "body": "美东 24日 13:00 提前收市，标普 500 十一个板块全部上涨，房地产涨 1.2%、通信服务涨 1.1%，可选消费仅涨 0.4%。芯片股逆势走弱：泰瑞达跌 2.7%，为标普成分股中最差，费城半导体指数跌 0.9%；英伟达仍涨 0.7%。标普成分股 438 只上涨、60 只下跌。美债 10 年期收益率升 1bp，黄金上涨，WTI 原油小跌。",
+     "why": {
+      "an": false,
+      "text": "事件：据 TheStreet，半导体指数收跌是在 NBC 报道特朗普将签署芯片出口法案（#7）之后，芯片股约拖累标普 3 点。政策信号：Investrade 称，市场对美联储 1月再加息的定价约为 85%。"
+     },
+     "sources": [
+      {
+       "name": "TheStreet",
+       "kind": "独立媒体",
+       "time": "12月25日 03:02",
+       "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+      },
+      {
+       "name": "Investrade（美国券商收盘综述）",
+       "kind": "券商观点",
+       "time": "12月24日",
+       "url": "https://www.investrade.com/market-review-december-24-2026/"
+      }
+     ],
+     "data": "道指 50538 点，涨 0.86%；标普 500 7431 点，涨 0.71%；纳指综合 25187 点，涨 0.63%；纳指 100 涨 0.5%；罗素 2000 2701 点，涨 0.47%；VIX 14.82，跌 5.48%；费城半导体 9743.25 点，约跌 0.90%（计算值）。",
+     "diff": "据 TheStreet，标普收在 11月13日以来最高，本周涨 1.8%，仍比 10月6日的纪录低约 5%。",
+     "cred": 85
+    },
+    {
+     "type": "item",
+     "n": 6,
+     "r": "gl",
+     "title": "东京核心 CPI 升至 3.1%，略低于预期",
+     "grade": "mid",
+     "basis": "原文转述",
+     "credReason": "仅 investingLive 转述日本统计数据，日本总务省原文尚未核对；植田讲话已核对日本央行原文。",
+     "tags": [
+      "日本央行",
+      "通胀"
+     ],
+     "tagsA": [
+      "日元",
+      "日债"
+     ],
+     "body": "日本 12月东京核心 CPI（除生鲜食品）同比升至 3.1%，高于前值 2.9%，低于预期的 3.2%；11月失业率升至 2.5%。日本央行行长植田和男 24日演讲重申会继续提高政策利率，并把人工智能的影响列为考虑加息时机和步伐的重要因素之一。",
+     "why": {
+      "an": true,
+      "text": "通胀仍在升但没有超预期，植田也没有给出下次加息时间；若后续数据继续走高，则日元和日债收益率更容易先反应。"
+     },
+     "sources": [
+      {
+       "name": "investingLive（外汇与宏观快讯网站）",
+       "kind": "独立媒体",
+       "time": "12月25日 07:34",
+       "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/"
+      },
+      {
+       "name": "日本央行讲话原文",
+       "kind": "官方",
+       "time": "12月24日",
+       "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261224a1.pdf"
+      }
+     ],
+     "quote": "developments surrounding AI as one of the important factors to monitor in considering the timing and pace of adjustment",
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "M1",
+     "r": "gl",
+     "grade": "mid",
+     "basis": "单一来源",
+     "text": "欧洲央行管委斯图纳拉斯称，无需对通胀上升作更强力的反应；报道称交易员认为明年首次会议按兵不动的概率约 88%。",
+     "reason": "仅 investingLive 一家，未注明讲话场合。",
+     "source": {
+      "name": "investingLive",
+      "time": "24日 17:58",
+      "url": "https://investinglive.com/central-banks/ecb-policymaker-stournaras-signals-a-pause-in-february-markets-eye-a-mid-year-rate-hike/"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "M2",
+     "r": "gl",
+     "grade": "mid",
+     "basis": "原文转述",
+     "text": "原油小幅分化：WTI 结算价 80.93 美元/桶，跌 0.44%；布伦特 90.80 美元/桶，涨 0.17%。",
+     "reason": "无一手行情页，来源为财联社、新浪早报；Investrade 列 WTI 80.81 美元、布伦特 87.94 美元，合约可能不同。",
+     "source": {
+      "name": "财联社早报",
+      "time": "25日 07:00",
+      "url": "https://finance.eastmoney.com/a/202612253963737182.html"
+     },
+     "cred": 65
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "title": "地缘与冲突",
+   "blocks": [
+    {
+     "type": "table",
+     "kind": "hot",
+     "title": "热点",
+     "r": "gl",
+     "cols": [
+      "热点",
+      "方向（分析）",
+      "最新变化",
+      "来源提到的资产"
+     ],
+     "rows": [
+      {
+       "r": "gl",
+       "cells": [
+        "制裁与管制｜中美芯片",
+        "升级（#7）",
+        "特朗普称会签署芯片出口法案；中方称若落地必将坚决反制（#7）",
+        "半导体股（TheStreet）；稀土（TrendForce）"
+       ]
+      },
+      {
+       "r": "cn",
+       "cells": [
+        "贸易摩擦｜中美关系",
+        "缓和（#8）",
+        "商务部确认经贸安排延长至明年 7月10日（#8）",
+        "人民币（FXBrokerTrust）"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "航运与能源｜红海与海湾",
+        "升级（#9）",
+        "阿曼外海油轮遇袭，两名船员失踪；霍尔木兹出口另有一船遇袭（#9）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "武装冲突｜以色列与伊朗",
+        "持平（I3、I4）",
+        "伊拉克亲伊朗武装车辆爆炸，原因说法不一（I3）；科威特称拦截无人机（I4）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "gl",
+       "cells": [
+        "武装冲突｜俄乌",
+        "持平（#10）",
+        "圣诞停火首日互指违约，但没有大规模空袭（#10）",
+        "来源未提及"
+       ]
+      },
+      {
+       "r": "cn",
+       "cells": [
+        "外交与政局｜中日关系",
+        "新出现（I1）",
+        "中方就闯使馆案判决提出严正交涉（I1）",
+        "来源未提及"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "n": 7,
+     "r": "gl",
+     "title": "特朗普称将签署芯片出口管制法案",
+     "grade": "mid",
+     "basis": "单一来源",
+     "credReason": "Axios 和 TheStreet 转述的都是 NBC 的同一次电话采访；目前没有读到已签署的消息。中方表态已核对外交部原文。",
+     "tags": [
+      "芯片",
+      "出口管制",
+      "稀土"
+     ],
+     "tagsA": [
+      "半导体设备",
+      "A 股"
+     ],
+     "body": "特朗普 24日对 NBC 说，这项法案「可能带来很多问题，但我会签」。法案将收紧对华先进 AI 芯片销售，并加强国会对出口许可的监督。TrendForce 称，他须在 1月1日前决定，不处理则自动成为法律。外交部 24日在此之前表示，若法案落地实施，中方必将坚决反制。",
+     "why": {
+      "an": true,
+      "text": "法案由悬而未决转为大概率落地，消息在 A 股收市后才出现，今天首次交易；国产替代与受限环节可能分化，稀土管制则是主要反制变量。"
+     },
+     "sources": [
+      {
+       "name": "Axios",
+       "kind": "独立媒体",
+       "time": "12月25日 02:30",
+       "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+      },
+      {
+       "name": "TheStreet",
+       "kind": "独立媒体",
+       "time": "12月25日 03:02",
+       "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+      },
+      {
+       "name": "外交部例行记者会",
+       "kind": "官方",
+       "time": "12月24日",
+       "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261224_12085866.shtml"
+      },
+      {
+       "name": "TrendForce（集邦咨询）",
+       "kind": "独立媒体",
+       "time": "12月24日",
+       "url": "https://www.trendforce.com/news/2026/12/24/news-u-s-china-extend-trade-truce-to-july-2027-but-chip-export-bill-could-reignite-trade-tensions/"
+      }
+     ],
+     "quote": "I think it's a bill that can cause lots of problems but I'm going to sign it",
+     "data": "据 TrendForce，法案要求美国盟友在 150 天内对齐芯片设备管制，并覆盖全部浸没式 DUV 光刻机型号。",
+     "diff": "据 TrendForce，中方正考虑在法案签署后扩大稀土出口管制；这一点没有中方官方确认。",
+     "cred": 65
+    },
+    {
+     "type": "item",
+     "n": 8,
+     "r": "cn",
+     "title": "商务部确认中美经贸安排延至明年 7月10日",
+     "grade": "mid",
+     "basis": "原文转述",
+     "credReason": "澎湃转载商务部网站消息，商务部原页尚未核对；与美国财长贝森特此前公布的日期一致。",
+     "tags": [
+      "中美关系"
+     ],
+     "tagsA": [
+      "出口链",
+      "人民币"
+     ],
+     "body": "商务部新闻发言人 24日表示，中美同意延长《中美吉隆坡经贸磋商联合安排》相关安排，到期日由 2027年1月10日延至 2027年7月10日。上期写明中方尚未表态，现已确认。",
+     "why": {
+      "an": false,
+      "text": "商务部称，延期将为中美经贸合作与世界经济注入更多确定性和稳定性。"
+     },
+     "sources": [
+      {
+       "name": "澎湃新闻（转载商务部网站）",
+       "kind": "独立媒体",
+       "time": "12月24日 14:05",
+       "url": "https://www.thepaper.cn/newsDetail_forward_34776819"
+      },
+      {
+       "name": "TrendForce",
+       "kind": "独立媒体",
+       "time": "12月24日",
+       "url": "https://www.trendforce.com/news/2026/12/24/news-u-s-china-extend-trade-truce-to-july-2027-but-chip-export-bill-could-reignite-trade-tensions/"
+      }
+     ],
+     "diff": "据 TrendForce，芯片出口管制不在这项安排之内。",
+     "cred": 65
+    },
+    {
+     "type": "item",
+     "n": 9,
+     "r": "gl",
+     "title": "油轮在阿曼外海遇袭，两名船员失踪",
+     "grade": "mid",
+     "basis": "原文转述",
+     "credReason": "两家媒体转述印度外交部，原文尚未核对；袭击方未定，伤亡为初步通报。",
+     "tags": [
+      "航运"
+     ],
+     "tagsA": [
+      "原油",
+      "油运"
+     ],
+     "body": "印度外交部称，一艘油轮在阿曼希纳斯外海遇袭，船上 13 名印度船员中两人失踪、三人受伤。英国海上贸易行动办公室另报，一艘油轮驶离霍尔木兹海峡时遇袭。伊拉克政府称，近日油轮遇袭造成的损失超过 7 亿美元，将在两天内派团赴伊朗。",
+     "why": {
+      "an": true,
+      "text": "袭击仍在增加，油价却只小幅波动（M2），说明市场还没有计入长期断供；若伊拉克南部出口确认受阻，则油价和航运保险费可能补涨。"
+     },
+     "sources": [
+      {
+       "name": "以色列时报",
+       "kind": "独立媒体",
+       "time": "12月25日 07:14",
+       "url": "https://www.timesofisrael.com/liveblog-december-24-2026/amp/"
+      },
+      {
+       "name": "Iran International（伊朗国际电视台）",
+       "kind": "独立媒体",
+       "time": "12月25日 01:33",
+       "url": "https://www.iranintl.com/en/liveblog/202612223424"
+      }
+     ],
+     "diff": "伊朗革命卫队称三艘油轮是触雷；美国财长贝森特称这是谎言，海峡对革命卫队以外各方开放；法新社分析更像无人机和导弹袭击。",
+     "cred": 65
+    },
+    {
+     "type": "item",
+     "n": 10,
+     "r": "gl",
+     "title": "俄乌圣诞停火首日互指违约",
+     "grade": "mid",
+     "basis": "单一来源",
+     "credReason": "仅基辅独立报一家，转述双方说法；俄方原文尚未核对，双方的指控都无法独立核实。",
+     "tags": [
+      "俄乌"
+     ],
+     "tagsA": [],
+     "body": "泽连斯基 24日称，俄方在停火期间有违约，有人死伤，但没有出现大规模导弹、航空炸弹或无人机袭击。俄罗斯国防部称乌方违约，并称击落 337 架乌无人机。首段停火持续 48 小时，约到北京时间 26日 05:01 结束。",
+     "why": {
+      "an": true,
+      "text": "若停火到期前没有大规模空袭，则新年的第二段停火更可能照常进行；反之，谈判预期会降温。"
+     },
+     "sources": [
+      {
+       "name": "Kyiv Independent（基辅独立报）",
+       "kind": "独立媒体",
+       "time": "12月24日 21:59",
+       "url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/"
+      },
+      {
+       "name": "Kyiv Independent（基辅独立报）",
+       "kind": "独立媒体",
+       "time": "12月24日 16:32",
+       "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/"
+      }
+     ],
+     "flag": "双方说法相反",
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "I1",
+     "r": "cn",
+     "grade": "high",
+     "basis": "官方原文",
+     "text": "外交部对日本就自卫队官员闯入中国驻日使馆案的判决强烈不满，已向日方提出严正交涉。",
+     "reason": "外交部例行记者会原文；刑期出自提问记者，未写入。",
+     "source": {
+      "name": "外交部",
+      "time": "24日",
+      "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261224_12085866.shtml"
+     },
+     "cred": 85
+    },
+    {
+     "type": "flash",
+     "id": "I2",
+     "r": "gl",
+     "grade": "high",
+     "basis": "官方原文",
+     "text": "特朗普签署备忘录，要求 45 天内评估白领岗位外包的影响，90 天内就联邦承包商外包提出建议；目前没有禁令。",
+     "reason": "白宫原文。",
+     "source": {
+      "name": "白宫",
+      "time": "24日",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
+     },
+     "cred": 85
+    },
+    {
+     "type": "flash",
+     "id": "I3",
+     "r": "gl",
+     "grade": "low",
+     "basis": "来源矛盾",
+     "text": "巴格达西南两辆真主旅车辆爆炸，据报至少 5 人死亡；有报道称是空袭，阿拉伯电视台的消息人士否认，美国官员否认参与。",
+     "reason": "是否空袭、由谁发动，各家说法不一；死亡人数来自匿名安全人士。",
+     "source": {
+      "name": "Iran International",
+      "time": "25日 04:24",
+      "url": "https://www.iranintl.com/en/liveblog/202612223424"
+     },
+     "cred": 40
+    },
+    {
+     "type": "flash",
+     "id": "I4",
+     "r": "gl",
+     "grade": "low",
+     "basis": "一方说法",
+     "text": "科威特军方称，防空系统 24日正在应对敌对无人机，居民听到的爆炸声来自拦截。",
+     "reason": "仅 Iran International 转述科威特军方。",
+     "source": {
+      "name": "Iran International",
+      "time": "25日",
+      "url": "https://www.iranintl.com/en/liveblog/202612223424"
+     },
+     "cred": 40
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 11,
+     "r": "cn",
+     "title": "中国明年将实施八次载人航天和探月任务",
+     "grade": "mid",
+     "basis": "原文转述",
+     "credReason": "IT之家转述央视新闻，主管部门原文尚未核对；均为计划，不是已完成的成果。",
+     "tags": [
+      "航天"
+     ],
+     "tagsA": [
+      "商业航天"
+     ],
+     "body": "央视新闻 24日报道，2027 年将实施八次飞行任务，包括神舟二十五号、二十六号，天舟十一号，梦舟一号和轻舟一号飞行试验，长征十号火箭技术验证，以及嫦娥七号、揽月一号。同日晚间，遥感五十一号三颗卫星在西昌发射成功。",
+     "why": {
+      "an": true,
+      "text": "新一代载人飞船、月面着陆器和火箭都排在同一年试飞，商业航天和卫星产业链的订单预期可能更清楚。"
+     },
+     "sources": [
+      {
+       "name": "IT之家（央视新闻）",
+       "kind": "独立媒体",
+       "time": "12月24日 16:18",
+       "url": "https://www.ithome.com/1/046/977.htm"
+      },
+      {
+       "name": "IT之家（央视新闻）",
+       "kind": "独立媒体",
+       "time": "12月24日 23:18",
+       "url": "https://www.ithome.com/1/047/231.htm"
+      }
+     ],
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "T1",
+     "r": "gl",
+     "grade": "mid",
+     "basis": "原文转述",
+     "text": "数据中心动态网 24日报道，美国最大电网运营商 PJM 的 2029/2030 年度容量拍卖缺口达 16.3 吉瓦，7月拍卖为 6.8 吉瓦；PJM 称需求增速是配套建设速度的两倍。",
+     "reason": "仅该网站转述，PJM 原文尚未核对；拍卖结果可能早于 24日公布。",
+     "source": {
+      "name": "DatacenterDynamics",
+      "time": "24日",
+      "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "T2",
+     "r": "gl",
+     "grade": "low",
+     "basis": "匿名来源",
+     "text": "据报台积电整体产能利用率约 97%，2027 年起拟将先进制程涨价 5% 至 10%。",
+     "reason": "IT之家转述 DigiTimes 引业内人士，不是台积电披露。",
+     "source": {
+      "name": "IT之家",
+      "time": "24日 22:38",
+      "url": "https://www.ithome.com/1/047/221.htm"
+     },
+     "cred": 40
+    },
+    {
+     "type": "flash",
+     "id": "T3",
+     "r": "gl",
+     "grade": "mid",
+     "basis": "细节有出入",
+     "text": "特朗普称台积电在美投资可能达 4000 亿至 4500 亿美元，并警告 18 个月内未建成工厂的厂商面临高额关税；报道称台积电对亚利桑那的承诺仍为 2650 亿美元。",
+     "reason": "Chip Dispatch 与财联社早报对表态的转述一致，金额与公司口径不符。",
+     "source": {
+      "name": "Chip Dispatch",
+      "time": "24日",
+      "url": "https://chipdispatch.com/articles/trump-floats-450-billion-for-tsmc-s-texas-fab-20-times-the-22-6-billion-pledged"
+     },
+     "cred": 65
+    },
+    {
+     "type": "flash",
+     "id": "T4",
+     "r": "gl",
+     "grade": "low",
+     "basis": "匿名来源",
+     "text": "SpaceX 拟购约 2500 亿美元英伟达芯片的报道有新细节：英伟达据称给出折扣和部分元件优先供应；两家公司仍未见公告。",
+     "reason": "TrendForce 转述《纽约时报》一名知情人士。",
+     "source": {
+      "name": "TrendForce",
+      "time": "24日",
+      "url": "https://www.trendforce.com/news/2026/12/24/news-spacex-reportedly-emerges-as-nvidias-top-customer-with-250b-in-chip-spending-expected-in-2027/"
+     },
+     "cred": 40
+    },
+    {
+     "type": "flash",
+     "id": "T5",
+     "r": "gl",
+     "grade": "mid",
+     "basis": "初步消息",
+     "text": "OpenAI 自报，截至 11月22日的四周，研究人员人均实验数为 2025 年基准的 2.83 倍。",
+     "reason": "IT之家转述，公司自报、未经独立验证。",
+     "source": {
+      "name": "IT之家",
+      "time": "24日 22:58",
+      "url": "https://www.ithome.com/1/047/226.htm"
+     },
+     "cred": 65
+    }
+   ]
+  },
+  {
+   "id": "corp",
+   "title": "重要公司动态",
+   "blocks": [
+    {
+     "type": "item",
+     "n": 12,
+     "r": "gl",
+     "title": "帝国品牌董事会倾向接受 302 亿英镑报价",
+     "grade": "mid",
+     "basis": "原文转述",
+     "credReason": "StockAnalysis 转述帝国品牌的监管公告，公告原文尚未核对。",
+     "tags": [
+      "烟草",
+      "并购"
+     ],
+     "tagsA": [],
+     "body": "帝国品牌 24日表示，若奥驰亚和日本烟草按每股 40 英镑现金提出正式要约，董事会一致倾向推荐股东接受。英国收购委员会把正式要约的截止时间从 24日延到伦敦时间 2027年1月15日。目前仍没有正式要约。",
+     "why": {
+      "an": true,
+      "text": "上期写的 25日 01:00 期限已经顺延，交易从「能否谈成」转到「条款与融资」；若成交，全球烟草业将进一步集中。"
+     },
+     "sources": [
+      {
+       "name": "StockAnalysis（美股资讯网站）",
+       "kind": "独立媒体",
+       "time": "12月24日 21:12",
+       "url": "https://stockanalysis.com/news/imperial-brands-board-minded-back-altria-offer/"
+      }
+     ],
+     "data": "报价总值约 302 亿英镑，约合 386 亿美元（来源换算）。",
+     "cred": 65
+    }
+   ]
+  }
+ ],
+ "ahead": {
+  "rows": [
+   {
+    "when": "25日（五）",
+    "date": "2026-12-25",
+    "r": "cn",
+    "what": "央行开展 2000 亿元一年期 MLF（F1）",
+    "watch": "若年末资金利率仍低于 1.3%，则说明短端投放足够；24日 FDR007 为 1.25%"
+   },
+   {
+    "when": "26日（六）05:01",
+    "date": "2026-12-26",
+    "r": "gl",
+    "what": "俄乌首段圣诞停火到期（#10）",
+    "watch": "若到期后没有大规模空袭，则新年停火更可能进行"
+   },
+   {
+    "when": "26日前后",
+    "date": "2026-12-26",
+    "r": "gl",
+    "what": "伊拉克代表团赴伊朗（#9）",
+    "watch": "油轮袭击的责任认定，南部出口是否受影响"
+   },
+   {
+    "when": "28日（一）",
+    "r": "gl",
+    "what": "美股、港股恢复交易，英国、加拿大、澳大利亚补假休市；美联储资产负债表（H.4.1）推迟到当天公布",
+    "watch": "假期后首日的成交和芯片股走势"
+   },
+   {
+    "when": "27日至 29日",
+    "date": "2026-12-27",
+    "r": "cn",
+    "what": "澜湄合作第五次领导人会议在广西桂林举行",
+    "watch": "成果文件（外交部 23日公布）"
+   },
+   {
+    "when": "1月1日前",
+    "r": "gl",
+    "what": "特朗普对芯片出口法案作出决定的期限（#7）",
+    "watch": "若签署，则看中方反制是否涉及稀土"
+   }
+  ],
+  "more": "1月1日伊朗霍尔木兹禁令生效；1月11日美国无烟煤关税生效；1月15日帝国品牌正式要约的最后期限（#12）；1月28日美国 12月 PCE。"
+ },
+ "threads": [
+  {
+   "no": "①",
+   "name": "美联储政策路径与美债利率",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "grade": "mid",
+   "text": "24日没有美国重要数据；市场对 1月再加息的定价约 85%（#5），10 年期美债收益率 5.04%，仍在 5% 上方（12月25日 · 每日晨报）。",
+   "next": "1月美联储会议；1月28日 21:30 美国 12月 PCE（沿用）。",
+   "flip": "若 10 年期收益率跌破 5%、核心 PCE 同比回到 3.3% 以下，则判断减弱；反之，加息定价可能延续。",
+   "conf": 55
+  },
+  {
+   "no": "②",
+   "name": "中东冲突 → 油价 → 通胀",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "grade": "mid",
+   "text": "油轮遇袭增加到阿曼外海（#9），但 WTI 小跌 0.44% 至 80.93 美元、布伦特涨 0.17%（M2），传导仍没有出现（12月25日 · 每日晨报）。",
+   "next": "伊拉克代表团 26日前后赴伊朗；伊拉克南部出口是否受阻；1月1日伊朗霍尔木兹禁令生效（沿用）。",
+   "flip": "若伊拉克出口中断得到证实、WTI 重回 85 美元，则传导增强；若遇袭减少且油价跌破 80 美元，则继续减弱。",
+   "conf": 55
+  },
+  {
+   "no": "③",
+   "name": "AI 资本开支与信用",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断不变",
+   "grade": "mid",
+   "text": "费城半导体跌 0.9%，美股其余板块全涨（#5）；PJM 容量缺口扩到 16.3 吉瓦，电力成为算力扩张的约束（T1）；SpaceX 大单仍未证实（T4）（12月25日 · 每日晨报）。",
+   "next": "SpaceX 或英伟达是否确认采购；费城半导体能否收复 10125.62 点（沿用）。",
+   "flip": "若更多 AI 龙头评级或展望被下调，则信用风险上升；若芯片股收复失地且评级稳定，则缓和。",
+   "conf": 55
+  },
+  {
+   "no": "④",
+   "name": "中国稳增长与资本市场开放",
+   "r": "cn",
+   "new": true,
+   "verdict": "判断不变",
+   "grade": "mid",
+   "text": "上期看的成交没有回升，三市再缩至 1.21 万亿元（#1）；央行与证监会研究完善稳市机制（#4）；人民币夜盘升至 6.6785（#3），南向资金转为净买入（#2）（12月25日 · 每日晨报）。",
+   "next": "成交能否先回到 1.4 万亿元以上；明年赤字率和以旧换新额度（F2，沿用）。",
+   "flip": "若成交继续萎缩且银行转弱，则判断减弱；若稳市或稳增长措施有具体额度且成交回升，则增强。",
+   "conf": 55
+  },
+  {
+   "no": "⑥",
+   "name": "美国中期选举及选后政策",
+   "r": "gl",
+   "new": true,
+   "verdict": "判断减弱",
+   "grade": "mid",
+   "text": "上期列的条件正在兑现：特朗普称会签署芯片出口法案（#7），中方称若落地必将坚决反制；同时休战延期得到商务部确认（#8）（12月25日 · 每日晨报）。",
+   "next": "1月1日前是否正式签署；中方反制的范围，特别是稀土。",
+   "flip": "若签署后中方只作有限反制，则休战仍能维持；若稀土管制扩大，则休战的效果可能被抵消。",
+   "conf": 55
+  }
+ ],
+ "impacts": [
+  {
+   "title": "芯片法案对 A 股半导体",
+   "r": "cn",
+   "grade": "low",
+   "basis": "一是特朗普称会签署（#7）；二是法案据报覆盖全部浸没式 DUV 光刻机（#7）；三是消息出现后费城半导体指数收跌 0.9%（#5）；四是 A 股三市成交缩到 1.21 万亿元（#1）。",
+   "effect": "依赖进口设备的晶圆制造环节可能承压，国产设备和材料可能因替代预期相对受益，板块内部更容易分化。以上传导是简报的分析，来源未提对 A 股的影响。",
+   "contra": "法案本周已由国会两院通过，部分影响可能已经计入；费城半导体跌幅不大，纳斯达克中国金龙指数还涨了 2.03%。",
+   "signals": "若今天半导体低开后放量收回，则说明已提前计入；反之，若缩量走低并拖累科创 50，则说明风险还在释放。",
+   "conf": 30
+  },
+  {
+   "title": "人民币走强能否持续",
+   "r": "cn",
+   "grade": "low",
+   "basis": "一是在岸、离岸夜盘分别升 255 点和 282 点（#3）；二是中美经贸安排延期得到确认（#8）；三是美国 10 年期国债收益率仍在 5.04%。",
+   "effect": "若升值延续，则有利于外资配置中国资产和进口成本回落，出口企业的汇兑压力会上升。",
+   "contra": "假期前交投清淡会放大波动；中美利差仍宽，芯片法案（#7）一旦引发反制，汇率也可能回吐。",
+   "signals": "若今天中间价明显弱于夜盘价，则说明政策不希望升得过快；若节后在岸价仍在 6.70 以下，则升值更可信。",
+   "conf": 30
+  }
+ ],
+ "notes": "A 股为 24日收盘，港股为 24日半日市收盘，美股、美债为美东 24日；SOFR 为 23日数据；今天港股、美股休市。只有单一来源或尚未证实的重要事项：特朗普的签署表态只出自 NBC 一次采访，法案尚未见签署（#7）；油轮遇袭的袭击方未定（#9）；俄乌双方的违约指控（#10）。上期的后续：商务部已确认休战延期（#8）；帝国品牌要约期限延到 1月15日（#12）；成交没有回到 1.4 万亿元以上（#1）。布伦特原油两家来源数字不同，可能是合约不同。英文引语为简报译文，原文在各条「来源与原文」里。"
+}
