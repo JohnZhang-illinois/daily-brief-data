@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-26",
+  "title": "每日晨报 · 12月26日 周六",
+  "lead": "沪指 25日跌 0.73%，科创 50 跌 2.25%，银行、保险和稀土逆势走强。",
+  "asOf": "2026-12-26T08:04+08:00",
+  "counts": {
+   "items": 9,
+   "flash": 15,
+   "high": 6,
+   "mid": 15,
+   "low": 3
+  },
+  "files": {
+   "issue": "2026-12-26/issue.json",
+   "page": "2026-12-26/page.html",
+   "full": "2026-12-26/full.md",
+   "glance": "2026-12-26/glance.md",
+   "pdfFull": "2026-12-26/full.pdf",
+   "pdfGlance": "2026-12-26/glance.pdf",
+   "poster": "2026-12-26/glance.png",
+   "script": "2026-12-26/audio.txt",
+   "audio": "2026-12-26/audio.mp3",
+   "audioShort": "2026-12-26/audio-short.mp3",
+   "scriptShort": "2026-12-26/audio-short.txt"
+  },
+  "audioSec": 349,
+  "audioShortSec": 149
+ },
+ {
   "date": "2026-12-25",
   "title": "每日晨报 · 12月25日 周五",
   "lead": "特朗普称会签署芯片出口管制法案；外交部此前表示，若落地必将坚决反制。",

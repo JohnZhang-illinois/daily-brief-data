@@ -1,0 +1,163 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日晨报 一页速览</title><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a morning paper an investor reads on the phone before the open
+   IDEA a financial newspaper's front page: lead paragraph, briefs, a markets box, a diary
+   PICTURE the markets box (price cards) and the 5-line front page, fixed in place every day
+   COLOUR paper ground, ink, claret for structure; red up / green down only on prices; credibility in a blue-slate scale so it never reads as a price move
+   TYPE Noto Serif SC for masthead and headlines, system sans for text, tabular figures in numbers
+   LAYOUT laptop: main column + sticky right rail (markets, today, contents); phone: lead, top 5, markets, today, then the news */
+:root{color-scheme:light dark;
+--bg:light-dark(#ebe5d8,#1b1916);--paper:light-dark(#f7f3ea,#221f1a);--ink:light-dark(#17150f,#e4ddd0);--mut:light-dark(#5f594f,#9d9487);
+--rule:light-dark(#cfc6b4,#3b362e);--acc:light-dark(#232a36,#b7c0cc);--up:light-dark(#9e2a1f,#d98a7c);--dn:light-dark(#2f6238,#86b58d);
+--c1:light-dark(#2b3645,#a9b4c3);--c2:light-dark(#76818f,#6f7986);--c3:light-dark(#bfc5cc,#464d56);--tag:light-dark(#e3dccd,#2c2823);--note:light-dark(#f1e9d2,#3a3020)}
+:root{--line:light-dark(#17150f,#8e867a)}:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1280px;margin:0 auto;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.sample{background:var(--note);font-size:13px;line-height:1.6;padding:8px 0;border-bottom:1px solid var(--rule)}
+.sample .wrap{display:block}
+header{text-align:center;padding-top:22px}
+.mh{font-family:"Noto Serif SC","Songti SC",serif;font-weight:900;font-size:clamp(34px,6vw,52px);line-height:1.1;letter-spacing:.04em;margin:0}
+.en{font-size:13px;color:var(--mut);letter-spacing:.3em;margin-top:2px}
+.dl{border-top:1px solid var(--line);border-bottom:3px double var(--line);margin-top:12px;padding:6px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;font-size:14px;color:var(--mut)}
+.dl b{color:var(--ink);font-weight:600}
+.bar{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px 0 6px}
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:999px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;border:0;background:transparent;color:var(--ink);padding:6px 16px;min-height:36px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:10px}
+@media(min-width:1000px){.grid{grid-template-columns:190px minmax(0,1fr) 300px;grid-template-areas:"side lead rail" "side main rail";column-gap:28px}.grid.folded{grid-template-columns:44px minmax(0,1fr) 300px}.g-lead{grid-area:lead}.g-main{grid-area:main}.g-rail{grid-area:rail;position:sticky;top:12px;align-self:start;max-height:calc(100vh - 24px);overflow:auto}}
+.grid{row-gap:0}.g-rail{margin-top:20px}
+h2{font-family:"Noto Serif SC","Songti SC",serif;font-weight:900;font-size:22px;line-height:1.3;margin:34px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+h2 small{font-family:inherit;font-size:13px;font-weight:400;color:var(--mut)}
+.layer{font-size:12px;color:var(--mut);font-weight:600;margin:40px 0 -24px;letter-spacing:.25em;font-family:"Noto Serif SC",serif}
+.lead{background:var(--paper);border:1px solid var(--rule);border-top:3px double var(--line);padding:16px 18px;margin-top:8px}
+.lead h3{margin:0 0 6px;font-size:14px;color:var(--ink);letter-spacing:.12em;font-family:"Noto Serif SC",serif}
+.lead p{margin:0;font-size:17px;line-height:1.8}
+.an{font-size:12px;color:var(--mut);border:1px dashed var(--mut);border-radius:4px;padding:0 5px;margin-right:4px;white-space:nowrap;vertical-align:1px}
+ol.top{list-style:none;padding:0;margin:14px 0 0;counter-reset:t}
+ol.top li{counter-increment:t;display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:4px 10px;padding:10px 0;border-bottom:1px solid var(--rule);align-items:start}
+ol.top li::before{content:counter(t);font-family:"Noto Serif SC",serif;font-weight:900;font-size:22px;line-height:1.2;color:var(--ink)}
+ol.top .go{font-size:13px;white-space:nowrap;padding-top:3px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px}
+.tg{font-size:12px;line-height:1.5;background:var(--tag);border-radius:4px;padding:1px 7px;white-space:nowrap}
+.tg.a{background:transparent;border:1px dashed var(--mut);color:var(--mut)}
+.cred{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--mut);white-space:nowrap}
+.cred i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--k)}
+.cred b{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.box{background:var(--paper);border:1px solid var(--rule);padding:12px 14px;margin-bottom:16px}
+.box h3{margin:0 0 8px;font-family:"Noto Serif SC",serif;font-size:16px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.box h3 small{font-family:-apple-system,sans-serif;font-weight:400;font-size:12px;color:var(--mut)}
+.mk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(min-width:600px) and (max-width:999px){.mk{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.q{border-top:1px solid var(--rule);padding-top:6px}
+.q .n{font-size:13px;color:var(--mut)}
+.q .v{font-size:19px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.3;white-space:nowrap}
+.q .c{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.up{color:var(--up)}.dn{color:var(--dn)}
+.q .t{font-size:12px;color:var(--mut);line-height:1.4}
+.q .t em{font-style:normal;color:var(--acc)}
+.today{list-style:none;padding:0;margin:0;font-size:14px;line-height:1.6}
+.today li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:8px;padding:6px 0;border-top:1px solid var(--rule)}
+.today .d{font-variant-numeric:tabular-nums;color:var(--mut);white-space:nowrap}
+.toc{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+.it{background:var(--paper);border:1px solid var(--rule);padding:14px 16px;margin-bottom:12px}
+.it h4{margin:0;font-family:"Noto Serif SC","Songti SC",serif;font-weight:600;font-size:18px;line-height:1.5}
+.it h4 .no{color:var(--mut);margin-right:6px;font-variant-numeric:tabular-nums}
+.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;align-items:center;margin:6px 0 8px}
+.it p{margin:6px 0}
+.why{border-left:2px solid var(--line);padding-left:10px}
+.lab{font-size:13px;color:var(--mut);font-weight:600;margin-right:6px}
+details{margin-top:8px;font-size:14px}
+summary{cursor:pointer;color:var(--acc);font-size:14px;list-style:none;min-height:32px;display:flex;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"＋";margin-right:6px}details[open]>summary::before{content:"－"}
+details ul{margin:4px 0;padding-left:18px}
+.fl{list-style:none;padding:0;margin:0}
+.fl li{padding:8px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.fl .id{font-weight:700;color:var(--acc);margin-right:6px;font-variant-numeric:tabular-nums}
+.sub{font-family:"Noto Serif SC",serif;font-size:16px;margin:18px 0 6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.6}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600;border-bottom:1.5px solid var(--line)}
+td.nw{white-space:nowrap;font-variant-numeric:tabular-nums}
+.th{background:var(--paper);border:1px solid var(--rule);border-left:3px solid var(--line);padding:12px 14px;margin-bottom:12px}
+.th h4{margin:0;font-size:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px}
+.th h4 span{font-size:13px;font-weight:400;color:var(--mut)}
+.th p{margin:4px 0;font-size:15px}
+h2.tog{cursor:pointer;user-select:none;margin-bottom:0;border-bottom:1px solid var(--rule);padding:12px 0;align-items:center}
+h2.tog:hover{color:var(--acc)}
+h2.tog .chev{font-family:-apple-system,sans-serif;font-size:18px;color:var(--acc);margin-left:8px;transition:transform .2s;display:inline-block}
+h2.tog[aria-expanded=true]{border-bottom:2px solid var(--line)}
+h2.tog[aria-expanded=true] .chev{transform:rotate(90deg)}
+.secbody{padding-top:12px}
+.hint{font-size:13px;color:var(--mut);margin:30px 0 -18px}
+@media(prefers-reduced-motion:reduce){h2.tog .chev{transition:none}}
+.side{font-size:14px;line-height:1.45}
+.side .hd{display:flex;justify-content:space-between;align-items:center;font-family:"Noto Serif SC",serif;font-weight:900;font-size:15px;padding:6px 0 8px;border-bottom:2px solid var(--line)}
+.side .fold,.side .x{font:inherit;font-size:13px;background:none;border:0;color:var(--acc);cursor:pointer;min-height:32px;padding:0 4px}
+.side ol{list-style:none;margin:6px 0 0;padding:0}
+.side li>a{display:flex;justify-content:space-between;gap:6px;padding:7px 8px;border-left:3px solid transparent;color:var(--ink);text-decoration:none;border-radius:0 4px 4px 0}
+.side li>a small{color:var(--mut);font-size:12px;white-space:nowrap}
+.side li>a:hover{background:var(--tag)}
+.side li.cur>a{border-left-color:var(--line);background:var(--tag);font-weight:600}
+.side li.open>a::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc);align-self:center;flex:none}
+.side .subs a{display:block;padding:3px 8px 3px 20px;font-size:13px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.side .subs a.cur{color:var(--acc)}
+.side .prog{height:3px;background:var(--rule);margin-top:10px;border-radius:2px;overflow:hidden}
+.side .prog i{display:block;height:100%;width:0;background:var(--acc)}
+.mbtn{display:none}
+@media(min-width:1000px){.g-side{grid-area:side;position:sticky;top:12px;align-self:start;max-height:calc(100vh - 24px);overflow:auto;padding-top:20px}
+.folded .side ol,.folded .side .prog,.folded .side .hd b{display:none}.folded .side .hd{border:0;writing-mode:vertical-rl;justify-content:flex-start}.side .x,.side-bg{display:none}}
+@media(max-width:999px){.side{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--paper);border-top:2px solid var(--ink);max-height:72vh;overflow:auto;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(16px + env(safe-area-inset-bottom,0px));transform:translateY(105%);transition:transform .2s;box-shadow:0 -6px 20px rgba(0,0,0,.15)}
+.side.on{transform:none}.side .fold{display:none}
+.side-bg{position:fixed;inset:0;background:rgba(0,0,0,.3);z-index:19}
+.mbtn{display:flex;align-items:center;gap:6px;position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:18;font:inherit;font-size:14px;background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 16px;min-height:44px;max-width:70vw;box-shadow:0 4px 14px rgba(0,0,0,.2);cursor:pointer}
+.mbtn span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+@media(prefers-reduced-motion:reduce){.side{transition:none}}
+.bar{display:flex;justify-content:center;margin:14px 0 6px}
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:999px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;border:0;background:transparent;color:var(--ink);padding:6px 18px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.fhide{display:none!important}
+.fnote{font-size:13px;color:var(--mut);text-align:center;margin:0 0 6px}
+h4.itog{cursor:pointer}
+h4.itog::after{content:" ＋";color:var(--acc);font-size:14px;font-family:-apple-system,sans-serif;font-weight:400;white-space:nowrap}
+h4.itog[aria-expanded=true]::after{content:" －"}
+.it .meta{margin-bottom:0}.it>.why{margin:8px 0 0;font-size:15px}.it .ibody{margin-top:8px}
+.th h4.itog::after{margin-left:auto}
+.side .all{font:inherit;font-size:13px;width:100%;margin-top:8px;min-height:34px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);border-radius:4px;cursor:pointer}
+.folded .side .all{display:none}
+footer{margin:40px 0 30px;padding-top:10px;border-top:1px solid var(--rule);text-align:center;font-size:13px;color:var(--mut)}
+.brief .full{display:none}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:6px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--mut);font-size:12px}.stack td>span{display:block}ol.top li{grid-template-columns:24px minmax(0,1fr)}ol.top .go{grid-column:2}}
+.chk{color:var(--acc)}
+.priv{border:2px dashed var(--acc);background:var(--paper);padding:12px 16px;margin-top:28px}
+.priv h2{margin-top:0}
+@media print{
+.side,.side-bg,.mbtn,.bar,.hint,.fnote{display:none!important}
+.grid{display:block!important}.g-rail{position:static!important;max-height:none!important}
+.ibody[hidden],.secbody[hidden]{display:block!important}
+h4.itog::after,h2.tog .chev,summary::before{display:none}
+body{background:#fff;font-size:12pt}.it,.th,.box{break-inside:avoid}
+}
+.fsrc{font-size:13px;color:var(--mut)}
+
+.pod{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px auto 0;max-width:560px;padding:8px 12px;background:var(--paper);border:1px solid var(--rule);border-radius:999px}
+.pod .pl{font-family:"Noto Serif SC",serif;font-weight:600;font-size:14px;white-space:nowrap}.pod audio{flex:1;min-width:0;height:36px}.pod .pt{font-size:12px;color:var(--mut);white-space:nowrap}
+@media print{.pod{display:none}}
+
+.gl{max-width:760px;margin:0 auto;padding:0 16px 24px}.gl h2{font-size:17px;margin:18px 0 6px;padding-bottom:4px}
+.gl ul{list-style:none;padding:0;margin:0}.gl li{padding:6px 0;border-bottom:1px solid var(--rule);font-size:14px;line-height:1.6}
+.gl .w{color:var(--mut);font-size:13px}.gl ol{margin:8px 0 0;padding-left:22px;font-size:15px}.gl .mk{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gl .lead p{font-size:15px}@media(max-width:600px){.gl .mk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@page{size:A4;margin:7mm}@media print{body{background:#fff;font-size:8.5pt;line-height:1.4}.gl{max-width:none;padding:0}.gl .mh{font-size:24px!important}.gl .dl{margin-top:4px;padding:2px 0}.gl .lead{padding:8px 10px}.gl .lead p,.gl ol{font-size:9pt;line-height:1.45}.gl .box{padding:6px 10px;margin:8px 0 4px!important}.gl .mk{grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}.gl .q .v{font-size:11pt}.gl .q .c,.gl .q .n,.gl .q .t{font-size:8pt}.gl .cols{columns:2;column-gap:16px}.gl h2{font-size:11pt;margin:6px 0 2px;break-after:avoid}.gl li{font-size:7.8pt;padding:1px 0;line-height:1.3;break-inside:avoid}.gl .w{font-size:7.2pt}.gl .cred i{width:6px;height:6px}.gl footer{margin:4px 0 0;padding-top:2px;font-size:7pt}.gl header{padding-top:0}.gl .en{margin-top:0}}</style></head><body><div class="gl">
+<header><h1 class="mh" style="font-size:34px">每日晨报</h1><div class="en">DAILY MORNING BRIEF · 一页速览</div>
+<div class="dl"><b>12月26日 星期六</b><span>数据截至 08:04</span><span>要闻 9 条 · 快讯 15 条</span></div></header>
+<div class="lead"><h3>今天开盘看什么</h3><p><span class="an">分析</span>今天周末休市。A 股本周收得偏弱，科创 50 一周跌 8.13%，资金转向银行和保险（#1）。周末先看明天 09:30 公布的 11月工业企业利润，再看芯片出口法案会不会签署：外交部昨天重申，若落地必将反制（#4）。下周一港股、美股恢复交易，海湾油轮再遇袭（#6）对油价的影响也要到那时才能看清。</p><ol><li>沪指 25日跌 0.73%，科创 50 跌 2.25%，银行、保险和稀土逆势走强。</li><li>外交部重申，美国芯片出口法案若落地，中方必将坚决反制。</li><li>全国财政工作会议提出明年扩大支出规模，尚未公布赤字率。</li><li>沙特外海一艘油轮中弹起火，也门港口一艘卸油船遭空袭。</li><li>俄乌圣诞停火到期约一小时后，基辅遭导弹袭击。</li></ol></div>
+<div class="box" style="margin-top:12px"><h3>行情 <small>A 股为 25日收盘；港股、美股 25日休市，为 24日收盘</small></h3><div class="mk"><div class="q" data-r="cn"><div class="n">上证指数</div><div class="v">3557.74</div><div class="c dn">-0.73%</div><div class="t"><em>25日收盘</em></div></div><div class="q" data-r="cn"><div class="n">深证成指</div><div class="v">10310.05</div><div class="c dn">-1.6%</div><div class="t"><em>25日收盘</em></div></div><div class="q" data-r="cn"><div class="n">创业板指</div><div class="v">2189.33</div><div class="c dn">-2.18%</div><div class="t"><em>25日收盘</em></div></div><div class="q" data-r="cn"><div class="n">科创 50</div><div class="v">1234.62</div><div class="c dn">-2.25%</div><div class="t"><em>25日收盘</em></div></div><div class="q" data-r="cn"><div class="n">沪深 300</div><div class="v">3902.84</div><div class="c dn">-0.68%</div><div class="t"><em>25日收盘</em></div></div><div class="q" data-r="cn"><div class="n">两市成交额</div><div class="v">约 1.23 万亿元</div><div class="c up">+282 亿元</div><div class="t"><em>25日</em> · <em>沪深合计，不含北交所</em></div></div><div class="q" data-r="cn"><div class="n">恒生指数</div><div class="v">22697.41</div><div class="c up">+0.46%</div><div class="t">24日半日市收盘</div></div><div class="q" data-r="cn"><div class="n">恒生科技</div><div class="v">3621.78</div><div class="c up">+0.81%</div><div class="t">24日半日市收盘</div></div><div class="q" data-r="cn"><div class="n">国企指数</div><div class="v">7748.94</div><div class="c up">+0.55%</div><div class="t">24日半日市收盘</div></div><div class="q" data-r="cn"><div class="n">南向资金</div><div class="v">6.64</div><div class="c up">&nbsp;</div><div class="t">24日 · <em>净买入：沪、深港通南向买入合计 253.69 亿港元，卖出合计 247.05 亿港元；半日市</em></div></div><div class="q" data-r="cn"><div class="n">人民币中间价</div><div class="v">6.7004</div><div class="c up">调升 36 个基点</div><div class="t"><em>25日</em> · <em>美元兑人民币，24日为 6.7040</em></div></div><div class="q" data-r="cn"><div class="n">在岸人民币</div><div class="v">6.6809</div><div class="c dn">贬 18 点</div><div class="t"><em>26日 03:00</em> · <em>外汇交易中心即期报价 买 6.68080 / 卖 6.68100，计算中间值；25日同时点为 6.6791</em></div></div><div class="q" data-r="cn"><div class="n">DR007（银行间存款类机构 7 天回购定盘利率 FDR007）</div><div class="v">1.28</div><div class="c up">+3bp</div><div class="t"><em>25日 11:30</em></div></div><div class="q" data-r="cn"><div class="n">纳斯达克中国金龙指数</div><div class="v">—</div><div class="c up">+2.03%</div><div class="t">美东 24日收盘 · <em>来源未给点位</em></div></div><div class="q" data-r="gl"><div class="n">标普 500</div><div class="v">7430.93</div><div class="c up">+0.71%</div><div class="t">美东 24日收盘</div></div><div class="q" data-r="gl"><div class="n">纳斯达克综合</div><div class="v">25187.15</div><div class="c up">+0.63%</div><div class="t">美东 24日收盘</div></div><div class="q" data-r="gl"><div class="n">道琼斯</div><div class="v">50539.15</div><div class="c up">+0.86%</div><div class="t">美东 24日收盘</div></div><div class="q" data-r="gl"><div class="n">纳斯达克 100</div><div class="v">—</div><div class="c up">+0.5%</div><div class="t">美东 24日收盘 · <em>来源未给点位</em></div></div><div class="q" data-r="gl"><div class="n">罗素 2000</div><div class="v">2701.4</div><div class="c up">+0.47%</div><div class="t">美东 24日收盘</div></div><div class="q" data-r="gl"><div class="n">VIX</div><div class="v">14.82</div><div class="c dn">-5.48%</div><div class="t">美东 24日收盘 · <em>点位按前收 15.68 减 0.86 计算；TheStreet 写 14.83</em></div></div><div class="q" data-r="gl"><div class="n">费城半导体</div><div class="v">9743.25</div><div class="c dn">-0.9%</div><div class="t">美东 24日收盘 · <em>涨跌幅为计算值，对比 23日收盘 9831.26 点</em></div></div><div class="q" data-r="gl"><div class="n">美债 2 年</div><div class="v">4.85</div><div class="c dn">-1bp</div><div class="t">美东 24日</div></div><div class="q" data-r="gl"><div class="n">美债 10 年</div><div class="v">5.04</div><div class="c up">+1bp</div><div class="t">美东 24日 · <em>10 年减 2 年利差 19bp（计算值）；TheStreet 列市场报价 5.03%</em></div></div><div class="q" data-r="gl"><div class="n">美债 30 年</div><div class="v">5.43</div><div class="c up">+1bp</div><div class="t">美东 24日</div></div><div class="q" data-r="gl"><div class="n">SOFR</div><div class="v">4.19</div><div class="c up">+2bp</div><div class="t">23日（24日公布）</div></div><div class="q" data-r="gl"><div class="n">美元指数</div><div class="v">106.11</div><div class="c dn">-0.01%</div><div class="t"><em>25日</em> · <em>无一手行情页，来源未注明报价时刻；圣诞节交投清淡</em></div></div><div class="q" data-r="gl"><div class="n">美元兑日元</div><div class="v">161.93</div><div class="c up">+0.07%</div><div class="t"><em>25日</em> · <em>仅一家来源，未注明报价时刻</em></div></div><div class="q" data-r="gl"><div class="n">WTI 原油</div><div class="v">80.93</div><div class="c dn">-0.44%</div><div class="t">美东 24日 · <em>结算价；Investrade 列 2月合约 80.81 美元</em></div></div><div class="q" data-r="gl"><div class="n">布伦特原油</div><div class="v">90.8</div><div class="c up">+0.17%</div><div class="t">美东 24日 · <em>结算价，来源未注明合约；Investrade 写 87.94 美元、跌 0.51 美元</em></div></div><div class="q" data-r="gl"><div class="n">黄金</div><div class="v">3646.7</div><div class="c up">+0.78%</div><div class="t">美东 24日 · <em>2月合约结算价</em></div></div><div class="q" data-r="cn"><div class="n">沪铜 2702</div><div class="v">92830</div><div class="c up">+1.63%</div><div class="t"><em>25日收盘</em> · <em>较前结算价涨 1490 元；当日结算价 92040</em></div></div><div class="q" data-r="gl"><div class="n">日经 225</div><div class="v">60245.04</div><div class="c dn">-0.61%</div><div class="t"><em>25日收盘</em></div></div></div></div>
+<div class="cols"><h2>中国市场与政策</h2><ul><li><b>#1 沪指跌 0.73%，科创 50 跌 2.25%</b> <span class="cred" style="--k:var(--c1)"><i></i><b>高</b> · 两源一致</span><br><span class="w">据 Trading Economics，投资者在权衡中美贸易休战延期与美国国会通过的芯片出口管制法案，寒武纪、北方华创均跌 3.9%。</span></li><li><b>#2 全国财政工作会议：明年财政更加积极有效</b> <span class="cred" style="--k:var(--c2)"><i></i><b>中</b> · 原文转述</span><br><span class="w">新华社援引专家罗志恒称，「更加积极」延续此前基调，「有效」更强调效率和效果。</span></li><li class="f"><span class="id">F1</span>央行 25日开展 180 亿元隔夜逆回购，利率 1.25%，净回笼 405 亿元；2000 亿元 MLF（中期借贷便利）如期落地，连续第三个月缩量续做。 <span class="cred" style="--k:var(--c2)"><i></i><b>中</b> · 原文转述</span></li><li class="f"><span class="id">F2</span>商务部数据：1—11月实际使用外资 6616.3 亿元，同比降 4.6%；其中高技术产业 2799.3 亿元，增 26.5%。 <span class="cred" style="--k:var(--c2)"><i></i><b>中</b> · 原文转述</span></li><li class="f"><span class="id">F3</span>人民币兑美元在约 6.68 附近，离岸价回落，结束两个交易日的升势，本周仍可能收升；据报道，芯片出口限制的紧张是原因之一。 <span class="cred" style="--k:var(--c2)"><i></i><b>中</b> · 单一来源</span></li><li class="f"><span class="id">F4</span>央行出台预付卡发行与受理业务管理办法，2027年6月1日起施行。 <span class="cred" style="--k:var(--c2)"><i></i><b>中</b> · 原文转述</span></li><li class="f"><span class="id">F5</span>硅光芯片公司羲禾科技 25日登陆科创板，发行价 88.70 元，收盘 263.5 元，涨 197%。 <span class="cred" style="--k:var(--c2)"><i></i><b>中</b> · 单一来源</span></li><li class="f"><span class="id">F6</span>长电科技称，子公司江阴厂房 24日傍晚起火，已扑灭、无人伤亡，部分洁净室受影响；公司初步判断对 2026 年业绩影响较小。 <span class="cred" style="--k:var(--c2)"><i></i><b>中</b> · 原文转述</span></li></ul><h2>海外宏观与市场</h2><ul><li><b>#3 日本内阁通过 151.66 万亿日元预算案</b> <span class="cred" style="--k:var(--c2)"><i></i><b>中</b> · 原文转述</span><br><span class="w">据 Trading Economics，日经 225 指数 25日下跌与市场担忧这份预算有关；日元将连续第五周下跌。</span></li><li class="f"><span class="id">M1</span>日本央行公布 2027年1—3月购债安排，每月合计约 2.1 万亿日元。 <span class="cred" style="--k:var(--c1)"><i></i><b>高</b> · 官方原文</span></li><li class="f"><span class="id">M2</span>日经 225 指数 25日收报 60245.04 点，跌 0.61%。 <span class="cred" style="--k:var(--c1)"><i></i><b>高</b> · 官方原文</span></li></ul><h2>地缘与冲突</h2><ul><li><b>#4 外交部重申：芯片法案若落地，必将反制</b> <span class="cred" style="--k:var(--c1)"><i></i><b>高</b> · 官方原文</span><br><span class="w"><span class="an">分析</span>法案是否签署是下周 A 股半导体的主要变量；若签署且中方反制涉及稀土，则稀土与芯片板块更容易反向波动。</span></li><li><b>#5 圣诞停火到期约一小时，基辅遭导弹袭击</b> <span class="cred" style="--k:var(--c2)"><i></i><b>中</b> · 初步消息 · 初步通报</span><br><span class="w"><span class="an">分析</span>上期看的是到期后有无大规模空袭，目前袭击已经出现，规模还不清楚；若袭击扩大，则后两段停火和谈判预期会降温，反之仍可能照常进行。</span></li><li><b>#6 沙特外海油轮中弹，也门港口油船遭空袭</b> <span class="cred" style="--k:var(--c2)"><i></i><b>中</b> · 原文转述</span><br><span class="w"><span class="an">分析</span>遇袭地点从伊拉克、阿曼一带扩到沙特外海；25日没有取到原油新报价，若下周一开市后油价仍不反应，则说明市场判断供应没有实际中断。</span></li><li class="f"><span class="id">I1</span>伊拉克民兵真主旅称对 24日袭击科威特负责；科威特外交部称无人机从伊拉克境内发射，要求伊方制止。 <span class="cred" style="--k:var(--c3)"><i></i><b>低</b> · 一方说法</span></li><li class="f"><span class="id">I2</span>伊朗革命卫队发言人威胁，若美国再发动空袭，将切断海湾石油出口，称涉及每天 2500 万桶。 <span class="cred" style="--k:var(--c3)"><i></i><b>低</b> · 一方说法</span></li><li class="f"><span class="id">I3</span>外交部称坚决反对美国以武力威胁古巴，要求停止对古巴的封锁制裁。 <span class="cred" style="--k:var(--c1)"><i></i><b>高</b> · 官方原文</span></li><li class="f"><span class="id">I4</span>外交部批评日本在菲律宾等地为「神风特攻队」设纪念设施，称这是篡改美化侵略历史。 <span class="cred" style="--k:var(--c1)"><i></i><b>高</b> · 官方原文</span></li><li class="f"><span class="id">I5</span>伊朗国际电视台称，近日至少九起油轮袭击后，伊拉克代表团将赴伊朗，由阿米里率领；据报 26日成行。 <span class="cred" style="--k:var(--c2)"><i></i><b>中</b> · 单一来源</span></li><li class="f"><span class="id">I6</span>特朗普 24日称，美国将通过北约向乌克兰提供一批「爱国者」拦截弹，费用由北约承担。 <span class="cred" style="--k:var(--c2)"><i></i><b>中</b> · 原文转述</span></li></ul><h2>科技</h2><ul><li><b>#7 机构评芯片法案：台积电影响有限</b> <span class="cred" style="--k:var(--c2)"><i></i><b>中</b> · 机构观点</span><br><span class="w"><span class="an">分析</span>SK 海力士在华产能约占其 DRAM 产出的 30%—35%；若外资在华厂只能维持现状，则国产存储厂的份额空间可能更大。</span></li><li><b>#8 朱杨柱连续在轨 215 天，创中国纪录</b> <span class="cred" style="--k:var(--c2)"><i></i><b>中</b> · 原文转述</span><br><span class="w"><span class="an">分析</span>长期驻留数据是后续载人任务的前提，与明年密集的飞行计划相衔接；对市场的直接影响有限。</span></li><li class="f"><span class="id">T1</span>微光启航称，「微光一号」火箭一子级 16 米碳纤维甲烷贮箱主体结构成型下线。 <span class="cred" style="--k:var(--c2)"><i></i><b>中</b> · 初步消息</span></li></ul><h2>重要公司动态</h2><ul><li><b>#9 据报软银为俄亥俄数据中心准备备选方案</b> <span class="cred" style="--k:var(--c3)"><i></i><b>低</b> · 匿名来源 · 据报</span><br><span class="w"><span class="an">分析</span>若超大园区的融资推迟，则 AI 资本开支兑现速度会放慢，压力先传到依赖外部融资的项目方和设备订单。</span></li></ul><h2>36 小时内</h2><ul><li><b>26日（六）</b> 伊拉克代表团据报访问伊朗（I5）<br><span class="w">伊方是否回应袭击责任，伊拉克南部出口是否受影响</span></li><li><b>27日（日）09:30</b> 国家统计局公布 1—11月工业企业利润（初步计划时间）<br><span class="w">若累计增速较 1—10月回落，则盈利预期可能下修；反之，周一有支撑</span></li><li><b>27日至 29日</b> 澜湄合作第五次领导人会议在广西桂林举行<br><span class="w">成果文件</span></li></ul></div>
+<footer>完整版含正文、数据与全部来源。由 AI 汇编，不构成投资建议。</footer></div></body></html>
