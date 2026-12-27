@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-27",
+  "title": "每日晨报 · 12月27日 周日",
+  "lead": "美国会已把中国汽车禁令送交特朗普，尚未见签署。",
+  "asOf": "2026-12-27T08:05+08:00",
+  "counts": {
+   "items": 12,
+   "flash": 16,
+   "high": 2,
+   "mid": 24,
+   "low": 2
+  },
+  "files": {
+   "issue": "2026-12-27/issue.json",
+   "page": "2026-12-27/page.html",
+   "full": "2026-12-27/full.md",
+   "glance": "2026-12-27/glance.md",
+   "pdfFull": "2026-12-27/full.pdf",
+   "pdfGlance": "2026-12-27/glance.pdf",
+   "poster": "2026-12-27/glance.png",
+   "script": "2026-12-27/audio.txt",
+   "audio": "2026-12-27/audio.mp3",
+   "audioShort": "2026-12-27/audio-short.mp3",
+   "scriptShort": "2026-12-27/audio-short.txt"
+  },
+  "audioSec": 290,
+  "audioShortSec": 149
+ },
+ {
   "date": "2026-12-26",
   "title": "每日晨报 · 12月26日 周六",
   "lead": "沪指 25日跌 0.73%，科创 50 跌 2.25%，银行、保险和稀土逆势走强。",
