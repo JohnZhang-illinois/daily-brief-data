@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-29",
+  "title": "每日晨报 · 12月29日 周二",
+  "lead": "美军空袭古巴哈瓦那港军事设施，特朗普称目标已达成。",
+  "asOf": "2026-12-29T08:11+08:00",
+  "counts": {
+   "items": 11,
+   "flash": 19,
+   "high": 6,
+   "mid": 22,
+   "low": 2
+  },
+  "files": {
+   "issue": "2026-12-29/issue.json",
+   "page": "2026-12-29/page.html",
+   "full": "2026-12-29/full.md",
+   "glance": "2026-12-29/glance.md",
+   "pdfFull": "2026-12-29/full.pdf",
+   "pdfGlance": "2026-12-29/glance.pdf",
+   "poster": "2026-12-29/glance.png",
+   "script": "2026-12-29/audio.txt",
+   "audio": "2026-12-29/audio.mp3",
+   "audioShort": "2026-12-29/audio-short.mp3",
+   "scriptShort": "2026-12-29/audio-short.txt"
+  },
+  "audioSec": 266,
+  "audioShortSec": 142
+ },
+ {
   "date": "2026-12-28",
   "title": "每日晨报 · 12月28日 周一",
   "lead": "特朗普改口不签芯片出口管制法案，但不否决，任其成为法律。",
