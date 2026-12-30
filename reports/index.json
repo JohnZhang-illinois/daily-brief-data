@@ -5,9 +5,9 @@
   "lead": "2027 年汽车以旧换新只补新能源，首次把新购纳入，最高补 1.3 万元。",
   "asOf": "2026-12-30T08:05+08:00",
   "counts": {
-   "items": 12,
+   "items": 13,
    "flash": 13,
-   "high": 6,
+   "high": 7,
    "mid": 17,
    "low": 2
   },
@@ -24,8 +24,8 @@
    "audioShort": "2026-12-30/audio-short.mp3",
    "scriptShort": "2026-12-30/audio-short.txt"
   },
-  "audioSec": 266,
-  "audioShortSec": 140
+  "audioSec": 291,
+  "audioShortSec": 153
  },
  {
   "date": "2026-12-29",
