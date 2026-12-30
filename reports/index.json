@@ -7,8 +7,8 @@
   "counts": {
    "items": 12,
    "flash": 13,
-   "high": 4,
-   "mid": 19,
+   "high": 6,
+   "mid": 17,
    "low": 2
   },
   "files": {
@@ -24,8 +24,8 @@
    "audioShort": "2026-12-30/audio-short.mp3",
    "scriptShort": "2026-12-30/audio-short.txt"
   },
-  "audioSec": 269,
-  "audioShortSec": 139
+  "audioSec": 266,
+  "audioShortSec": 140
  },
  {
   "date": "2026-12-29",
