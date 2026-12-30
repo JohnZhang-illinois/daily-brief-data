@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-30",
+  "title": "每日晨报 · 12月30日 周三",
+  "lead": "2027 年汽车以旧换新只补新能源，首次把新购纳入，最高补 1.3 万元。",
+  "asOf": "2026-12-30T08:05+08:00",
+  "counts": {
+   "items": 12,
+   "flash": 13,
+   "high": 4,
+   "mid": 19,
+   "low": 2
+  },
+  "files": {
+   "issue": "2026-12-30/issue.json",
+   "page": "2026-12-30/page.html",
+   "full": "2026-12-30/full.md",
+   "glance": "2026-12-30/glance.md",
+   "pdfFull": "2026-12-30/full.pdf",
+   "pdfGlance": "2026-12-30/glance.pdf",
+   "poster": "2026-12-30/glance.png",
+   "script": "2026-12-30/audio.txt",
+   "audio": "2026-12-30/audio.mp3",
+   "audioShort": "2026-12-30/audio-short.mp3",
+   "scriptShort": "2026-12-30/audio-short.txt"
+  },
+  "audioSec": 269,
+  "audioShortSec": 139
+ },
+ {
   "date": "2026-12-29",
   "title": "每日晨报 · 12月29日 周二",
   "lead": "美军空袭古巴哈瓦那港军事设施，特朗普称目标已达成。",
