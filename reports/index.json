@@ -1,5 +1,33 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "每日晨报 · 1月1日 周五",
+  "lead": "金融法、新修订的银行业监管法和央行法修改决定通过，都从 2027年 4月1日起施行。",
+  "asOf": "2027-01-01T08:10+08:00",
+  "counts": {
+   "items": 21,
+   "flash": 28,
+   "high": 18,
+   "mid": 27,
+   "low": 4
+  },
+  "files": {
+   "issue": "2027-01-01/issue.json",
+   "page": "2027-01-01/page.html",
+   "full": "2027-01-01/full.md",
+   "glance": "2027-01-01/glance.md",
+   "pdfFull": "2027-01-01/full.pdf",
+   "pdfGlance": "2027-01-01/glance.pdf",
+   "poster": "2027-01-01/glance.png",
+   "script": "2027-01-01/audio.txt",
+   "audio": "2027-01-01/audio.mp3",
+   "audioShort": "2027-01-01/audio-short.mp3",
+   "scriptShort": "2027-01-01/audio-short.txt"
+  },
+  "audioSec": 343,
+  "audioShortSec": 153
+ },
+ {
   "date": "2026-12-31",
   "title": "每日晨报 · 12月31日 周四",
   "lead": "中国诚通、中国国新表态加力支持科技类央企，累计增持分别超 600 亿元、近 700 亿元，没有公布新增规模。",
