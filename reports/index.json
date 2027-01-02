@@ -1,5 +1,33 @@
 [
  {
+  "date": "2027-01-02",
+  "title": "每日晨报 · 1月2日 周六",
+  "lead": "美以空袭伊朗多地，特朗普和以军都已证实；伊朗向以色列发射导弹。",
+  "asOf": "2027-01-02T08:10+08:00",
+  "counts": {
+   "items": 7,
+   "flash": 29,
+   "high": 3,
+   "mid": 31,
+   "low": 2
+  },
+  "files": {
+   "issue": "2027-01-02/issue.json",
+   "page": "2027-01-02/page.html",
+   "full": "2027-01-02/full.md",
+   "glance": "2027-01-02/glance.md",
+   "pdfFull": "2027-01-02/full.pdf",
+   "pdfGlance": "2027-01-02/glance.pdf",
+   "poster": "2027-01-02/glance.png",
+   "script": "2027-01-02/audio.txt",
+   "audio": "2027-01-02/audio.mp3",
+   "audioShort": "2027-01-02/audio-short.mp3",
+   "scriptShort": "2027-01-02/audio-short.txt"
+  },
+  "audioSec": 305,
+  "audioShortSec": 140
+ },
+ {
   "date": "2027-01-01",
   "title": "每日晨报 · 1月1日 周五",
   "lead": "金融法、新修订的银行业监管法和央行法修改决定通过，都从 2027年 4月1日起施行。",
